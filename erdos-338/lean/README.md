@@ -37,11 +37,14 @@ Formal Conjectures pull request or a Palomar registration.
 | `Erdos338.erdos_338.variants.eq_order` | Leo Gao's separate rank-two equality criterion, using the catalogue's exact least orders |
 | `Erdos338.erdos_338.variants.bounded_by_order` | A bound depending only on ordinary order, when restricted order is finite |
 
-For the [structural criterion for part (iii)](../structural-equality.md),
-start with `Erdos338.SparseTrace.equal_orders_iff_anchored_trace` in
-[`StructuralTrace.lean`](StructuralTrace.lean). It assumes only the finite
-ordinary order and tests ordinary sumsets of fixed disjoint sparse columns.
-The [thinning test](../thinning-test.md) gives a separate exact equivalence.
+For the current [completion-core proof of part (iii)](../part-iii/README.md),
+see [`FiberCatalogue.lean`](FiberCatalogue.lean). The theorem
+`Erdos338.FiberCore.catalogue_equal_orders_iff_final_core` uses the
+same least-order definitions with a finite-order hypothesis and proves
+both directions for canonical terminal peeling. `verify.sh` compiles
+the four proof modules and checks [`FiberAudit.lean`](FiberAudit.lean).
+The [earlier sparse-trace test](../structural-equality.md) and the
+[thinning test](../thinning-test.md) remain available as alternatives.
 
 No `sorry` or unproved analytic premise is used in the final declarations.
 Their axiom audit lists only `propext`, `Classical.choice`, and

@@ -1,0 +1,24 @@
+Lean toolchain: Lean (version 4.34.0, x86_64-unknown-linux-gnu, commit 293d5d0c0c3f3dded4688b3ccd6a33939ac5102b, Release)
+Mathlib commit: 5ed2965256430c3649e86755f9576b54eca72435
+Additional pinned Lean dependency commit: 29e64ce67b4999f76657bb4b51e306076f59e689
+
+Full verify.sh replay completed successfully. Summary:
+PASS: five main declarations, the reflected bridge, and 20 supplemental audits use only standard Lean axioms.
+PASS: 17 structural-extension declarations audited; only standard axioms.
+PASS: completion-core equivalences use only standard axioms.
+
+Final theorem axiom audit:
+PART III: completion-core criterion
+'Erdos338.FiberCore.good_iff_ridgeCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos338.FiberCore.equal_order_iff_final_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos338.FiberCore.catalogue_equal_orders_iff_final_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: completion-core equivalences use only standard axioms.
+
+Finite regression checks (not used as proof):
+67549 exact finite comparisons: peeling, top homology, distinct coverage.
+top Betti differs from exact count: ([0, 1, 2, 3], 4, 5, 4, 5, 2, 1)
+same target, |A|, facet and ridge counts, opposite core: ((8, 5, 4, 5), (True, [0, 1, 2, 3, 7]), (False, [0, 2, 3, 4, 8]), [(0, 4), (0, 8), (2, 3), (2, 4)])
+good raw 84 face vector [7, 14, 7] distinct [(114, 115, 118, 119)]
+peeling core: [(114, 115, 118), (114, 115, 119), (114, 118, 119), (115, 118, 119)]
+bad raw 84 face vector [7, 14, 7] distinct []
+peeling core: []

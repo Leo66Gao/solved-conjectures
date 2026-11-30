@@ -64,7 +64,7 @@ for name, axioms in entries:
 print("PASS: five main declarations, the reflected bridge, and 20 supplemental audits use only standard Lean axioms.")
 PYTHON
 extra=(StructuralTrace ResidueCore FringeTrace TraceGauge DissociatedTrace ResidueExamples
-       Thinning Molecules Samples Quantized)
+       Thinning Molecules Samples Quantized FiberCore FiberOrder FiberPeeling FiberCatalogue)
 for module in "${extra[@]}"; do
   printf '\nCHECK %s\n' "$module"
   lean -R "$src" -o "$cache/$module.olean" "$src/$module.lean"
@@ -99,3 +99,21 @@ for name, axioms in entries:
     assert found <= {"propext", "Classical.choice", "Quot.sound"}, (name, found)
 print("PASS: 17 structural-extension declarations audited; only standard axioms.")
 PY
+
+printf '\nPART III: completion-core criterion\n'
+audit=$(lean -R "$src" "$src/FiberAudit.lean")
+printf '%s\n' "$audit"
+python3 - "$audit" <<'PYTHON'
+import re, sys
+expected = {
+    "Erdos338.FiberCore.good_iff_ridgeCore",
+    "Erdos338.FiberCore.equal_order_iff_final_core",
+    "Erdos338.FiberCore.catalogue_equal_orders_iff_final_core",
+}
+standard = {"propext", "Classical.choice", "Quot.sound"}
+entries = re.findall(r"'([^']+)' depends on axioms:\s*\[([^\]]*)\]", sys.argv[1])
+assert len(entries) == len(expected) and {name for name, _ in entries} == expected
+for name, axioms in entries:
+    assert {a.strip() for a in axioms.split(",") if a.strip()} <= standard, (name, axioms)
+print("PASS: completion-core equivalences use only standard axioms.")
+PYTHON
