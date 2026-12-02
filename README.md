@@ -8,14 +8,14 @@ Proofs, LaTeX manuscripts, and reproduction files. The scope column distinguishe
 
 ### Featured: Erdős Problem #338
 
-**Lean-checked uniform boundedness for part (ii).** Leo Gao’s AI-assisted work also gives a Lean-checked equality criterion for part (iii), whose adequacy as an answer to the historical question remains open to independent assessment. The project formalizes Chen–Yang–Zhao’s results for parts (i) and (iv). A separate manuscript proves the sharper growth rate.
+**Lean-checked uniform boundedness for part (ii).** For fixed ordinary order, all finite restricted orders are bounded. Leo Gao’s AI-assisted work also gives a Lean-checked completion-core criterion for equality in part (iii), proposed as an answer to the historical question. The project formalizes Chen–Yang–Zhao’s results for parts (i) and (iv). A separate manuscript gives the sharp growth estimate.
 
-[Project overview](erdos-338/) · [Uniform-bound theorem in Lean](erdos-338/lean/Full338.lean#L79) · [Structural equality proof](erdos-338/structural-equality.md) · [Sharp growth manuscript](erdos-338/sharp-boundedness.pdf)
+[Project overview](erdos-338/) · [Uniform-bound theorem in Lean](erdos-338/lean/Full338.lean#L79) · [Part (iii) paper and Lean theorem](erdos-338/part-iii/) · [Sharp growth manuscript](erdos-338/sharp-boundedness.pdf)
 
 | Result | Scope | Contribution | Files |
 | --- | --- | --- | --- |
 | **Bapat’s real $q$-permanent** | Complete answer for real symmetric matrices | An integer positive definite matrix of order 8,192, built from a rank-three Gram factor and a diagonal lift, violates monotonicity on $[-1,1]$. The exact checker reproduces the certificate. | [Details](19-bapat-q-permanent/) · [PDF](19-bapat-q-permanent/paper.pdf) · [LaTeX](19-bapat-q-permanent/paper.tex) · [Order-8,192 PDF](19-bapat-q-permanent/order-8192/proof.pdf) · [Order-8,192 LaTeX](19-bapat-q-permanent/order-8192/proof.tex) · [Order-8,192 certificate](19-bapat-q-permanent/order-8192/) · [Rank-three supplement](19-bapat-q-permanent/rank-three.pdf) |
-| **Exact dimension-23 maxima for two-distance and isosceles sets** | Exact dimensions | A binary rank bound and quadratic refinement give 277 two-distance points and 278 isosceles points in dimension 23, as well as isosceles maxima in eight further dimensions. | [Proof and checks](50-erdos-502-503-isosceles-dimension-23/) |
+| **Exact dimension-23 maxima for two-distance and isosceles sets** | Exact dimensions | A binary rank bound and quadratic refinement give 277 two-distance points and 278 isosceles points in dimension 23, as well as isosceles maxima in eight further dimensions. Lean checks the 278-point construction and the abstract binary obstruction. | [Proof and checks](50-erdos-502-503-isosceles-dimension-23/) · [Lean supplement](50-erdos-502-503-isosceles-dimension-23/lean/) |
 | **Zamir–Erez universal input** | Complete answer | The best guaranteed fraction of additive-noise capacity is $\Theta(1/\log N)$ at noise variance $N$. A standard Gaussian input attains that order. | [Details](20-zamir-erez-universal-input/) · [PDF](20-zamir-erez-universal-input/paper.pdf) · [LaTeX](20-zamir-erez-universal-input/paper.tex) |
 | **Generalized Hillar–Johnson matrix words** | Complete answer | Classifies spectral positivity for words in arbitrary real powers of positive definite matrices by reversal symmetry after cyclic reduction. Garbe and Wei established the ordinary-word classification. | [Details](16-positive-matrix-words/) · [PDF](16-positive-matrix-words/matrix-words.pdf) · [LaTeX](16-positive-matrix-words/matrix-words.tex) |
 | **Hinrichs–Vybíral convolution conjecture (Conjecture 6)** | Counterexample | An exact 35-site example refutes the discrete convolution bound, and the failure persists under tensor powers. Vybíral previously disproved the broader Conjecture 2. | [Details](37-hinrichs-vybiral-convolution/) · [Proof](37-hinrichs-vybiral-convolution/RESULT.md) · [PDF](37-hinrichs-vybiral-convolution/paper.pdf) · [LaTeX](37-hinrichs-vybiral-convolution/paper.tex) |
@@ -84,4 +84,4 @@ Proofs, LaTeX manuscripts, and reproduction files. The scope column distinguishe
 - **Uniform couplings** — In the [verification directory](02-uniform-couplings/), run `python uniform_coupling.py 25` and `python verify_three_uniforms.py`.
 - **Covering systems** — In the [certificate directory](06-covering-systems/), run `python proof_check.py`.
 - Individual project pages link to verification commands and source files where available.
-- **Integrity** — Run `sha256sum -c SHA256SUMS.txt` from the repository root.
+- **Integrity** — From the repository root, run `sha256sum -c SHA256SUMS.txt` or, on macOS, `shasum -a 256 -c SHA256SUMS.txt`.

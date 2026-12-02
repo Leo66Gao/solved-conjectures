@@ -33,12 +33,12 @@ Formal Conjectures pull request or a Palomar registration.
 | --- | --- |
 | `Erdos338.erdos_338` | Both directions of the existence criterion, unconditionally on ordinary bases |
 | `Erdos338.erdos_338.variants.basis_after_finite_removal` | Finite restricted order if every finite deletion is an ordinary basis |
-| `Erdos338.erdos_338.variants.same_order_after_finite_removal` | The same conclusion if every finite deletion keeps one common exact ordinary order |
+| `Erdos338.erdos_338.variants.same_order_after_finite_removal` | The same conclusion if every finite deletion keeps the same least ordinary order |
 | `Erdos338.erdos_338.variants.eq_order` | Leo Gao's separate rank-two equality criterion, using the catalogue's exact least orders |
 | `Erdos338.erdos_338.variants.bounded_by_order` | A bound depending only on ordinary order, when restricted order is finite |
 
-For the current [completion-core proof of part (iii)](../part-iii/README.md),
-see [`FiberCatalogue.lean`](FiberCatalogue.lean). The theorem
+For the [completion-core criterion for part (iii)](../part-iii/README.md),
+see [`FiberCatalogue.lean`](FiberCatalogue.lean#L17). The theorem
 `Erdos338.FiberCore.catalogue_equal_orders_iff_final_core` uses the
 same least-order definitions with a finite-order hypothesis and proves
 both directions for canonical terminal peeling. `verify.sh` compiles
@@ -47,17 +47,19 @@ The [earlier sparse-trace test](../structural-equality.md) and the
 [thinning test](../thinning-test.md) remain available as alternatives.
 
 No `sorry` or unproved analytic premise is used in the final declarations.
-Their axiom audit lists only `propext`, `Classical.choice`, and
-`Quot.sound`. See [proof map](PROOF-MAP.md) for which code proves each step.
+The [completion-core audit](../part-iii/VERIFICATION.txt) lists only
+`propext`, `Classical.choice`, and `Quot.sound`. See the
+[earlier audit](BUILD-AND-AXIOMS.txt) for the original packet and sparse-trace
+extension, and the [proof map](PROOF-MAP.md) for source locations.
 
 **Exact scope.** The uniform bound is an unconditional, explicit recursive
 function of ordinary order in Lean. It answers the original qualitative
 boundedness question. The sharp growth rate has a separate
 [written proof](../sharp-boundedness.pdf) outside this formalization.
-Lean checks the earlier targetwise rank-two criterion and the global
-sparse-sumset criterion as equivalences. Both still involve infinite
-target data for general bases. Their adequacy as an answer to the historical
-equality question remains open to independent assessment.
+Lean checks the completion-core, sparse-sumset, and earlier rank-two
+criteria as equivalences. The general theorems use an eventual condition
+on targets. Independent assessment of their adequacy as answers to the
+historical equality question is pending.
 
 ## Replay
 

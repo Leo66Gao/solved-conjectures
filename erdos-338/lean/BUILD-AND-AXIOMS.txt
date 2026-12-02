@@ -1,5 +1,8 @@
 Erdős #338 | Lean build and axiom audit
 
+This record covers the original packet and the sparse-trace extension.
+See ../part-iii/VERIFICATION.txt for the later completion-core replay.
+
 Lean (version 4.34.0, x86_64-unknown-linux-gnu, commit 293d5d0c0c3f3dded4688b3ccd6a33939ac5102b, Release)
 Dependency build: passed (pinned Erdős #335 and Mathlib).
 Project build: 42 modules compiled in a fresh object directory.

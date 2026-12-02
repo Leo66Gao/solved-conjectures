@@ -90,3 +90,15 @@ audit of the sharper growth rate in the separate paper.
   `ResidueExamples.lean` checks both outcomes on nonperiodic bases.
 - `Thinning.lean`, `Samples.lean`, `Quantized.lean`, and `Molecules.lean`
   give the independent ordinary-count test and its stress checks.
+
+## Completion cores (part iii)
+
+- [`FiberCore.lean`](FiberCore.lean) proves the local equivalence between a
+  distinct representation and a nonempty family of facets with no free
+  ridge. The reverse implication uses the strictly convex energy argument.
+- [`FiberPeeling.lean`](FiberPeeling.lean) proves that repeated peeling
+  computes the unique maximal family with no free ridge.
+- [`FiberCatalogue.lean`](FiberCatalogue.lean#L17) transfers the criterion
+  to the original least-order definitions. The
+  [verification record](../part-iii/VERIFICATION.txt) gives the build and
+  axiom checks for this extension.
