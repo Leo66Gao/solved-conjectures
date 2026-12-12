@@ -1,0 +1,231 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=23mm,bottom=24mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,microtype,xcolor}
+\definecolor{ink}{HTML}{174862}
+\usepackage[colorlinks=true,urlcolor=ink,citecolor=ink,linkcolor=ink]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink} FOUR LINEAR FORMS}
+\fancyhead[R]{\small\color{ink} RESEARCH DRAFT \enspace / \enspace 12 DEC 2026}
+\fancyfoot[C]{\thepage}\setlength{\headheight}{15pt}
+\DeclareMathOperator{\per}{per}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\Sym}{Sym}
+\newcommand{\E}{\mathbb E}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newtheorem{thm}{Theorem}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{prop}[thm]{Proposition}
+\setlength{\parskip}{3pt}\setlength{\parindent}{1.2em}
+\allowdisplaybreaks
+\begin{document}
+\begin{center}
+{\Large\bfseries Pate's permanent inequality in order four}\\[7pt]
+{\normalsize A rank-one compression and signed-cycle argument}\\[7pt]
+{\small Project Prometheus II \enspace$\cdot$\enspace Research draft, revision 3}\\
+{\small Machine-generated manuscript for independent verification. Not peer reviewed.}
+\end{center}
+
+\noindent\textbf{Abstract.}
+For every complex Hermitian positive semidefinite matrix $A$ of order at most four and every positive integer $k$ we prove
+$\per(A\otimes J_k)\ge(k!)^n(\per A)^k$, where $n$ is the order of $A$ and $J_k$ is the all-ones matrix. The key is to remove one factor from a product of linear forms by comparing a binomial weight with a geometric sequence. In order three this yields a quantitative gain over the permanent. In order four we average over the four possible removals; the gain absorbs the signed contributions of the cycles by a Schur-complement estimate. We obtain a strict quantitative bound for nondiagonal correlation matrices, and the corresponding max-product bound of Yuan and Parrilo. We do not settle the conjectures in arbitrary order.
+
+\section{Statement and strategy}
+For an $n\times n$ positive semidefinite Hermitian matrix $A=(a_{ij})$ define
+\[
+ F_k(A)=\frac{\per(A\otimes J_k)}{(k!)^n},\qquad
+ L(A)=\sum_{i<j}|a_{ij}|^2\prod_{r\notin\{i,j\}}a_{rr}.
+\]
+Thus $L$ collects just the single-transposition contributions to the permanent.
+\begin{thm}\label{main}
+If $1\le n\le4$ and $k\ge1$ is an integer, then $F_k(A)\ge(\per A)^k$.
+More precisely, for $k\ge3$,
+\begin{equation}\label{target}
+ F_k(A)^{1/k}\ \ge\ \per A+\lambda_n L(A),
+ \qquad
+ \lambda_1=0,\quad\lambda_2=0.714,\quad\lambda_3=0.22,\quad\lambda_4=0.005.
+\end{equation}
+All decimals in the proof are exact rationals. No optimality of the constants is asserted.
+\end{thm}
+The first inequality is Pate's conjecture \cite{P,YP} restricted to these orders. The corresponding complex max-product conjecture \cite[Conj.\ 5.1]{YP} follows by taking $k\to\infty$; we give the details below. The proof uses no permanent dominance conjecture, external computer calculation, or assumption of entrywise nonnegativity.
+
+Write $A=V^*V$ with unit columns $v_i$ when $A$ is a correlation matrix. It suffices to prove the results for correlation matrices: if a diagonal entry vanishes the entire row and column vanish and both sides of \eqref{target} are zero. Otherwise under $A\mapsto DAD$ for positive diagonal $D$, all of $F_k^{1/k}$, $\per$ and $L$ scale by $(\det D)^2$.
+
+Let $f(z)=\prod_i v_i^*z$. Use the Gaussian norm $\norm{g}^2=\E|g(Z)|^2$ for a standard complex Gaussian vector $Z$ with $\E ZZ^*=I$. The monomials $z^\alpha/\sqrt{\alpha!}$ are orthonormal. Pairing the linear factors with conjugate factors gives
+\begin{equation}\label{gauss}
+ \norm{f^k}^2=(k!)^n F_k(A),\qquad \norm f^2=\per A.
+\end{equation}
+This holds for any Gram representation, irrespective of rank, by the Gaussian moment formula.
+
+\section{Removing one form}
+For a correlation matrix of order $n\ge2$ and an index $i$, form the smaller positive semidefinite matrix
+\[
+ B_i(\theta)=(a_{jr}+\theta a_{ji}a_{ir})_{j,r\ne i}.
+\]
+\begin{lem}\label{remove}
+If $t=1+\theta\ge1$ and $t^{(n-1)k}\le\binom{nk}{k}$, then
+\[
+ F_k(A)\ge F_k(B_i(\theta)).
+\]
+\end{lem}
+\begin{proof}
+Take the $i$th linear form to be the coordinate $y$, and denote the product of the other forms by $g(z,y)$. Write $g(z,y)^k=\sum_{m=0}^{(n-1)k}y^m Q_m(z)$. Multiplying by $y^k$ and using \eqref{gauss} gives
+\[
+ F_k(A)=\sum_m\binom{k+m}{k}c_m,\qquad
+ c_m=\frac{m!\norm{Q_m}^2}{(k!)^{n-1}}\ge0.
+\]
+Replacing $y$ in $g$ by $\sqrt t\,y$ gives Gram matrix $B_i(\theta)$, so that $F_k(B_i(\theta))=\sum_m t^m c_m$. Now $\binom{k+m}{k}$ is log-concave in $m$ since the consecutive ratios are $(k+m+1)/(m+1)$. The endpoint inequalities therefore imply $\binom{k+m}{k}\ge t^m$ throughout the interval.
+\end{proof}
+The following constants work simultaneously for all $k\ge3$:
+\begin{equation}\label{t}
+ a=1.714,\qquad g=1.092,\qquad b=0.82.
+\end{equation}
+Indeed, for integer $d\ge2$ the numbers $U_k=\binom{dk}{k}$ are log-convex in $k$, since
+\[
+ \frac{U_{k+1}}{U_k}=
+ \frac{d^d}{(d-1)^{d-1}}\prod_{j=1}^{d-1}\frac{k+j/d}{k+j/(d-1)}
+\]
+is increasing. As $U_0=1$, the roots $U_k^{1/k}$ are nondecreasing. Direct integer arithmetic gives
+\[
+ (1+a)^3<20,\qquad (1+g)^6<84,\qquad (1+b)^9<220.
+\]
+Thus $t=1+g$ is admissible in order three, and $t=1+b$ is admissible in order four. The order-two constant $a$ will be used via a sharper comparison than the removal lemma.
+
+\section{The gain in orders two and three}
+Assume $k\ge3$ until Section 5. For order two let $x=|a_{12}|^2\le1$. Counting permutations according to the number of copies sent across the two blocks gives
+\[
+ F_k(A)=\sum_{j=0}^k\binom{k}{j}^2x^j\ \ge\ (1+ax)^k.
+\]
+For the inequality, the coefficients of the difference are $\binom{k}{j}(\binom{k}{j}-a^j)$. They are first nonnegative and then nonpositive: $\binom{k}{j}/a^j$ is log-concave and starts at one. Their sum is $\binom{2k}{k}-(1+a)^k>0$ by \eqref{t} and Vandermonde's identity. Multiplying by the nonincreasing weights $x^j$ preserves nonnegativity of the sum. This proves \eqref{target} in order two, including its non-normalized version by homogeneity.
+
+In order three let $x=|a_{12}|^2$, $y=|a_{13}|^2$, $z=|a_{23}|^2$ and $R=\Re(a_{12}a_{23}a_{31})$. Renumber to make $z$ the largest. By Lemma~\ref{remove} at index 1 and the just-proved order-two bound,
+\begin{align*}
+ F_k(A)^{1/k}
+ &\ge (1+gx)(1+gy)+a|a_{23}+g a_{21}a_{13}|^2,\\
+ F_k(A)^{1/k}-\per A
+ &\ge (g-1)(x+y)+(a-1)z+(1+a)g^2xy+2(ag-1)R\\
+ &\ge (g-1)(x+y)+c z,\qquad
+ c=a-1-\frac{(ag-1)^2}{(1+a)g^2}.
+\end{align*}
+The last step completes a square using $R\ge-\sqrt{xyz}$. Here
+\[
+ c=\frac{48466000}{101135853}>g-1,\qquad
+ (2(g-1)+c)/3>0.22.
+\]
+Since $z\ge(x+y+z)/3$, this proves the order-three assertion. The size of this gain will be important: $0.22\cdot0.82=0.1804>1-0.82$.
+
+\section{Averaging the four removals}
+Now $A$ is a correlation matrix of order four. Write $x_{ij}=|a_{ij}|^2$ and $R_{ijk}=\Re(a_{ij}a_{jk}a_{ki})$. Define $u,v,w,z$ by grouping the terms of the permanent:
+\[
+ \per A=1+u+v+w+z,\quad
+ u=\sum_{i<j}x_{ij},\quad v=2\sum_{i<j<k}R_{ijk}.
+\]
+Here $w$ is the sum of $x_{ij}x_{kr}$ over the three partitions into two pairs, and $z$ is the sum of the six directed four-cycle products. In particular $z$ is real and $w\ge0$. For fixed $i$, the other three indices are denoted by $j,k,r$; put
+\[
+ p_i=\sum_{\substack{j<k\\j,k\ne i}}x_{ij}x_{ik},\qquad
+ h_i=2\sum_{r\ne i} x_{ir} R_{ijk}
+ \quad(\{j,k\}=\{1,2,3,4\}\setminus\{i,r\}),\qquad
+ m_i=\prod_{j\ne i}x_{ij}.
+\]
+Use $p,h,m$ for their sums over $i$. Set $B_i=B_i(b)$, $\lambda=0.22$, $\varepsilon=1-b=0.18$.
+
+\subsection{Two expansion identities}
+We have
+\begin{align}
+ \sum_i\per B_i&=4+2u+v+b(2u+3v+4w+4z)+2b^2(p+h)+6b^3m,\label{Bp}\\
+ \sum_i L(B_i)&=2u+b(3v+4w)+b^2(p+h)+3b^3m.\label{Bl}
+\end{align}
+For \eqref{Bp}, the constant term counts each permutation of four by its number of fixed points. In the coefficient of $b$, one edge $j\to r$ of a permutation of the other three vertices is replaced by $j\to i\to r$. This counts each permutation by the number of moved vertices, including the case $j=r$. For the coefficient of $b^2$, choose the one row and one column not using the rank-one term. If their labels agree, the two completions give $2p_i$ in total over those choices. If the labels differ, both orientations and the two completions give $2h_i$ in total. The all-rank-one coefficient is $6m_i$. For \eqref{Bl} simply expand each product
+\[
+ |a_{jk}+b a_{ji}a_{ik}|^2(1+b x_{ir})
+ =(x_{jk}+2b R_{ijk}+b^2 x_{ij}x_{ik})(1+b x_{ir}).
+\]
+Each pair occurs in two complementary triples, each triangle has three choices of $i$, and each partition into pairs has four choices of $i$.
+
+By applying the removal lemma and the order-three result to each $B_i$, we get
+\begin{align}
+ 4(F_k(A)^{1/k}-\per A)
+ &\ge E:=\sum_i\left(\per B_i+\lambda L(B_i)-\per A\right)\notag\\
+ &=2(\lambda-\varepsilon)u+3(\lambda b-\varepsilon)v+
+ 4(\lambda b-\varepsilon)w-4\varepsilon z
+ +(2+\lambda)b^2(p+h+3bm).\label{E}
+\end{align}
+
+\subsection{Controlling all the signs}
+The following bounds hold without any sign assumption on the entries:
+\begin{equation}\label{bounds}
+ 3v\ge-2u,\qquad z\le p/2,\qquad p+h\ge9m,\qquad
+ |h|\le\sqrt{24um}.
+\end{equation}
+For the first, $A-I$ has eigenvalues at least $-1$, so $\Tr(A-I)^3\ge-\Tr(A-I)^2$; the two traces are $3v$ and $2u$. For the second, a four-cycle and its reverse contribute at most twice the product of the four edge moduli. By arithmetic--geometric means this is at most half the sum of the four products of adjacent squared edge moduli. Each of the twelve such adjacent pairs occurs in precisely one unoriented four-cycle.
+
+For the third bound, fix $i$ and use diagonal unitary conjugation to make $a_{ij}=r_j\ge0$ for all $j\ne i$. Neither $x_{jk}$ nor $R_{ijk}$ is changed. Put $D=A_{\widehat i,\widehat i}$, deleting row and column $i$, and write $\mathbf r=(r_j)_{j\ne i}$. The Schur complement gives $D\succeq\mathbf r\mathbf r^*$. Put $t_j=\prod_{\ell\notin\{i,j\}}r_\ell$; then
+\[
+ p_i+h_i=\mathbf t^*D\mathbf t
+ \ge|\mathbf r^*\mathbf t|^2=9m_i.
+\]
+This needs no division by a correlation and remains true when some entries vanish.
+
+Finally let $W=\sum\sqrt{x_{ij}x_{kr}}$ over the three partitions into pairs. For each fixed $i$,
+\[
+ |h_i|\le2\sum_{r\ne i}x_{ir}\sqrt{x_{ij}x_{ik}x_{jk}}=2\sqrt{m_i}\,W.
+\]
+Since $W^2\le3w$ and $2w\le u$ (each $x_{ij}\le1$), summation and Cauchy--Schwarz give $|h|\le4W\sqrt{m}\le\sqrt{24um}$.
+
+\subsection{Closing the estimate}
+Since $\lambda b-\varepsilon>0$, the first two bounds of \eqref{bounds} and $w\ge0$ imply
+\[
+ E\ge 2\lambda\varepsilon u-2\varepsilon p+(2+\lambda)b^2(p+h+3bm).
+\]
+Put $C=(2+\lambda)b^2$; then $C-2\varepsilon>0$. Rewriting $-2\varepsilon p=-2\varepsilon(p+h)+2\varepsilon h$ and using the other two bounds in \eqref{bounds} yields
+\begin{align*}
+ E &\ge 2\lambda\varepsilon u+2\varepsilon h+D_0 m,\qquad
+ D_0=C(9+3b)-18\varepsilon=\frac{86666643}{6250000}>0,\\
+ &\ge 2\lambda\varepsilon u-2\varepsilon\sqrt{24um}+D_0m
+ \ \ge\ \left(2\lambda\varepsilon-\frac{24\varepsilon^2}{D_0}\right)u.
+\end{align*}
+The final coefficient divided by four is
+$278333073/48148135000>1/200$. This proves \eqref{target} in order four for every $k\ge3$.
+
+\section{The remaining exponents and the maximum}
+The exponent $k=1$ is equality. For completeness, here is a proof of the known $k=2$ case in all orders. Assume $\norm f^2=1$ by rescaling, with the zero case automatic. Write $Y_j$ for the matrix of coefficients of the bidegree $(j,n-j)$ part of $f(z+w)$ in orthonormal monomial bases, and $S_j=Y_jY_j^*$. Then
+\[
+ \Tr S_j=\binom nj,\qquad \rank S_j\le\binom nj,\qquad
+ \norm{f^2}^2=\sum_{j=0}^n\Tr S_j^2.
+\]
+The trace is obtained by splitting each monomial and summing the binomial weights. The rank bound follows by selecting the $j$ linear factors evaluated at $z$ in the expanded product: each selection gives a rank-one term. 
+For the last identity let $M_h$ denote multiplication by a polynomial $h$. In the Gaussian inner product (linear in its second argument), the adjoint on polynomials is $M_h^*=\overline h(\partial)$, where only the coefficients are conjugated. By the product rule,
+\[
+ M_f^*M_f=\sum_\alpha \frac{M_{\partial^\alpha f}M_{\partial^\alpha f}^*}{\alpha!}.
+\]
+Indeed for a monomial of the differentiating polynomial, the binomial coefficient selecting $\alpha$ derivatives on the first factor is exactly the falling factorial divided by $\alpha!$. Apply the quadratic form to $f$. When $|\alpha|=j$, the coefficient of $z^\beta/\sqrt{\beta!}$ in $M_{\partial^\alpha f}^* f$ for $|\beta|=j$ is
+\[
+ \frac{\langle \partial^\alpha f,\partial^\beta f\rangle}{\sqrt{\beta!}}
+ =\sqrt{\alpha!}\,(S_j)_{\beta,\alpha},
+\]
+since row $\alpha$ of $Y_j$ consists of the normalized monomial coefficients of $\partial^\alpha f/\sqrt{\alpha!}$ by Taylor expansion. Summing squared moduli with weight $1/\alpha!$ gives $\sum_j\Tr S_j^2$, proving the last identity. Thus $\Tr S_j^2\ge\binom nj$ by Cauchy--Schwarz, and $\norm{f^2}^2\ge2^n$ as needed.
+
+For $1\le n\le4$ put $r(A)=\max_{\norm z^2=n}|f(z)|^2$. Then
+\[
+ \frac{n!}{n^n}r(A)\le \per A
+ \le \per A+\lambda_n L(A)\le r(A)
+\]
+with $\lambda_1=0$. The first inequality retains the pure $n$th-power term along any maximizing direction in the Gaussian norm. For the last, represent $A$ in $\C^n$ and use the uniform probability measure on the sphere of radius $\sqrt n$. The Gaussian radial factor relating $\norm{f^k}^2$ and the spherical average is $(n)_{nk}/n^{nk}$ with rising factorial notation. The same factor applies to the coordinate product, whose Gaussian norm squared at power $k$ is $(k!)^n$ and whose spherical squared maximum is one. Hence $F_k(A)^{1/k}$ converges to $r(A)$ by the continuous-function $L^p$ limit on the sphere. The result follows from Theorem~\ref{main}.
+
+\enlargethispage{8mm}\section{Scope and independent checks}
+Yuan and Parrilo \cite[Section 5]{YP} formulate both conjectures. Two recent working papers \cite{E3,ER} describe proofs in order three and in rank $d$ with $2d\le n+1$, respectively. The former treats unequal multiplicities via reductions and coefficient arguments; the latter includes a radial approach. These regimes do not cover rank three or four in order four. The present equal-multiplicity argument is independent of those claims. The removal lemma works in general order, but the quantitative signed-cycle estimate here is specific to four. Neither the general conjectures, the unequal-multiplicity version, nor arbitrary pairs of Kronecker factors are claimed. Priority beyond the literature located is unverified.
+
+The included Python script checks all rational constants, expands the compressed permanent and pair polynomial with independent variables for directed edges, and computes repeated permanents directly on finite examples. None of these computations is required for the proof, and they are not a formal verification of it.
+\small\begin{thebibliography}{9}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+\bibitem{YP} C. Yuan and P. A. Parrilo, \emph{Maximizing products of linear forms, and the permanent of positive semidefinite matrices}, Mathematical Programming, published online 2021. \href{https://arxiv.org/abs/2002.04149}{arXiv:2002.04149}, especially Section 5.
+\bibitem{P} T. H. Pate, \emph{An inequality involving permanents of certain direct products}, Linear Algebra Appl. \textbf{57} (1984), 147--155. \href{https://doi.org/10.1016/0024-3795(84)90183-6}{DOI:10.1016/0024-3795(84)90183-6}. Problem formulation used here is that of \cite{YP}.
+\bibitem{E3} L. Eriksson, \emph{Resolution of Pate's 1984 Kronecker-Permanent Conjecture for All $3\times3$ Complex Positive Semidefinite Matrices, Complete $n=2$ Liang-So-Zhang Gram-Compound Duality, and the Dimension-4 Bargmann-Fock Phase Transition}, \href{https://airr.science/papers/ARR-2026-7XV7C3HDW39A095M/}{AIRR working paper 7XV7C3HDW39A095M}, December 2026.
+\bibitem{ER} L. Eriksson, \emph{The Pate-Stieltjes Moment Phenomenon: Exact Elliptic and Hypergeometric Stieltjes Measures for Real-Stable Diagonals and Positive Semidefinite Permanents}, \href{https://airr.science/papers/ARR-2026-4N7VC6EKE2977V5H/}{AIRR working paper 4N7VC6EKE2977V5H}, December 2026.
+\end{thebibliography}
+\end{document}

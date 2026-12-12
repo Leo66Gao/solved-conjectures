@@ -1,0 +1,7 @@
+base 2 2498846293/125000000 < 20
+base 3 20464923860814889/244140625000000 < 84
+base 4 427929800129788411/1953125000000000 < 220
+third-order coefficient 48466000/101135853 fourth-order guaranteed gain 278333073/48148135000
+exact symbolic identities OK; combined polynomial: 143 monomials
+320 direct integer power checks passed (finite tests, not the proof)
+All checks passed.
