@@ -1,0 +1,17 @@
+r=21/25: largest of 9 comparisons = 51484884336/42724609375
+endpoint check: (4, '6/5', 20) OK
+endpoint check: (3, '7/6', 17) OK
+endpoint check: (2, '11/10', 28) OK
+endpoint check: (1, '1', 28) OK
+block inequalities: OK
+colex k=5,t=3: max(v-6u/5) = 9/56
+colex k=5,t=4: max(v-6u/5) = 9/70
+colex k=5,t=5: max(v-6u/5) = 337/3150
+finite reduction: 85 degree/rank pairs, 341829 triples
+exclusions: {'ratio': 180062, 'trace': 154385, 'evaluation': 7382}
+PASS
+Independent endpoints and explicit small shadows: PASS
+Explicit top sets visited: 174535
+Triple exclusions: {'ratio': 180062, 'trace': 154385, 'evaluation': 7382}
+PASS
+Appendix indexing and margins: 3080 finite test pairs; PASS

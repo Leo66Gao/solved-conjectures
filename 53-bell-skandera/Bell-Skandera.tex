@@ -1,0 +1,277 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=23mm,bottom=24mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype,xcolor}
+\definecolor{ink}{HTML}{143C53}
+\definecolor{teal}{HTML}{116961}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,citecolor=teal,pdftitle={Real-rooted integer polynomials and the face numbers of simplicial complexes}]{hyperref}
+\makeatletter
+\def\@oddhead{\small\sffamily\color{ink}ALGEBRAIC COMBINATORICS\hfil BELL--SKANDERA\quad / \quad PROOF DRAFT}
+\def\@oddfoot{\small\sffamily\color{ink}12 December 2026\quad $\cdot$\quad Not peer reviewed\hfil \thepage}
+\makeatother
+\setlength{\headheight}{15pt}
+\setlength{\parskip}{3pt}\setlength{\parindent}{0pt}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}{Lemma}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\B}[2]{\binom{#1}{#2}}
+\newcommand{\dd}{\delta}
+\newcommand{\kk}{K}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\step}[1]{\medskip\textbf{\color{ink}#1}\enspace}
+\newcommand{\head}[1]{{\Large\sffamily\bfseries\color{ink}#1\par}\smallskip}
+\raggedbottom
+\begin{document}
+{\fontsize{23}{26}\selectfont\bfseries\color{ink}Real-rooted integer polynomials and the face numbers of simplicial complexes\par}
+\medskip
+{\large\sffamily\color{teal}A proposed proof of the Bell--Skandera conjecture\par}
+\medskip
+\begin{theorem}\label{main}
+Let $f(z)=1+\sum_{j=1}^d f_jz^j$ have nonnegative integer coefficients and only real zeros. There exists a finite simplicial complex with exactly $f_j$ faces of cardinality $j$ for every $j$, including $f_0=1$.
+\end{theorem}
+This is Conjecture 4.1 of Bell and Skandera \cite{BS}. There is no monicity condition on $f$, and no restriction on its degree. The target is an ordinary simplicial complex, not a multicomplex. The result on initial first differences in \cite{SX} concerns a different vector.
+
+\step{Idea.} Newton's inequalities alone do not account for the rounding in the Kruskal--Katona theorem. We use integrality twice: a trace bound controls the first coefficient, while the value at $-1$ forces a large value at $1$. A supporting geometric progression transports these bounds to each pair of successive coefficients. Near the last ranks, a direct construction using disjoint blocks replaces a continuous approximation. An exact finite calculation handles the small ranks and degrees left over.
+
+\section*{1. Reduction and arithmetic bounds}
+The constant polynomial is realized by $\{\varnothing\}$. Otherwise take $d$ to be the actual degree; all roots are strictly negative. Write
+\[
+ f(z)=\prod_{i=1}^d(1+\lambda_i z),\qquad \lambda_i>0 .
+\]
+Remove all factors $1+z$ and $1+3z+z^2$. Both are monic integral, so the quotient still has integer coefficients, constant term $1$ and negative real roots. The removed factors are realized by a vertex and by an edge together with an isolated vertex, respectively. Joining complexes on disjoint vertex sets multiplies their face polynomials, since a face of a join uniquely splits into its two constituent faces. Thus we may relabel the remaining polynomial $f$ and assume neither factor occurs.
+ 
+Apply Smyth's trace theorem \cite{Sm,Se} to the irreducible factors, with multiplicities, of the monic integral polynomial $X^d f(-1/X)$. Its roots are totally positive algebraic integers. The only possible minimal polynomials with mean trace strictly below $5/3$ are $X-1$ and $X^2-3X+1$, both excluded. Thus $f_1=\sum_i\lambda_i\ge 5d/3$ when $d>0$. Also
+\begin{equation}\label{eval}
+ f(1)^{2/d}
+ =\left(\prod_i [4\lambda_i+(\lambda_i-1)^2]\right)^{1/d}
+ \ge 4f_d^{1/d}+|f(-1)|^{2/d}\ge 5.
+\end{equation}
+The first inequality is generalized H\"older on two terms (equivalently, superadditivity of the geometric mean). The second uses $f_d\ge1$ and the nonzero integer $f(-1)$. These estimates concern the reduced polynomial only.
+\newpage
+\head{2. From arithmetic to the discrete growth test}
+Write $b_j=f_j/\binom dj$. Newton's inequalities make $(b_j)$ log-concave. Since $b_0=1$ and $b_d\ge1$, every $b_j\ge1$. Fix $1\le k<d$ and put
+\[
+ t=d-k,\qquad m=f_k,\qquad n=f_{k+1},\qquad
+ q=\frac{b_{k+1}}{b_k}=\frac{(k+1)n}{tm},\qquad r=1/q.
+\]
+The ratios $b_{j+1}/b_j$ decrease weakly, so $b_j\le b_k q^{j-k}$ on \emph{both} sides of $k$. Apply this at $j=0,1$ and sum it with weights $\binom dj$, using \eqref{eval}:
+\begin{equation}\label{env}
+ \frac{b_k}{q^k}\ \ge\
+ \max\left\{1,\ \frac{5r}{3},\ g(r)^d\right\},
+ \qquad g(r)=\frac{\sqrt 5\,r}{1+r}.
+\end{equation}
+
+\step{The discrete test.} For integers $k\ge1$ and $m\ge1$, expand $m$ greedily as $\sum_{i=s}^k\binom{a_i}i$ with $a_k>\dots>a_s\ge s$, and let $K_k(m)=\sum_{i=s}^k\binom{a_i}{i+1}$; put $K_k(0)=0$. By Kruskal--Katona \cite{BS,MW}, it suffices to show $n\le K_k(m)$ at every rank. Equivalently, for this single inequality one may exhibit $n$ distinct $(k+1)$-sets whose lower shadow (all their $k$-subsets) contains at most $m$ sets. Different ranks need not use the same witness family.
+
+Rank one is immediate: $f_1^2-2f_2=\sum_i\lambda_i^2\ge f_1^2/d\ge f_1$ by Cauchy--Schwarz and $f_1\ge d$. Henceforth $2\le k<d$.
+
+For $m=\binom{x}k$ with real $x\ge k$, the Shing--Xie estimate \cite[Theorem 3.1 and its rank-two argument]{SX} is
+\begin{equation}\label{add}
+ K_k(m)\ \ge\ m\,\frac{x-k-\dd}{k+1},
+ \qquad \dd=\begin{cases}3/4&k=2,\\1&k\ge3.\end{cases}
+\end{equation}
+We include a derivation in the Appendix. Since $n=tmq/(k+1)$, it suffices that $m\ge\binom{k+\dd+tq}{k}$. Dividing this last inequality by $\binom dk q^k$ gives the sufficient test
+\begin{equation}\label{product}
+ L_\dd(d,t,r):=\prod_{j=1}^k\frac{t+(j+\dd)r}{t+j}\ \le\ \frac{b_k}{q^k}.
+\end{equation}
+For $r\le 3/5$ one has $L_\dd\le1$. Indeed the product increases with $r$. At $3/5$ the two numerator factors for $k=2$ are $t+1.05,t+1.65$, whose product is smaller than $(t+1)(t+2)$. For $k\ge3$ the first three are $t+1.2,t+1.8,t+2.4$, whose product is smaller than $(t+1)(t+2)(t+3)$ by expansion. Each remaining factor ratio is below one.
+\newpage
+\head{3. Bounding the product on entire intervals}
+Call a pair $(d,k)$ \emph{large} if $d\ge13$ and $t\ge3$, or if $d\ge28$. All other pairs are handled in Section 5. For large pairs the following endpoints suffice:
+\[
+\begin{array}{c|c|c|c}
+ t &\text{minimum } d & R & D\text{ for the endpoint comparison}\\\hline
+ \ge4&13&6/5&20\\
+ 3&13&7/6&17\\
+ 2&28&11/10&28\\
+ 1&28&1&28
+\end{array}
+\]
+We prove \eqref{product} for $3/5\le r\le R$.
+
+\step{Why endpoint checks suffice.}
+As a function of $y=\log r$, $\log L_\dd$ is convex: each nonconstant term is $\log(t+(j+\dd)e^y)$. The functions $\log(5r/3)$ and $d\log g(r)$ are affine and concave, respectively. On $[3/5,21/25]$ compare $L_\dd$ to $5r/3$; on $[21/25,R]$ compare it to $g(r)^d$. For each comparison, the difference of the logarithms is convex in $y$, so an upper bound of zero at the two ends suffices. At $3/5$ the first comparison has already been proved.
+
+\step{The junction $r=21/25$.} We can increase $\dd$ to $1$. The factors of $L_1$ are $1+(21-4j)/(25(t+j))$; only the first five exceed one. For $1\le t\le8$ one has $k\ge13-t\ge5$, so the product is at most that for $d=13$ at that $t$. For $t\ge9$ keep just the first five and set $t=9$. The largest of these nine rational products is $51484884336/42724609375<5/4$. Both $5r/3$ and $g(r)^{13}$ exceed $5/4$, and $g(r)>1$.
+
+\step{The right endpoints.} For fixed $d$ and $r\ge1$, $L_1$ increases as $t$ decreases: every factor $1+((r-1)j+r)/(t+j)$ increases and a factor is added. Thus only $t=4,3,2,1$ need checking in their respective rows. For each of these, set $c=t+(1-t)R>0$; then
+\[
+ \frac{L_1(d+1,t,R)}{L_1(d,t,R)}=R+\frac{c}{d+1}.
+\]
+This decreases with $d$. In each row direct substitution gives $R+c/(D+1)<g(R)$; in the first two rows also $R+c/D>g(R)$. Thus $L_1(d,t,R)/g(R)^d$ attains its maximum in the indicated range at $D$. The four finite inequalities $L_1(D,t,R)^2<g(R)^{2D}$ are checked with rational arithmetic in both supplied scripts.
+
+Together with \eqref{env}, this proves the required growth inequality for each large pair with $r\le R$.
+
+\newpage
+\head{4. A discrete construction near the last ranks}
+We keep the large-pair hypothesis and now take $r\ge R$. If $t=1$, then $r\ge1$ implies $m\ge dn$, so take $n$ disjoint $d$-sets. If $t\ge6$, then $r\ge6/5$ and $tq\le 5t/6\le t-1$. Since $b_k\ge1$ gives $x\ge d$, \eqref{add} suffices. This leaves $2\le t\le5$.
+
+\begin{lemma}\label{block}
+Let $2\le t\le5$, $k\ge6$, $d=k+t$. For an initial segment of the $(k+1)$-subsets of a $d$-set in colexicographic order, write $u$ for the fraction of all such subsets selected and $v$ for the fraction of all $k$-subsets in its lower shadow. Then
+\[
+ v\le\tfrac15+\tfrac65u,\qquad v-u\le\tfrac13.
+\]
+\end{lemma}
+\begin{proof}
+The second estimate follows by intersecting the first with $v\le1$. For $t=2$, choosing $h$ of the $d$ possible $(d-1)$-sets gives $u=h/d$ and $v=1-\binom{d-h}{2}/\binom d2$. Hence
+\[
+ \frac{v-u}{1+u}=\frac{d}{d-1}\frac{u(1-u)}{1+u}
+ \le\frac87(3-2\sqrt2)<\frac15
+\]
+since $d\ge8$. For $t=3,4,5$ we also establish the base $k=5$: the maxima of $v-6u/5$ over all segment sizes are respectively $9/56,\ 9/70,\ 337/3150$. These use only the subsets of sets of size at most ten, checked by direct enumeration in \texttt{replay.py}.
+
+Proceed by induction on $d$ for $k\ge6$, $t\ge3$. Colex lists the sets not containing $d$ first. If the segment lies in this first block, let $u',v'$ be the normalized fractions there, for $(k,t-1)$. Then
+\[
+ u=\frac{t-1}{d}u',\quad v=\frac{t}{d}v',\qquad
+ v-\tfrac65u\le \frac{t+6u'}{5d}\le\tfrac15 .
+\]
+Otherwise all the $k$-sets avoiding $d$ are in the shadow. Removing $d$ from the selected sets in the second block gives a segment for $(k-1,t)$ with fractions $u',v'$. Now
+\[
+ u=\frac{t-1+(k+1)u'}{d},\quad v=\frac{t+kv'}d,\qquad
+ v-\tfrac65u\le\frac{6-t+k-6u'}{5d}\le\tfrac15 ,
+\]
+using $t\ge3$. This completes the induction.
+\end{proof}
+\newpage
+\head{4.1. Assembling the blocks}
+Set $z=b_{k+1}=n/\binom d{k+1}$. If $z\le1$ the desired family fits on a single $d$-set because $m\ge\binom dk$. Otherwise write $z=h+u$, $h=\lfloor z\rfloor\ge1$. Use $h$ disjoint blocks of $d$ vertices, including all $(k+1)$-sets in each, and a disjoint final block with fraction $u$ selected in colex order. Its size $u\binom d{k+1}$ is an integer. The entire shadow has size $(h+v)\binom dk$, where Lemma~\ref{block} applies since $k=d-t\ge8$.
+
+If $r\ge6/5$ then $h+v\le h+1/5+6u/5\le6z/5\le b_k$. For $t=2,3$ and $R\le r\le6/5$, \eqref{env} gives
+\[
+ b_k-z\ge r^{t-1}(r-1)\left(\frac{\sqrt5}{1+r}\right)^d >\frac13 .
+\]
+For the last inequality set $d$ to its minimum $28$ or $13$, respectively, since $\sqrt5>1+r$. The logarithm of the resulting expression is concave in $\log r$: both $\log(r-1)$ and $-\log(1+r)$ are concave in that variable when $r>1$. The endpoints $R,6/5$ give the strict inequality by squaring. Thus $h+v\le z+1/3\le b_k$ in all remaining cases. This finishes the large pairs.
+
+\head{5. An exhaustive finite exclusion}
+The remaining pairs have $3\le d\le12$, $2\le k<d$, or $13\le d\le27$, $k=d-2,d-1$. We already handled $r\le3/5$, so $q\le5/3$. A violation would require, by \eqref{add},
+\[
+ C=\binom dk\le m\le\left\lfloor\binom{k+1+5t/3}{k}\right\rfloor,\qquad
+ q\ge q_0=\frac{(k+1)(K_k(m)+1)}{tm}.
+\]
+This covers arbitrarily large integral coefficients: the upper bound applies only to a violating $m$. Put $B=m/C$. Outside the cases $q_0>5/3$ and $B<(5/3)q_0^{k-1}$, \eqref{env} requires
+\[
+ B\ge q^k\left(\frac{\sqrt5}{1+q}\right)^d
+ \ge \min_{w\in\{q_0,\,5/3\}} w^k\left(\frac{\sqrt5}{1+w}\right)^d .
+\]
+The logarithm of the function minimized is concave in $\log w$, justifying the last step. As detailed on the next page, all the remaining triples violate this last necessary condition. Thus there are no exceptions. Kruskal--Katona and restoration of the removed factors prove Theorem~\ref{main}. \hfill$\square$
+\newpage
+\head{5.1. Exact certificate and independent replay}
+All that is required for the finite exclusion is the following integer loop. In the bound for $m$ the generalized binomial is rounded down by exact integer division. No root finding, numerical tolerances or enumeration of polynomials is involved.
+\begin{verbatim}
+for each remaining (d,k):
+    t = d-k;  C = binomial(d,k)
+    M = product(5*t + 3*(j+1), j=1..k) // (3^k * k!)
+    for m = C..M:
+        U = (k+1) * (K_k(m)+1);  V = t*m
+        if 3*U > 5*V: continue
+        if 3*m*V^(k-1) < 5*C*U^(k-1): continue
+        for (a,b) in [(U,V), (5,3)]:
+            assert 5^d*C^2*a^(2*k)*b^(2*t) > m^2*(a+b)^(2*d)
+\end{verbatim}
+The assertions are the squares of the strict inequalities at $w=a/b$ after clearing denominators. In particular, equality is never excluded by treating it as strict.
+\begin{center}
+\begin{tabular}{lr}\toprule
+Exclusion on 85 degree/rank pairs & Triples $(d,k,m)$\\\midrule
+Ratio $q_0>5/3$ & 180,062\\
+Trace bound & 154,385\\
+Both endpoint assertions & 7,382\\\midrule
+Total &341,829\\\bottomrule
+\end{tabular}
+\end{center}
+
+Two independent scripts check the main reduction. Both run with stock Python 3.9 or later:
+\begin{verbatim}
+python3 verify.py
+python3 replay.py
+\end{verbatim}
+The first uses greedy binomial raising. The second never computes this raising. It constructs actual colex segments, adding one set at a time and inserting all its immediate subsets into a set. When the shadow size first exceeds $m$, the current segment size is $K_k(m)+1$ by Kruskal--Katona. Across the 85 pairs this takes 174,535 additions of top sets. Both methods give the same three counts. The two endpoint checks use, respectively, the product and generalized-binomial forms of \eqref{product}. The two small-shadow checks use, respectively, the binomial decomposition and explicit families. An optional third script, \texttt{appendix.py}, tests the indexing and arithmetic of the auxiliary estimate; the proof of that estimate does not depend on these tests.
+
+\step{Scope.} The scripts certify the finite comparisons; the infinite reduction is mathematical, not formalized in a proof assistant. No special assertion about the resulting complex being pure, balanced, flag or a polytope boundary is required or made. In particular the disjoint blocks in Section 4 only certify individual inequalities; the simultaneous existence statement comes from Kruskal--Katona.
+
+\newpage
+\head{Appendix. Checking the Shing--Xie estimate}
+This appendix gives a condensed verification of \eqref{add}, following the discrete argument of Shing and Xie \cite[Section 3]{SX}, including their complementary-rank reduction. The bound is theirs, not a novelty claim of this note.
+
+For rank $p$ set $F_p(y)=\binom{x}{p+1}$ when $y=\binom xp$, $x\ge p-1$. This is convex since its derivative for $y>0$ is
+\[
+ \frac{1}{p+1}\left(x-p+\left(\sum_{j=0}^{p-1}(x-j)^{-1}\right)^{-1}\right),
+\]
+increasing with $x$. Write $m=M+s$ where $a$ is the largest integer with $M=\binom ap\le m$, $0\le s<\binom a{p-1}$. The chord between consecutive integer tops $a,a+1$ gives
+\[
+ F_p(m)-K_p(m)\le \frac{a-p+1}{p}s-K_{p-1}(s).
+\]
+Here rank one is exact. For $p=2$ the right side is $s(a-s)/2\le m/4$, since $(a-2s)(a-2s-1)\ge0$. This gives the sharper $\delta=3/4$ at rank two. Otherwise the claim is automatic when $s=0$ or $a=p$; in the latter case $x<p+1$.
+
+For $s>0$ write $s=\binom y{p-1}$. Then $s\le\binom a{p-1}(y/a)^{p-1}$. At $p=3$, the chord bound is at most $s/4+s(a-y)/3$. If $a\ge5$, maximizing $(a-y)(y/a)^2$ gives $s(a-y)/(3M)\le4a/[27(a-2)]\le20/81<1/4$. For $a=4$ and $m=4,\dots,9$, the raises are $1,1,1,2,2,3$; substitution gives $\binom{4+4K_3(m)/m}{3}\ge m$ as desired.
+
+Induct now on $p\ge4$. For $a\ge2p$ the chord and induction at $p-1$ yield
+\[
+ \frac{(p+1)(F_p(m)-K_p(m))-s}{M}
+ \le\frac{(p+1)(a-y)+1}{a-p+1}\left(\frac ya\right)^{p-1}.
+\]
+Maximization over $0\le y\le a$ bounds this by
+\[
+ \frac{(p+1)a}{p(a-p+1)}\left(1-\frac1p\right)^{p-1}
+ \left(1+\frac1{a(p+1)}\right)^p\le 2\cdot\frac{27}{64}\cdot\frac{10}{9}<1 .
+\]
+Indeed the middle factor decreases with $p$ and the last is bounded by the geometric series with ratio $p/[a(p+1)]\le1/10$.
+
+\newpage
+\head{Appendix, continued. Small leading digit}
+Let $a=p+\ell$, $1\le\ell<p$, and $c=\ell/p+1/[p(p+1)]$. It suffices by the chord that $cs-K_{p-1}(s)\le M/(p+1)$. For digit $i$ the function $c\binom Ai-\binom A{i+1}$ has forward difference $\binom A{i-1}(c-(A-i+1)/i)$, so an integer maximum occurs at $A_i=\lfloor i(1+c)\rfloor=\lfloor ai/p\rfloor$ for $1\le i<p$. Thus it suffices to bound the sum $S$ of these $p-1$ maxima, including zero digits. For $\ell=1$, $S=(p-1)c<1=M/(p+1)$.
+
+For $\ell\ge2$, put $N_j=\lceil aj/\ell\rceil-1$ for $1\le j<\ell$, $L=\sum_j\binom{N_j}j$. These are valid increasing binomial digits. Grouping by $j=\lfloor\ell i/p\rfloor$ gives
+\[
+ \sum_{i=0}^{p-1}\binom{A_i}{i}=\binom{a-1}\ell-K_{\ell-1}(L),\qquad
+ \sum_{i=0}^{p-1}\binom{A_i}{i+1}=\binom{a-1}{\ell-1}-1-L .
+\]
+Indeed group $j$ starts at $i=\lceil pj/\ell\rceil$ and ends immediately before $\lceil p(j+1)/\ell\rceil$. Sum $\binom{i+j}j$ and $\binom{i+j}{j-1}$ by the hockey-stick identity (the latter summand is zero for $j=0$); at each internal boundary Pascal's identity leaves $-\binom{N_j}{j+1}$ and $-\binom{N_j}j$ respectively. Taking $A_0=0$ and subtracting the $i=0$ contribution gives
+\[
+ S=\frac{M}{a(p+1)}+1-c+L-cK_{\ell-1}(L).
+\]
+Write $L=\binom y{\ell-1}$, $y<a$, since its largest digit is at most $a-2$. Induction, $\ell+\ell/c<a$, and maximization of $(a-y)(y/a)^{\ell-1}$ give
+\[
+ L-cK_{\ell-1}(L)\le\frac{c}{\ell}(a-y)\binom y{\ell-1}
+ \le\frac{M}{p+1}\frac{ca}{\ell}(1-1/\ell)^{\ell-1}.
+\]
+For $\ell\ge4$, $ca/\ell<2$ (use $p\ge\ell+1$), so $M/(p+1)-S$ is at least $(8/9-54/64)M/(p+1)-1>0$ when $M/(p+1)\ge30$. This holds except at $(p,\ell)=(5,4)$ by monotonicity of $\binom{p+\ell}\ell/(p+1)$ in both indices.
+
+For $\ell=2$ the lower bound for $M/(p+1)-S$ from the preceding display is $(p-6)(2p^2+p-2)/[8p(p+1)]$, nonnegative for $p\ge6$. For $\ell=3$ it is
+$(15p^4+23p^3-326p^2-120p+360)/[162p(p+1)]$, positive for $p\ge5$ by expansion at $5$. At $(p,\ell)=(4,2),(5,2),(4,3),(5,4)$ direct digit substitution gives actual margins $3/5,11/15,9/5,43/6$ respectively. This proves \eqref{add}.\hfill$\square$
+
+\newpage
+\head{Sources and status}
+The original conjecture is stated explicitly in the authors' manuscript \cite{BS}. The recent counterexamples of \cite{CW} concern a proposed decomposition, not the conjecture. The present argument does not assume that decomposition, or pass from the existence of a first-difference complex to the existence of the complex of original coefficients. It uses the discrete estimate of \cite{SX} and the trace input of \cite{Sm,Se}.
+
+This is an AI-generated mathematical proof draft. The supporting calculations are independently reproducible. The draft has not been peer reviewed. No earlier full resolution was found in the literature searched; this is not a guarantee of priority.
+
+\begin{thebibliography}{9}
+\bibitem{BS}
+J. Bell and M. Skandera.
+\emph{Multicomplexes and polynomials with real zeros}.
+Discrete Mathematics \textbf{307} (2007), 668--682.
+\href{https://doi.org/10.1016/j.disc.2006.07.020}{DOI: 10.1016/j.disc.2006.07.020}.
+\href{https://www.lehigh.edu/~mas906/papers/logc.pdf}{Authors' manuscript}, Question 1.1 and Conjecture 4.1.
+\bibitem{MW}
+L. Mu and V. Welker.
+\emph{On a question about real-rooted polynomials and $f$-polynomials of simplicial complexes}.
+Advances in Applied Mathematics \textbf{175} (2026), 103041. \href{https://doi.org/10.1016/j.aam.2026.103041}{DOI: 10.1016/j.aam.2026.103041}.
+\href{https://arxiv.org/abs/2503.24076}{arXiv:2503.24076}.
+\bibitem{CW}
+F. Liu, Y. Wang and Z. Zhang.
+\emph{Counterexamples to the Mu--Welker recursive decomposition in every degree}.
+\href{https://arxiv.org/abs/2609.23694}{arXiv:2609.23694} (2026).
+\bibitem{SX}
+H. Shing and X. Xie.
+\emph{First differences of real-rooted integer polynomials and simplicial complexes}.
+\href{https://hexagonmath.org/2611.00919v1}{Hexagon 2611.00919v1}, 23 November 2026. Section 3, Theorem 3.1.
+\bibitem{Sm}
+C. J. Smyth.
+\emph{Totally positive algebraic integers of small trace}.
+Annales de l'Institut Fourier \textbf{34} (1984), no.\ 3, 1--28.
+\href{https://doi.org/10.5802/aif.975}{DOI: 10.5802/aif.975}.
+\bibitem{Se}
+J.-P. Serre.
+\emph{Lectures on $N_X(p)$}, Section 4.6, Theorem 4.8 and the discussion immediately following it.
+\href{https://www.college-de-france.fr/media/jean-pierre-serre/UPL9140953003901187132_14___Lectures_on_N_X.pdf}{Coll\`ege de France manuscript}.
+\end{thebibliography}
+\end{document}
