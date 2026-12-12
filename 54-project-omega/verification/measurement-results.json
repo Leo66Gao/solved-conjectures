@@ -1,0 +1,12 @@
+{
+  "max_residual_to_bound": 0.5924913,
+  "measurement_trials": 126,
+  "min_phase_slack": 0.015873,
+  "mixed_phase_trials": 180,
+  "statistics": {
+    "f_upper": 0.04112030456918881,
+    "hypothetical_only": true,
+    "leak_upper": 0.0006150126928903347,
+    "sum_upper": 0.09133421615672538
+  }
+}

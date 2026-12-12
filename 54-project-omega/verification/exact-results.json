@@ -1,0 +1,36 @@
+{
+  "bell_column_total": 1629,
+  "bell_columns": {
+    "2,1": 1,
+    "2,2": 4,
+    "2,3": 12,
+    "2,4": 32,
+    "2,5": 80,
+    "2,6": 192,
+    "2,7": 448,
+    "3,1": 1,
+    "3,2": 6,
+    "3,3": 27,
+    "3,4": 108,
+    "3,5": 405,
+    "4,1": 1,
+    "4,2": 8,
+    "4,3": 48,
+    "4,4": 256
+  },
+  "partitions": {
+    "edges": 22733,
+    "level_pairs": 120,
+    "parent_partitions": 7477,
+    "sequential_ratios": 1500
+  },
+  "phase": {
+    "attainer_pairs": 3570,
+    "telescope_entries": 699008
+  },
+  "rigidity": {
+    "instances": 30,
+    "solutions": "scalar identities only",
+    "unknowns": 197106
+  }
+}

@@ -1,0 +1,414 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=24mm,top=24mm,bottom=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,booktabs,xcolor,hyperref}
+\definecolor{ink}{HTML}{123D57}
+\definecolor{teal}{HTML}{006B66}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=ink,citecolor=teal,pdftitle={The memory of a fallible quantum gate}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt plus 1pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\baselinestretch}{1.06}
+\pagestyle{myheadings}\markright{\small\textsf{PROJECT OMEGA \quad / \quad QUANTUM PROGRAM MEMORY \hfill RESEARCH DRAFT \quad}}
+\newtheorem{thm}{Theorem}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{cor}[thm]{Corollary}
+\newcommand{\C}{\mathbb C}\newcommand{\T}{\mathbb T}
+\newcommand{\E}{\mathbb E}\newcommand{\U}{\mathrm U}
+\newcommand{\Tr}{\operatorname{Tr}}\newcommand{\Span}{\operatorname{span}}
+\newcommand{\rank}{\operatorname{rank}}\newcommand{\ran}{\operatorname{ran}}
+\newcommand{\Id}{\operatorname{id}}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\op}{\mathrm{op}}
+\newcommand{\ket}[1]{|#1\rangle}\newcommand{\bra}[1]{\langle #1|}
+\newcommand{\bs}{\boldsymbol}
+\newcommand{\proj}[1]{\ket{#1}\!\bra{#1}}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\om}{\Omega}
+\newcommand{\norm}[1]{\left\lVert #1\right\rVert}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\poly}{\mathcal P}
+\newcommand{\mc}{\mathcal M}
+\newcommand{\plink}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\band}[1]{\par\smallskip{\color{teal}\sffamily\bfseries #1}\par\nopagebreak}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+{\color{teal}\small\sffamily PROJECT OMEGA \quad/\quad MATHEMATICAL QUANTUM INFORMATION \quad/\quad 12 DEC 2026}
+\par\noindent{\color{ink}\rule{\linewidth}{0.7pt}}
+{\LARGE\bfseries\color{ink} The memory of a fallible quantum gate\par}
+{\large Exact heralding, approximate output and the price of storing dynamics\par}
+\smallskip
+\textit{Independent research draft prepared with AI assistance. Not peer reviewed.}
+\medskip
+\band{Abstract}
+A programmable device receives a quantum state specifying a unitary, not its classical description. It can fail with a visible flag of probability $\delta$ or err on success by trace distance $\epsilon$. We propose a one-shot resource law: at fixed data dimension $d$, the required number of program levels is within constant factors of the number of distinguishable target gates at resolution $\delta+\sqrt\epsilon$. The statement needs no regularity or group structure of the targets and no restrictions on synthesis. For every $t\ge1$ uses of a universal gate on joint data the cost is
+\[
+  \Theta_d\!\left[\left(\frac{t}{\delta+\sqrt\epsilon}\right)^{d^2-1}\right].
+\]
+In particular the exact-on-success exponent matches the 2019 conjecture of Sedl\'ak, Bisio and Ziman, even without covariance. Two routes to the lower bound are given: dephasing the Gram operator of the program and amortizing coherent recycling losses. We also obtain a finite optimum and rigidity for storing $n$ calls of a black box to retrieve $t$ exact uses, and finite sharp bounds for a phase reference. A companion argument gives matching rates for sharp observables even when only outcome statistics are tested. The familiar optimized multiport success ratio itself is not new. It is the converse outside that model and the rigidity of the memory that matter here.
+
+\section{What resource is being counted?}
+A data space is $H=\C^d$, $d\ge2$; a label $g$ designates a channel $X\mapsto U_g X U_g^\dagger$. Global phases are identified. The visible encoder knows $g$ and may prepare \emph{any} density operator $\rho_g$ on $P$ of dimension $N$. A single fixed instrument on $P$ and data $A=H^{\otimes t}$ has a declared success operation and unrestricted failure. Decoding has no other label-dependent input, prior correlations with the encoder or late access to the target. All such inputs count as program memory. Ancillas in fixed states and all fixed processing are free. We count levels; a binary register costs $\lceil\log_2N\rceil$ qubits.
+
+For every label and every pure input on $A$ and a reference, the success probability is at least $1-\delta$ and the normalized successful output has trace distance $\tfrac12\|\cdot\|_1\le\epsilon$ from the ideal output of $U_g^{\otimes t}$. We allow input-dependent success. Purification and discarding give the corresponding statement for mixed inputs. When $\epsilon=0$ the successful map is a scalar times the target channel, by the rank-one Choi ray. In particular it has input-independent success. When $\delta=0$, the error is the half diamond distance. Programs may be mixed, nonlinear or discontinuous functions of $g$. Only integrals require measurability of the quantities integrated. This model does not bound energy, gate count, program preparation cost or classical description length.
+
+\textbf{Two problems must not be conflated.} In the \emph{black-box} problem of Section~\ref{sec:finite}, $U$ is unknown; before receiving the input the encoder may call the same $U$ at most $n$ times in a quantum circuit. The cost there is first the number of black-box uses, not the size $N$ of an arbitrary visible program. We will characterize both optimal success and the memory necessary to attain it in this model.
+
+
+\section{Any set of gates: program dimension equals a packing number}
+For $t=1$ write $\Delta(U,V)$ for the maximum absolute difference in a real or imaginary coordinate of the arrays $(\overline{U_{ij}}U_{kl})_{i,j,k,l}$ and $(\overline{V_{ij}}V_{kl})_{i,j,k,l}$. This is a metric on projective gates. Let $\mathcal P(S,r)$ be the largest size of a subset of $S$ separated pairwise by at least $r$ in this metric. Write $h=\delta+\sqrt\epsilon$.
+
+\begin{thm}[One-shot resource law]\label{th:metric}
+For every nonempty $S\subseteq\mathrm{PU}(d)$ and $0<h\le1/2$, the minimum program dimension satisfies
+\[
+ N_\star(S,\delta,\epsilon)=\Theta_d\big(\mathcal P(S,h)\big).
+\]
+The lower bound requires only the success and fidelity tests on one maximally entangled input per gate. More precisely, for $M$ gates separated by $r>0$, denote mean failure on these inputs by $f$ and mean unnormalized successful weight \emph{orthogonal} to the target by $\ell$. The programs admit a measurement guessing a uniform label with error at most $16d^5(f+2\sqrt\ell)/r$. In particular
+\[
+ N\ \ge\ M\left(1-\frac{16d^5(f+2\sqrt\ell)}{r}\right).
+\]
+\end{thm}
+The constants are deliberately loose. This is a fixed-$d$ law; it is not dimension-uniform. In a regular $\nu$-dimensional family the number of levels grows as $h^{-\nu}$. For arbitrary sets the statement concerns packing itself; no smoothness or limiting dimension is required.
+
+\subsection{Converse: from success to almost commuting matrices}
+Use one column per pure component of each mixed program. Write $X$ for the matrix of program columns scaled by the square root of the component's weight divided by $M$. Then $G=X^\dagger X$ has trace one, rank at most $N$, and total diagonal mass $1/M$ in each label block. Write $V:P\otimes H\to E\otimes H$ for a Stinespring contraction of the successful branch and $L=V(X\otimes I)$. Let $W$ be the block-diagonal gate with the relevant $U_g$ on each column's data block. Project each column-block map onto the line of its target in the Hilbert--Schmidt data factor. Thus
+\[
+  L=(Y\otimes I) W+R,\qquad
+  \|R\|_2^2=d\ell,\quad \|L\|_2^2=d(1-f),\quad
+  \|Y\|_2^2=1-f-\ell .
+\]
+Here $\|\cdot\|_2$ is the Hilbert--Schmidt norm. Indeed vectorizing a map on half of a normalized maximally entangled state divides its Hilbert--Schmidt norm by $\sqrt d$, and the target projection acts identically on the environment. With $A=Y^\dagger Y$, positivity of $G\otimes I-L^\dagger L$ gives it trace norm $df$. Comparing the two Gram matrices by adding and subtracting one mixed product, and using Schatten Cauchy--Schwarz, gives
+\[
+ \big\| W(G\otimes I)-(A\otimes I)W\big\|_1
+ \le d(f+2\sqrt\ell)=:b.
+\]
+Let $D_a$ denote a diagonal matrix of one data entry of $U_g$ across the labels, including repeats. Taking an entry between unit data vectors gives
+$\|D_aG-AD_a\|_1\le b$. Subtracting the adjoint relation multiplied by another entry yields
+\[
+  [D_a^\dagger D_c,G]
+  =D_a^\dagger(D_cG-AD_c)-(D_aG-AD_a)^\dagger D_c .
+\]
+Every such commutator has trace norm at most $2b$. The same holds for the real and imaginary diagonal parts, by taking adjoints. Only a flag loss $f$, not its square root, entered this estimate.
+
+\subsection{Dephasing selected by the separation}
+Choose a real random variable $T$ of density proportional to $(\sin(x/4)/(x/4))^4$. Its characteristic function is zero for $|u|\ge1$, since the Fourier transform is the fourfold convolution of an interval function on $[-1/4,1/4]$. Also $\E |T|<4$: the denominator is $8\pi/3$ by the same convolution at zero, and bounding the numerator integrand by $|x|\min(1,4^4/|x|^4)$ gives an integral at most $32$.
+
+For each real coordinate matrix $B$ above, average conjugation by $\exp(iTB/r)$, independently. The product pinches $G$ exactly to $G_0$, its label-block diagonal, since at least one coordinate kills each off-label entry. For a fixed draw, integration of the conjugation derivative gives trace-norm change at most $|T|\|[B,G]\|_1/r$. Commuting the conjugations and using the triangle inequality over at most $2d^4$ coordinates yields
+\[
+ \|G-G_0\|_1\le 16d^5(f+2\sqrt\ell)/r.
+\]
+Factor $X=J\sqrt G$ by polar decomposition. Apply $J^\dagger$ to the program and measure its label block (complete arbitrarily on the unused orthogonal space). The error is the sum of squared off-block entries of $\sqrt G$, at most
+$\|\sqrt G-\sqrt{G_0}\|_2^2\le\|G-G_0\|_1$. For the last step let $C=\sqrt G$, $D=\sqrt{G_0}$ and $F=C-D$. Testing $C^2-D^2=CF+FD$ against $\operatorname{sign} F$ gives $\Tr |F|(C+D)\ge \Tr F^2$ by diagonalizing $F$. This proves the claimed decoding estimate. Any $M$ equiprobable states in dimension $N$ have guessing probability at most $N/M$ by summing the traces of the POVM effects.
+
+On the assumed successful branch $\ell\le\epsilon$ by testing the target projector. Take $r=64d^5 h$, so $N\ge \mathcal P(S,r)/2$. Splitting cubes in $\mathbb R^{2d^4}$ shows packing numbers at any two fixed multiples of $h$ agree to dimension-dependent factors: a maximal coarse packing covers $S$, and each coarse ball contains only constantly many fine-separated points.
+
+\subsection{Attainment: a coarse label and a fixed correction}
+An $r$-net may be chosen by maximal packing. Write $U_0$ for the center of the chosen cell. Up to phase the residual $R=UU_0^\dagger$ has
+\[
+  \|R-I\|_{\op}^2\le \|R-I\|_2^2
+  =2d(1-|\Tr R|/d)\le 2d^3 r^2 .
+\]
+Indeed the normalized Choi projectors differ in squared Hilbert--Schmidt norm by $2(1-|\Tr R/d|^2)$ and their entries differ by at most $\sqrt2 r/d$. See below for the two choices of $r$.
+
+\textbf{If $\delta\ge\sqrt\epsilon$:} use $d^2$ extra program levels. Expand $R=\sum c_j P_j$ in an orthogonal unitary basis with $P_0=I$ (e.g.\ Weyl matrices). Then $\sum|c_j|^2=1$ and $\sum_{j>0}|c_j|^2\le 2d^2r^2$. The decoder first applies $U_0$ and has success row $(a_jP_j)_j$, with $a_0^2=1-r$ and $a_j^2=r/(d^2-1)$ otherwise. The row times its adjoint is $I$. Sending the normalized vector proportional to $(c_j/a_j)_j$ therefore applies $R$ exactly with probability
+\[
+   \left(\sum|c_j/a_j|^2\right)^{-1}
+   \ge [1+(2+2d^2(d^2-1))r]^{-1}\qquad (0<r\le1/2).
+\]
+Take $r=\delta/(2+2d^2(d^2-1))$. This does not require the target set to contain any neighborhood of the cell center.
+
+\textbf{If $\delta<\sqrt\epsilon$:} write $R=e^{iK}$ with $\|K\|_{\op}\le(\pi/2)\sqrt{2d^3}r$ by the principal angles. Expand $K$ in a fixed orthonormal Hermitian basis. All coordinates lie in $[-c_dr,c_dr]$ for a fixed $c_d$. Sample a vertex $L$ of this box with mean $K$, using independent biased signs. The decoder applies $e^{iL}U_0$, specified by the center and vertex. The channel $e^{iL}(\cdot)e^{-iL}$ differs from $\Id+i[L,\cdot]$ by at most $2\|L\|_{\op}^2$ in diamond norm, by integrating its second derivative and using unitary invariance. The analogous estimate for $K$ and cancellation of the linear terms give error $O_d(r^2)$; take a sufficiently small fixed multiple of $\sqrt\epsilon$. The number of vertices is constant for fixed $d$. This is the local barycentric principle of~\cite{HYM} applied in the ambient group. Either construction proves the upper bound. \hfill$\square$
+
+\subsection{Consequences for the carrier}
+For a purely classical finite message, with randomness but no shared entanglement, exact nonzero success requires separate letters for each distinct target. Indeed each nonzero successful Choi summand has the target ray. More generally, for $\epsilon>0$ and $\delta<1$ the classical alphabet size is $\Theta_d(\mathcal P(S,\sqrt\epsilon))$ at small $\epsilon$: for each gate at least one letter has normalized successful Choi overlap at least $1-\epsilon$. Its trace distance to that pure target is at most $\sqrt\epsilon$ by purifying along the target and discarding the purification. A shared letter therefore entails $\Delta\le4d\sqrt\epsilon$ by bounding each Choi entry by the trace norm. The upper bound follows from the vertex scheme regardless of $\delta$.
+
+If the encoder and decoder initially share an arbitrary label-independent entangled state and communicate just one $L$-level quantum system forward, the optimal $L$ becomes $\Theta_d(\sqrt{\mathcal P(S,h)})$. The decoding proof above bounds the number of labels recoverable from the received system and the decoder's share. Its joint state $\sigma_g$ has fixed marginal $\sigma_B$ on the share, so $\sigma_g\le L I_L\otimes\sigma_B$: pinch in a basis on the transmitted register and use Cauchy--Schwarz across the $L$ components. Summing the measurement bounds gives guessing probability at most $L^2/M$. Conversely dense-code the coarse label with $\lceil\sqrt{M}\rceil$ levels and as many shared Schmidt levels (orthogonal Weyl translates of a maximally entangled state), sending the fixed-size correction separately. This statement concerns communication, not the dimension held by the decoder.
+
+
+\section{An independent converse: a successful row and its adjoint}
+For $D=d^2-1$ write $S_m=\binom{m+D}{D}$. Here $S_m$ is a number, not a gate family. We will not apply the preceding theorem in dimension $d^t$, where its constants would be prohibitive.
+
+\begin{thm}[Joint universal programming]\label{th:joint}
+Fix $d\ge2$. For the full family of $U^{\otimes t}$, $t\ge1$, and $0<h\le1/64$,
+\[
+   N_\star=\Theta_d\big((t/h)^D\big)
+\]
+uniformly in $t$. If success is exact, for every integer $m\ge1$ with $m\delta<1$,
+\[
+ N\ \ge\ S_{mt}\left(\frac{1-m\delta}{1+m\delta}\right)^2 .
+\]
+In particular the number of qubits required for one exact-on-success universal gate is $D\log_2(1/\delta)+O_d(1)$ as $\delta\downarrow0$.
+\end{thm}
+
+\textbf{Why the flag matters.} Simply completing a failed operation to a deterministic approximate gate and using a square-root continuity estimate loses half the logarithmic coefficient. We instead track the norm that escaped \emph{over the whole sequence}. This is a refinement of the recycling method of~\cite{YRC}. We need no physical promise that the original hardware exposes its environment. A processor's mathematical existence implies existence of a new, label-independent decoding circuit using a fixed dilation and its adjoint, each a contraction and thus realizable with a success flag.
+
+\begin{lem}[One environment direction]\label{lem:env}
+Purify the program to $x$ with untouched reference $F$ and extend $V$ by $I_F$. Put $B=U^{\otimes t}$. There exist a unit vector $y$ on the returned environment including $F$, and a real $s\in[0,1]$, with
+\[
+  \|V(x\otimes\cdot)-s\,y\otimes B\|_{\op}\le \sqrt{5\epsilon}=e .
+\]
+On every unit vector $x\otimes u$ including spectators, the defect $(I-V^\dagger V)^{1/2}$ has norm at most $\sqrt\delta$.
+\end{lem}
+\begin{proof}
+Expand $V(x\otimes\cdot)=\sum_j\ket j\otimes B L_j$. For any data density matrix $\tau$ let $b_\tau=(\Tr\tau L_j)_j$ and $p_\tau=\sum_j\Tr(\tau L_j^\dagger L_j)$. On a purification, projecting onto the target gives environment vector $b_\tau$, hence $0\le p_\tau-\|b_\tau\|^2\le\epsilon$. At the midpoint of two density matrices this difference equals the mean of their differences plus $\|b_\tau-b_\omega\|^2/4$, so $\|b_\tau-b_\omega\|\le2\sqrt\epsilon$. Set $sy=b_\omega$ for one fixed $\omega$. The squared distance to the chosen product output splits orthogonally into the projection loss and the squared difference of environment vectors. This proves the estimate without a factor depending on $t$ or an assumption of constant $p_\tau$. The last assertion is the probability of failure.
+\end{proof}
+
+\begin{lem}[Loss ledger]\label{lem:ledger}
+Use the same program in $m$ pairs of calls, first $V$ on a fresh data block, then $V^\dagger$ on a fresh dummy block and the returned environment. Compare with the ideal transformation $B$ on each data block and $B^\dagger$ on each dummy, changing $x$ to $y$ and back in every pair. If $a$ is the final unnormalized all-success vector, and $c$ its overlap with the unit ideal vector, then
+\[
+ |1-c|\le\sqrt{m\delta\,(1-\|a\|^2)}+2me .
+\]
+\end{lem}
+\begin{proof}
+Spectators and register swaps are implicit. At a forward step, let $u,v$ be the ideal input and output and $a_i,b_i=Va_i$ the actual input and output. With $D_V=(I-V^\dagger V)^{1/2}$,
+\[
+ s\ip v{b_i}=\ip u{a_i}-\ip{D_Vu}{D_V a_i}-\ip{Vu-sv}{b_i}.
+\]
+After swapping the active and dummy data, the ideal reverse output $u'$ obeys $\|Vu'-sv\|\le e$, with the same register convention on $v,b_i$. Thus $\ip{u'}{V^\dagger b_i}=s\ip v{b_i}+\ip{Vu'-sv}{b_i}$. It is crucial that $s$ cancels rather than accumulating as a per-step error. The overlap change is at most $\sqrt\delta\,\|D_V a_i\|+2e$. The sum of $\|D_V a_i\|^2$ is at most $1-\|a\|^2$ because the reverse steps are also contractions. Sum and apply Cauchy--Schwarz. This is a statement about one actual branch; it never resets a damaged program to an ideal state.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{th:joint}]
+If $e=0$, let $b=\Re c\le1$. Then $(1-b)^2\le m\delta(1-b^2)$, proving $b\ge(1-m\delta)/(1+m\delta)$. In the general case $m=\lfloor1/(32h)\rfloor$ makes $\sqrt{m\delta}+2me<1/2$, so $\Re c>1/2$. Only the data and its reference will be tested. The inaccessible purifying register $F$ is never acted on and can be discarded. The resulting trace-nonincreasing operation $\mathcal D$ from the original $N$-level program has target overlap at least $|c|^2$ on the data, by projection. We count the unnormalized weight, not a postselected conditional probability.
+
+Here is the input probe for $q=mt$ data factors. By Schur--Weyl duality \cite{FH}, the inequivalent irreducible $U(d)$ sectors of $U^{\otimes q}$ are indexed by partitions $\lambda$ of $q$ of length at most $d$. Choose one multiplicity vector in each. Let $d_\lambda$ denote the dimension of that irreducible, and prepare a coherent sum of normalized maximally entangled states between the chosen sectors and a reference, with amplitudes $d_\lambda/\sqrt{S_q}$. Schur orthogonality makes the Haar mean of the ideal output projectors $\proj{\psi_U}$ a normalized projection of rank $\sum_\lambda d_\lambda^2=S_q$. The identity follows also by counting the symmetric tensor dimension of $q$ copies of $\C^d\otimes\C^d$: under simultaneous permutations precisely one invariant pairs each matching pair of symmetric-group irreducibles. Consequently, if $b_0$ is either positive uniform bound on $\Re c$,
+\[
+ b_0^2\ \le\ \int \Tr\big[\proj{\psi_U}\mathcal D(I_P)\big]\,dU
+ \ \le\ N/S_q.
+\]
+We used $\rho_U\le I_P$ pointwise before integrating. No regularity of the encoder is needed. This proves the two lower bounds.
+
+For $\delta\ge\sqrt\epsilon$, Section~\ref{sec:finite} constructs programs in dimension $S_n$ with exact success $S_{n-t}/S_n=\prod_{j=1}^D(1-t/(n+j))\ge1-Dt/(n+1)$; take $n=\lceil Dt/\delta\rceil$. For the other regime, cover $\mathrm{PU}(d)$ by $O_d(r^{-D})$ cells of radius $r$. Indeed the traceless Hermitian exponential chart is smooth and locally invertible modulo phase, and finitely many translates of a bounded small chart cover the compact group. Apply the vertex construction to $K$ but program $(e^{iL}U_0)^{\otimes t}$ using the same random vertex on all factors. The generator is a sum of $t$ single-factor copies of $L$, of norm at most $t\|L\|_{\op}$. The error is $O_d(t^2r^2)$; take $r$ a small multiple of $\sqrt\epsilon/t$. This proves the upper bound.
+\end{proof}
+
+\band{The open scaling question}
+Sedl\'ak, Bisio and Ziman \cite{SBZ} give the power $\delta^{-D}$ as an achievable memory size for covariant probabilistic processors and conjecture a matching lower scaling. Their query optimum does not imply it, since an arbitrary program need not be prepared with any fixed number of oracle calls. Our lower bound does not require covariance; their covariant construction supplies the matching upper bound even in the restricted class. This is a proposed proof of the \emph{fixed-$d$ exponent}, not of an exact success-versus-memory formula or a sharp leading multiplicative constant. For example, a tenfold reduction in a sufficiently small failure probability corresponds asymptotically in exponent to a factor $10^3$ in program levels for universal single-qubit gates. It is not a finite-size prediction of that ratio.
+
+
+\section{Store now, ask later: a finite optimality and rigidity theorem}\label{sec:finite}
+The encoder now makes up to $n$ forward calls to an unknown $U\in\U(d)$ \emph{before} any data arrive. Arbitrary adaptive finite-dimensional circuits, purified internal randomness, discarded systems and classical memory are allowed; all information retained for the decoder counts as memory. There is no controlled oracle, inverse oracle, promised side information, or further query. Failed storage, if any, counts as failure. Fewer calls can be padded using dummy inputs. For channels given only as $SU(d)$ matrices the result agrees, since a fixed number of forward calls is insensitive to the overall phase.
+
+\begin{thm}[Exact retrieval and rigidity]\label{th:finite}
+For $1\le t\le n$, both optimal Haar-average and optimal worst-case probabilities of exact heralded retrieval of $U^{\otimes t}$ on arbitrary joint data are
+\[
+ P_{n,t}=\frac{S_{n-t}}{S_n}=\prod_{j=0}^{t-1}\frac{n-j}{n+D-j}.
+\]
+The same probability is attainable online for $t$ sequential uses, with the remaining program independent of the processed input on each success. No universally correct online protocol whose calls can be wired in parallel has a higher all-success probability. For $t>n$ success is zero. At optimum for $t\le n$, memory dimension at least $S_n$ is necessary and sufficient. In fact, up to a fixed isometry the stored states are the canonical pure program below tensored with a fixed, label-independent density matrix.
+\end{thm}
+
+The ratio is already achieved in the optimized multiport protocol \cite{MSK}; it specializes to \cite{SBZ} at $t=1$ and to representation matching \cite{RM} at $t=n$. The nontrivial point here is that even unconstrained adaptive storage followed by a general joint quantum decoder cannot improve it. We give the proof in detail because an incorrect twirling step could otherwise hide a label or artificially enlarge the required memory.
+
+\subsection{Polynomial amplitudes and the successful row}
+Let $V_j\subset L^2(\U(d))$ consist of restrictions of holomorphic homogeneous polynomials of degree $j$ in the $d^2$ matrix entries, with normalized Haar inner product. The restrictions are injective: a polynomial vanishing on $\U(d)$ vanishes near the identity on the complexification by applying the several-variable identity theorem successively to $\exp(i\sum z_j H_j)$ for a real basis of Hermitian matrices. The differential is an isomorphism over $\C$; polynomial identity follows. Therefore $\dim V_j=S_j$. With inner products linear in the second variable, let $k_j(g)$ represent evaluation, $\ip{k_j(g)}f=f(g)$. These vectors span, satisfy $\int\proj{k_j(g)}\,dg=I_{V_j}$ and have constant squared norm $S_j$ by translation. The canonical program is
+\[
+    \phi_j(U)=k_j(U^\dagger)/\sqrt{S_j}.
+\]
+In the orthonormal basis of matrix coefficients $\sqrt{d_\lambda}\,\pi_\lambda(g)_{ab}$ its entries are $\sqrt{d_\lambda/S_j}\,\pi_\lambda(U)_{ba}$. Thus it is exactly the probe in the proof of Theorem~\ref{th:joint}, after known index changes, compressed to $S_j$ levels. It requires just $j$ parallel calls.
+
+Purify the entire storing circuit into memory $P$ and an inaccessible environment $F$. Deferred measurements allow a slot-by-slot purification; every amplitude is a homogeneous polynomial of degree $n$ in $U$. In any basis of $F$, each (unnormalized) stored vector is therefore $B_i k_n(U^\dagger)$ for some fixed linear $B_i:V_n\to P$, with $\sum_i\Tr B_i^\dagger B_i=1$. Exactness of the sum of successful Choi matrices forces each vector's output to lie on the target ray. With $V$ a contraction dilating the decoder's success operation, this gives
+\[
+ V(B_i k_n(U^\dagger)\otimes\xi)=y_i(U)\otimes U^{\otimes t}\xi .
+\]
+Each coordinate of $y_i$ is itself a homogeneous polynomial of degree $n-t$ on the unitaries. To see it, fix one environmental coordinate. The two output matrix entries $F_1,F_2$ corresponding to $U_{11}^t,U_{22}^t$ are polynomials of degree $n$ satisfying $F_1 X_{22}^t=F_2 X_{11}^t$ on all matrices $X$ by density. Coprimality forces $X_{11}^t\mid F_1$. Its quotient works for every entry by the same polynomial identities; at every unitary some entry is nonzero. This also proves impossibility for $t>n$. Hence $y_i(U)=C_i k_{n-t}(U^\dagger)$.
+
+Pointwise multiplication
+\[
+ (Mf)(g)= g^{\otimes t} f(g),\qquad
+ M:V_{n-t}\otimes H^{\otimes t}\longrightarrow V_n\otimes H^{\otimes t}
+\]
+is an isometry, since the matrix is unitary pointwise. Its adjoint on $k_n(U^\dagger)\otimes\xi$ returns $k_{n-t}(U^\dagger)\otimes U^{\otimes t}\xi$. In particular $M^\dagger$ on the canonical normalized program attains $P_{n,t}$, and the single-use versions iterate online. Evaluation spanning gives $V(B_i\otimes I)=(C_i\otimes I)M^\dagger$. For every $i$, and also every linear combination of components with the same coefficients on $B_i,C_i$, we have
+\begin{equation}\label{eq:cone}
+       G\otimes I\ \succeq\ M(A\otimes I) M^\dagger ,
+       \qquad G=B^\dagger B,\quad A=C^\dagger C.
+\end{equation}
+The traces are the mean input mass and mean successful mass of that component.
+
+\subsection{A sharp trace inequality}
+\begin{lem}\label{lem:cone}
+If positive $G,A$ obey~\eqref{eq:cone}, then $\Tr G/S_n\ge \Tr A/S_{n-t}$. Equality forces $G=c I_{V_n}$ and $A=c I_{V_{n-t}}$ with the same $c\ge0$.
+\end{lem}
+\begin{proof}
+Let $L_{a,b} f(g)=f(a^{-1}g b)$. Then
+$(L_{a,b}\otimes a^{\otimes t})M=M(L_{a,b}\otimes b^{\otimes t})$ with the appropriate domains. Twirl the \emph{inequality}, not the physical program. The left-right representation on $V_j$ is multiplicity-free, with coefficient blocks of dimension $d_\lambda^2$ for the partitions $\lambda\vdash j$ of length at most $d$. Indeed these are exactly the matrix coefficients of $g^{\otimes j}$ after decomposing the tensor representation. The averaged $G,A$ are scalars $\alpha_\lambda,\beta_\mu$ on their respective blocks.
+
+For every containment $\mu\subseteq\lambda$ of these sizes one has $\alpha_\lambda\ge\beta_\mu$. Under right translations in the domain of $M$ the $\mu$ block with the data transforms on its right index and data as $\pi_\mu(b)\otimes b^{\otimes t}$, with the left index a spectator. Repeated one-box branching gives a nonzero $\lambda$ sector exactly for such containment. Its image under the isometric intertwiner is in the $\lambda$ coefficient block of the codomain (the data are now spectators for the right action). Test the averaged inequality on a unit vector in this image.
+
+To sum these inequalities one needs a coupling \emph{with both correct marginals}. For level $j$ give $\lambda$ weight $d_\lambda^2/S_j$. A down-step from $\lambda$ to a diagram $\nu$ removing one box uses probability $f_\nu/f_\lambda$, where $f_\lambda$ is the number of standard tableaux. These probabilities sum to one by deleting the largest entry. To verify the next marginal, take the normalized projector onto $\operatorname{Sym}^j(\C^d\otimes\C^d)$. It is a uniform mixture of tensor powers of Haar pure states by unitary invariance, so tracing one pair gives the analogous normalized projector at level $j-1$. Decompose the two tensor factors by Schur--Weyl duality. Simultaneous permutations pair only matching diagrams and leave a single maximally entangled vector on the two $f_\lambda$-dimensional tableau factors. Hence the first diagram has weight $d_\lambda^2/S_j$, and conditional on $\lambda$ its first tableau factor is maximally mixed. Restriction to permutations of the first $j-1$ letters decomposes this factor into the one-box removals, each once, with probabilities $f_\nu/f_\lambda$. The diagram projectors commute along this chain. This proves the claimed coupling. Iterate it $t$ times and take the expectation of $\alpha_\lambda\ge\beta_\mu$.
+
+At equality all these inequalities are equalities: every allowed pair has positive probability. The containment graph is connected. At the lower level one can move a last box from a nonfirst row into the first row until reaching the single row. Each step has a common upper neighbor by taking the union and adding remaining boxes to the first row. Every upper partition has a lower neighbor. Thus the twirled operators are both scalar $c$.
+
+Now untwirl. The positive slack in~\eqref{eq:cone} averages to $c(I-MM^\dagger)$, whose trace against $MM^\dagger$ is zero. The range of $M$ is invariant under the averaging action; therefore the \emph{original} slack has that same zero trace against $MM^\dagger$. Positivity implies $(G\otimes I)M=M(A\otimes I)$. Taking data entries gives $G(pq)=p\,A(q)$ for every degree-$t$ monomial $p$ and degree-$(n-t)$ polynomial $q$. If $q=xq'$ and $r=yq'$ differ by one variable, compare $p=ys$ and $p'=xs$ for a degree-$(t-1)$ monomial $s$. This gives $y A(q)=x A(r)$, so $A(q)/q$ is a common rational function over all monomials of that degree, by connectivity. Its denominator divides every monomial, hence is constant; degree zero forces $A$ scalar. For degree zero this is immediate. The products span $V_n$, so $G$ is the same scalar. This step uses neither covariance nor any equality assumption on a chosen basis of the program.
+\end{proof}
+
+\subsection{Why mixed or discarded memory does not evade rigidity}
+Sum Lemma~\ref{lem:cone} over the inaccessible components; the right trace sum is the Haar-average success. Attainment of the average bound forces equality on every component. Any unit vector of $F$ can be in a basis, so $B^\dagger B$ is scalar for every linear combination. Polarization yields $B_i^\dagger B_j=c_{ij}I$. Diagonalize the positive scalar matrix $(c_{ij})$ by changing basis on $F$. The nonzero $B_i$ are then positive multiples of isometries with mutually orthogonal ranges. Since $S_n\sum_i c_{ii}=1$, discarding $F$ gives the canonical state $\proj{\phi_n(U)}$ tensored with the fixed statistical weights $S_n c_{ii}$ up to a single isometry. This proves the claimed physical lower bound and rigidity. A worst-case attainer is an average attainer. Finally a sequential exact-use protocol can be tested by feeding an arbitrary joint input one register at a time, keeping previous outputs; its all-success branch is a valid joint protocol. The canonical construction realizes even intervening operations by factoring out the new memory on each success. This completes Theorem~\ref{th:finite}. \hfill$\square$
+
+
+
+\section{An operational corollary for arbitrary channels}
+The previous converse also bounds the \emph{worst-case} exact retrieval probability if the unknown black box is any memoryless channel $\mathcal E:H\to H$, since these include unitaries. We now give a direct, sequential, all-channel construction with polynomially many memory levels for fixed $d$. This is an application of the symmetric structure of optimized port-based teleportation~\cite{MSK,Kopszak}, not a claim that its success ratio is new. The compression principle for every channel was already noted by Turobo\'s et al.~\cite[Remark 10, Lemma 11]{TMP}. We include it to specify the actual resource cost of the sequential construction, not as a new compression law.
+
+Let $P_\pi$ permute $n$ copies of $\C^d$, $c(\pi)$ be the number of cycles and
+\[
+  W_n=\sum_{\pi\in\mathfrak S_n}d^{c(\pi)}P_\pi,\quad
+  Z_n=\Tr W_n=n!\,S_n,\qquad D_n=(W_n/Z_n)^{1/2},
+\]
+with scalars one at $n=0$. Indeed $W_n/n!$ is the partial trace over the second halves of the projector on $\operatorname{Sym}^n(H\otimes H)$. Equivalently $W_n/Z_n=\E \rho^{\otimes n}$ where $\rho$ is the first marginal of a Haar pure state on $H\otimes H$. This is positive definite since a full-Schmidt-rank pure state has a neighborhood with positive measure. Use the unnormalized $\ket{\Omega}=\sum_i\ket{i,i}$, and prepare
+\[
+ (D_n\otimes I)\ket{\Omega}^{\otimes n}
+\]
+on Alice's and Bob's port halves, then pass Bob's through $\mathcal E^{\otimes n}$. The normalized stored state is invariant under simultaneous permutation of the pairs.
+
+For a new data register $C$, let $J_i$ insert $\ket\Omega$ across $C$ and Alice port $i$, leaving all other ports in order. The successful operators on $C$ and all Alice ports are
+\[
+  K_i=\frac{D_{n-1}J_i^\dagger(I_C\otimes D_n^{-1})}{\sqrt{n+d^2-1}},\qquad i=1,\ldots,n .
+\]
+They form a valid instrument with failure added. Indeed their norm constraint is equivalent, by congruence, to
+\begin{equation}\label{eq:q}
+ Q=I_C\otimes W_n-\sum_j J_j W_{n-1} J_j^\dagger\succeq0.
+\end{equation}
+Separate permutations according to the image of $i$, inserting $i$ into a cycle or making a singleton. This gives
+$W_n=(dI+\sum_{j\ne i}P_{ij}) W_{-i}$,
+where $W_{-i}$ acts on the other positions. On $\ran J_i$, $J_i^\dagger J_i=dI$, and $J_j J_j^\dagger J_i=P_{ij}J_i$ for $j\ne i$, directly by Bell contraction. For $j\ne i$ the map $J_j^\dagger J_i$ is just a relabeling of the remaining factors, so it intertwines $W_{n-1}$; the same holds for $j=i$. Thus $QJ_i=0$ for every $i$. On the orthogonal complement of their joint span, the quadratic form is that of $I_C\otimes W_n$. This proves~\eqref{eq:q}.
+
+Before the channels are applied, $D_n^{-1}$ cancels $D_n$ and $J_i^\dagger$ routes the data exactly to Bob's port $i$. The other ports are left in the resource for $n-1$, with the successful vector scaled by $1/\sqrt{n+d^2-1}$. These identities hold with arbitrary spectators. Bob's local memoryless channel calls commute with Alice's operation. After choosing port $i$, one therefore obtains $\mathcal E$ on the data and independently the stored state for $n-1$ calls. The total success is $n/(n+D)$. Iterating proves the same $P_{n,t}$ for all channels, for future data arriving sequentially as well as jointly. It also reproduces the two-step value in~\cite[Eq.~(48)]{Kopszak}.
+
+\band{Lossless compression of the stored state}
+On the $n$ pairs of local dimension $q=d^2$, Schur--Weyl duality gives a block sum of unitary-group and permutation modules. Permutation invariance of the \emph{density matrix} gives exactly $\bigoplus_\lambda R_\lambda\otimes I_{f_\lambda}/f_\lambda$, not necessarily a pure symmetric vector. Discarding the tableau factor and regenerating it conditional on $\lambda$ later is lossless. An upper bound including the label is therefore
+\[
+ \sum_{\lambda\vdash n,\ \ell(\lambda)\le q}\dim \pi_\lambda^{(q)}
+ \ \le\ (n+1)^{q-1}(n+q)^{q(q-1)/2},
+\]
+by counting the first $q-1$ parts and using the Weyl dimension product. Memory between storage and retrieval costs $O_d(\log n)$ qubits even for mixed channels; preparation and decoding workspaces are not included. The lower bound $S_n$ at the optimal success follows by restriction to the unitary subfamily. These polynomial powers need not coincide. The protocol is not a contrary claim about programming with unknown noise correlations, causal feedback during storage, arbitrary non-memoryless processes or an adversarial failure flag.
+
+
+\section{An exactly soluble family: a finite phase reference}
+A separate proof gives sharp finite constants. Let $U_z=\operatorname{diag}(1,z)$ for $z\in\T$. The distinct charges in $U_z^{\otimes t}$ are $0,\ldots,t$; their multiplicities are immaterial, since one can restrict to a representative from each and the construction acts identically on each multiplicity.
+
+\begin{thm}[Integrated success odds]\label{th:phase}
+For any $N$-level visible program implementing $U_z^{\otimes t}$ exactly on success, the optimal worst-phase and Haar-mean success probabilities are both $\max(0,1-t/N)$. For $N>t$ every such protocol with measurable success function satisfies the stronger bound
+\[
+  \int_{\T}\frac{p_z}{1-p_z}\,dz\ \le\ \frac{N-t}{t},
+\]
+with normalized Haar measure and infinite integrand permitted. No query budget or covariance of the encoder is imposed.
+\end{thm}
+
+\begin{proof}
+Choose the grid $z_j=z_0e^{2\pi i j/M}$, $0\le j<M$, $M>N$. At each point one may choose a pure component attaining at least the given success, by positivity of the successful Choi matrix. Denote the improved probabilities by $p_j$, program vectors by $x_j$, and unnormalized successful environment vectors by $y_j$. Let $G,A$ be the column Gram matrices of $x_j/\sqrt M,y_j/\sqrt M$, respectively. Then $G_{jj}=1/M$, $A_{jj}=p_j/M$, $\rank G\le N$. With $Z=\operatorname{diag}(z_j)$ the successful contraction evaluated on the different charges gives
+\[
+                 Z^a G Z^{-a}\succeq A,\quad 0\le a\le t .
+\]
+
+First suppose more than $N$ probabilities are positive. Then $\rank A\le N-t$. In fact, for $S=\ran A$ the chain $\sum_{j=0}^a Z^{-j}S$ is contained in $\ran G$. Each step up to $t$ must increase dimension: stagnation would make the accumulated space invariant under $Z^{-1}$ and hence contain every coordinate vector on the support of $A$ by interpolation at the distinct eigenvalues. In particular this case is impossible for $N\le t$.
+
+Here is the finite Fourier test. Put $B_{ij}=A_{ij}/\sqrt{p_i p_j}$ on the positive support and zero elsewhere, with support projector $P$. The vectors $v_a=M^{-1/2}(z_j^a)_j$, $0\le a<M$, are orthonormal. Let $T$ be diagonal in this basis with eigenvalues $(M-1)/M,0,1/M,\ldots,(M-2)/M$. Then $0\le T\le I$ and $T-Z^\dagger T Z=\proj{v_0}-I/M$. Define the entrywise product $E=(M B)\circ T$. Schur positivity and the diagonal give $0\le E\le P\le I$, and
+\[
+                E-Z^\dagger E Z=B-P/M.
+\]
+
+For any diagonal $L=\operatorname{diag}(l_j)\ge0$ supported on $P$, put $G'=LGL$, $A'=LAL$. Both $G'$ and $Z^tG'Z^{-t}$ dominate $A'$. Write $\mathrm{av}$ for the average over the $M$ indices. We obtain
+\begin{align*}
+ \mathrm{av}\, l_j^2(1-p_j)
+ &\ge\Tr E(G'-Z^tG'Z^{-t})\\
+ &=\sum_{a=0}^{t-1}\Tr (B-P/M) Z^aG'Z^{-a}\\
+ &\ge t\Tr B A'-\frac{t}{M}\mathrm{av}\, l_j^2\\
+ &\ge \frac{t}{N-t}\big(\mathrm{av}\,l_j\sqrt{p_j}\big)^2
+    -\frac{t}{M}\mathrm{av}\, l_j^2 .
+\end{align*}
+For the last line write $R_{jj}=p_j^{-1/2}$ on the support and zero elsewhere. Put $F=(RL)^{1/2} A (RL)^{1/2}$. Then $\Tr BA'=\Tr F^2$, where $F$ is positive, of rank at most $N-t$ and trace $\mathrm{av}\, l_j\sqrt{p_j}$. Now choose $l_j=\sqrt{p_j}/(1-p_j+t/M)$, giving
+\[
+ \mathrm{av}\,\frac{p_j}{1-p_j+t/M}\le\frac{N-t}{t}.
+\]
+This passes to the original probabilities by monotonicity. On grids where at most $N$ improved probabilities are positive, the average of the same regularized odds \emph{truncated at $K$} is at most $NK/M$. Average over $z_0$ and let $M\to\infty$ at fixed $K$, then $K\to\infty$ by monotone convergence. This proves the integral bound, and Jensen's inequality gives the mean result. For $N\le t$ every grid has at most $N$ positive probabilities, forcing zero mean. Worst-case bounds also follow directly by testing arbitrarily large grids on which an assumed uniform positive lower bound holds; measurability is unnecessary.
+
+For $N>t$ encode $N^{-1/2}\sum_{a=0}^{N-1}z^a\ket a$. On data charge $b$, the successful partial shift retains just program indices $b,\ldots,b+N-t-1$ and sends index $b+j$ to $j$. The environment is independent of the charge up to its phase $z^b$. Success is $(N-t)/N$ on every input, saturating both bounds.
+\end{proof}
+
+The basic ladder has precedents in~\cite{VMC,SZ}. A previous project note treated $t=1$ by a different Poisson-kernel method and some low-memory cases at higher $t$. The new ingredient here is the weighted Fourier effect, treating all $t,N$ together. We do not infer uniqueness from the inequality.
+
+\subsection{The other endpoint: deterministic single-phase programming}
+\begin{thm}\label{th:sine}
+For $t=1$, the optimal worst-case half diamond error at $\delta=0$ is
+$\sin^2(\pi/(2N+2))$.
+\end{thm}
+\begin{proof}
+Complete the processor on unused inputs to a channel. The two diagonal data blocks of its Stinespring isometry are contractions $C,D$ into a common environment. For a program $\rho$, the maximally entangled target overlap is at most
+\[
+  \tfrac12\left(1+\Re\big[\bar z\,\Tr(\rho\,C^\dagger D)\big]\right)
+\]
+by expanding the squared projection for pure programs and averaging. For any $N$-dimensional contraction $L=C^\dagger D$, its numerical range lies in a polygon with at most $N+1$ vertices on the unit circle. Here are details, to avoid assuming $L$ nilpotent. Split off all unit-modulus eigenspaces, which reduce a contraction by equality of norms. For the remaining stable part $T$ of dimension $r$, put $F=(I-T^\dagger T)^{1/2}$. The isometric embedding $v\mapsto(FT^jv)_{j\ge0}$ follows by telescoping and $T^j\to0$. Its image intertwines $T$ with the backward shift. Each scalar coordinate sequence obeys the characteristic recurrence of $T$, so lies in the same shift-invariant $r$-dimensional space of square-summable solutions, determined by the first $r$ entries. On that scalar space the backward shift loses just the squared first coordinate; its defect has rank at most one. Appending one coordinate makes it an isometry on the original domain and extending an orthonormal basis completes a unitary of size $r+1$. The ampliation uses the same eigenvalues. Together with the split-off unitary this proves the polygon assertion (if $r=0$ no extra coordinate is needed).
+
+Some arc between consecutive vertices has length at least $2\pi/(N+1)$; facing its midpoint all convex combinations have projected real part at most $\cos(\pi/(N+1))$. At that label, testing the target projector lower bounds trace error by $(1-\cos(\pi/(N+1)))/2$. For equality take two isometries $C\ket j=\ket j$, $D\ket j=\ket{j-1}$, $j=1,\ldots,N$, in an environment numbered $0,\ldots,N$. Use them controlled by the unchanged data basis on the program with amplitudes $\sqrt{2/(N+1)}\,z^{j-1}\sin(\pi j/(N+1))$. The overlap $\ip{Cx}{Dx}=z\cos(\pi/(N+1))$ follows from the path eigenvector identity. After the target phase the residual channel is a Pauli $Z$ flip with probability $(1-\cos(\pi/(N+1)))/2$, equal to the half diamond error by testing a balanced superposition and the triangle inequality.
+\end{proof}
+
+\subsection{A robust finite-grid falsification check}
+For a qubit phase on an $M$-point grid, define $f,\ell$ as in Theorem~\ref{th:metric}, with $t=1$. Then
+\[
+              f+\ell+2\sqrt\ell\ \ge\ 1/N-1/M .
+\]
+Indeed use all pure components as columns of $X$ as before; $Z$ acts on label blocks. Let $C,D$ be the diagonal data blocks of the successful contraction. Put $R=CX$, $S=DX Z^\dagger$. The projection onto the ideal normalized Choi direction has squared norm $\|(R+S)/2\|_2^2=1-f-\ell$; the orthogonal weight includes $\|(R-S)/2\|_2^2\le\ell$. Since $R^\dagger R\le G$ and $S^\dagger S\le ZGZ^\dagger$, comparing Grams gives
+$\tfrac12\|G-ZGZ^\dagger\|_1\le f+\ell+2\sqrt\ell$.
+For repeated labels, let the Schur multiplier with block coefficients $T_{ij}$ act on the pure-component matrix $M G$, with $T$ as in the preceding Fourier test. Equivalently set $E_{ij}=M T_{ij}G_{ij}$ in label \emph{blocks}. This is positive because lifting the scalar $T$ by repeating indices preserves positivity; $I-E\ge0$ since $E\le M\operatorname{blockdiag}(G)\le I$ by the analogous lift of $I-T$. Now $E-Z^\dagger E Z=G-\operatorname{blockdiag}(G)$. Testing $G-ZGZ^\dagger$ against $E$ gives $\Tr G^2-\sum_i\Tr G_{ii}^2\ge 1/N-1/M$, since every block has trace $1/M$. This check uses observed unnormalized masses and does not treat an approximately reconstructed gate as exact.
+
+
+\section{The same law for a measurement, even when only statistics matter}\label{sec:meas}
+Here the processor emits only a classical outcome, or a failure flag. On success we require the correct outcome distribution up to total variation $\epsilon$ on each input state. No reference, post-measurement state, or coherent instrument is demanded. Take ordered projective measurements $P=(P_a)_{a=1}^k$ on $\C^d$, allowing zero projections, and use the largest absolute real or imaginary coordinate difference of the entries of all $P_a$ as the metric.
+
+\begin{thm}[Sharp observable programming]\label{th:meas}
+For any nonempty family of such measurements, the program dimension is $\Theta_{d,k}(\mathcal P(S,h))$ as $h=\delta+\sqrt\epsilon\to0$. For fixed ranks $r_a$ and all orientations, this equals
+\[
+  \Theta_{d,k}\left(h^{-\nu}\right),\qquad \nu=d^2-\sum_a r_a^2.
+\]
+Thus ordered bases require $\Theta_d(\epsilon^{-d(d-1)/2})$ levels at zero failure and $\Theta_d(\delta^{-d(d-1)})$ levels for exact heralding. For \emph{all binary POVMs}, including nonprojective ones, the cost is $\Theta_d(h^{-\lfloor d^2/2\rfloor})$.
+\end{thm}
+
+\begin{proof}
+Use the same mixed columns $X$, Gram $G$ and label blocks as in Theorem~\ref{th:metric}. Write $F_a$ for the fixed successful effects on program and data, and set
+\[
+ A_a=(X^\dagger\otimes I)F_a(X\otimes I),\qquad
+ H_a=\bigoplus_j P_{a,j}
+\]
+where $j$ runs over all columns with repeated targets. Then $\sum_a A_a\le G\otimes I$, with trace deficit at most $d\delta$ by testing an orthonormal basis for each label. Also
+\[
+ \sum_a \Tr (I-H_a)A_a\le d\epsilon.
+\]
+To see this, for each target take an orthonormal basis adapted to its projections. A vector in the $b$-th range should yield $b$ with certainty on success, so all wrong successful outcomes together have probability at most $\epsilon$. Sum over that basis and the label weights. This argument uses the actual mixed program, not a pure component assumed to work on its own.
+
+Put $B=\sum_a H_a A_a H_a$. It commutes with every $H_a$ by orthogonality. Compare the Gram matrices of the vertically stacked matrices $A_a^{1/2}$ and $A_a^{1/2} H_a$: each stack has Hilbert--Schmidt norm at most $\sqrt d$, and the squared difference is at most $d\epsilon$. Thus
+\[
+ \|G\otimes I-B\|_1\le d(\delta+2\sqrt\epsilon),\qquad
+ \|[G\otimes I,H_a]\|_1\le 2d(\delta+2\sqrt\epsilon).
+\]
+Taking data entries yields exactly the scalar-coordinate commutator bounds required for dephasing in Section 2, now for $2kd^2$ real coordinates. This proves the lower bound without coherent access to the measurement.
+
+For the converse, take a fine packing and fix a nearby center $Q=(Q_a)$. If $P$ lies within $r$, put $T=\sum_a Q_a P_a$. Then $\|T-I\|_{\op}\le k\sqrt2\, d r$ and $TP_a=Q_aT$. For sufficiently small $r$ the unitary polar factor $W$ of $T$ intertwines the projections because $T^\dagger T$ commutes with all $P_a$. Moreover $\|W-I\|_{\op}\le 2\|T-I\|_{\op}$ by the singular values. Apply the local unitary correction or its vertex approximation from Section 2, then measure $Q$. This gives the two required error scales. The fixed-rank orbit is $\U(d)/\prod_a\U(r_a)$: the stabilizer consists of precisely the block unitaries. Its dimension is $\nu$ since skew-Hermitian matrices have real dimension $d^2$. Local exponential coordinates on the off-block skew-Hermitian matrices have injective derivative $K\mapsto([K,P_a])_a$ and are locally bi-Lipschitz after restricting to a sufficiently small cube (project onto an invertible set of coordinates and use the inverse function theorem). Finite charts by compactness give the packing upper bound and one cube gives the matching lower bound.
+
+For binary POVMs, diagonalize the first effect $E$ and write $E=\int_0^1\mathbf1_{[s,1]}(E)\,ds$. This is a finite mixture of binary projections. Use a common success probability on all projection programs in the exact regime, by attenuating the encoder to the smallest success. Concretely, append one mutually orthogonal always-fail letter and send a mixture with that letter at the appropriate probability. In the approximate regime use the deterministic construction throughout. Mixture then gives the required POVM with the same guarantees. The maximum orbit dimension $2r(d-r)$ over ranks $r$ is $\lfloor d^2/2\rfloor$, and those projections form a matching lower-bound subfamily.
+\end{proof}
+
+P\'erez-Garc\'ia~\cite[Sec.~IV]{PG} records, following~\cite{DP}, the exponent gap $(d-1)/2$ to $d(d-1)$ and the sharper qubit result. The ordered rank-one task in that discussion has exponent $d(d-1)/2$ here, since the $\ell_1$ and total variation criteria differ only by a factor two. A restriction to \emph{all} $d$-outcome POVMs would be a different claim. The lower bound survives but the upper reduction to mixtures of sharp measurements generally does not. Naimark dilation can increase the dimension and therefore the exponent. Likewise this is a visible-program converse, not a claim that a black-box measurement can prepare such a program. These distinctions matter when comparing to~\cite{TMP}. 
+
+
+\section{What can be tested, and what remains open}
+\textbf{Smallest useful stress test.} Prepare a three-qubit program ($N=8$), with the target label known only at preparation. For one phase gate the ideal exact-success scheme has $p=7/8$; for three simultaneous uses $p=5/8$. The single-use sine program instead has no flag and worst trace error $\sin^2(\pi/18)\simeq0.03015$. A basis-compatible implementation uses a controlled shift into an output ladder plus explicit flags for the omitted edges. The environment and the data must be retained until the shift and flag are complete. For the sine decoder the two displaced supports together need nine environment levels. In the exact three-use experiment every charge, including intermediate Hamming weights, must be tested. A phase applied only to the extremal charges is a different target.
+
+\textbf{Falsification rather than confirmation.} On a single Bell input, choose each of 128 equally spaced labels uniformly at random, independently per trial. Apply the known inverse target \emph{only at the verifier} and test return to the Bell state. Record failures and successful off-target events as fractions of \emph{all} shots. In the eight-level model the lower limit in Section 6.2 is $0.1171875$. An upper confidence bound below it would challenge the implementation assumptions or proof. For example, 10,000 failures and 100 off-target successes in 250,000 hypothetical independent trials give one-sided 99.5\% exact binomial upper bounds on each fraction. Adding an illustrative calibrated absolute error allowance of $10^{-4}$ each gives $0.041121$ and $0.000616$ after rounding up. Their witness is below $0.092$, with at least 99\% joint statistical confidence under the stated assumptions. These are \emph{hypothetical violating counts}, not observed data or a predicted violation. The systematic allowance is a target, not a hardware specification. Verify leakage levels, state preparation, Bell analyzer, flag readout and label isolation independently. If the detector errors are larger, propagate their actual bounds; unbounded drift, correlated shots or a hidden label feed invalidate that confidence calculation. A decoupled failure flag or a processor recompiled for each gate is not this experiment. Existing superconducting demonstrations~\cite{MM} use different access promises, not evidence for the new converse.
+
+\textbf{Open frontier.} For visible universal programs of finite size $N$, the exact optimal success function beyond special points remains unknown here. A rank-$N$ constraint on the untwirled program Gram matrix is not preserved by Haar averaging. Resolving the finite problem would require a sharp noncommutative rank-growth or isoperimetric inequality retaining the untwirled rank, not interpolation of the query-limited points. Even a dimension-uniform constant in the large-$d$ law would require new ideas. Nonprojective extremal measurements remain a second obstruction. The estimates do not establish fault-tolerance overhead, thermodynamic work, a hidden time parameter or a revision of quantum mechanics.
+
+\begin{thebibliography}{99}\setlength{\itemsep}{1pt}
+\bibitem{SBZ} M. Sedl\'ak, A. Bisio and M. Ziman, \emph{Optimal probabilistic storage and retrieval of unitary channels}, Phys. Rev. Lett. 122, 170502 (2019), \plink{1809.04552}. See the paragraph \emph{Implications for covariant probabilistic programmable processors} and the summary.
+\bibitem{YRC} Y. Yang, R. Renner and G. Chiribella, \emph{Optimal universal programming of unitary gates}, Phys. Rev. Lett. 125, 210501 (2020), \plink{2007.10363}.
+\bibitem{HYM} Y. Hashimoto, S. Yoshida and M. Murao, \emph{Barycentric programming: Classical realization of programs for universal quantum processors}, \plink{2611.02441} (2026), preprint.
+\bibitem{PG} D. P\'erez-Garc\'ia, \emph{Optimality of programmable quantum measurements}, Phys. Rev. A 73, 052315 (2006), \plink{quant-ph/0602084}.
+\bibitem{DP} G. M. D'Ariano and P. Perinotti, \emph{Efficient universal programmable quantum measurements}, Phys. Rev. Lett. 94, 090401 (2005), \plink{quant-ph/0410169}.
+\bibitem{TMP} F. Turobo\'s, L. Marcinkowska and Z. Pucha{\l}a, \emph{Quantum and Classical Memory for Storage and Retrieval of Quantum Measurements}, \plink{2610.36972} (2026), preprint. See Remark 10 and Lemma 11.
+\bibitem{RM} Y. Yang and M. Hayashi, \emph{Representation Matching for Remote Quantum Computing}, PRX Quantum 2, 020327 (2021), \plink{2009.06667}, Theorem 4.
+\bibitem{MSK} M. Mozrzymas, M. Studzi\'nski and P. Kopszak, \emph{Optimal Multi-port-based Teleportation Schemes}, \plink{2011.09256}, Theorem 3.
+\bibitem{Kopszak} P. Kopszak, D. Grinko, A. Burchardt, M. Ozols, M. Studzi\'nski and M. Mozrzymas, \emph{Entanglement recycling in two-step port-based teleportation}, \plink{2504.00710}, Eq.~(48).
+\bibitem{VMC} G. Vidal, L. Masanes and J. I. Cirac, \emph{Storing quantum dynamics in quantum states: stochastic programmable gate for U(1) operations}, \plink{quant-ph/0102037}.
+\bibitem{SZ} M. Sedl\'ak and M. Ziman, \emph{Probabilistic storage and retrieval of qubit phase gates}, \plink{2008.09555}.
+\bibitem{MM} Y. Mafi and A. G. Moghaddam, \emph{Multicopy teleportation and quantum program retrieval on superconducting quantum hardware}, \plink{2611.00874} (2026), preprint.
+\bibitem{FH} W. Fulton and J. Harris, \emph{Representation Theory: A First Course}, Springer, 1991. We use the standard Schur--Weyl decomposition, symmetric-group branching, and tensoring by the defining representation.
+\end{thebibliography}
+
+\end{document}

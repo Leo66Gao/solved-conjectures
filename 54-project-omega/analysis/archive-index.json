@@ -1,0 +1,3380 @@
+[
+  {
+    "files": {
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/01-Speed-Limit-Witnesses/README.md": {
+        "bytes": 678,
+        "sha256": "b8970d55a3a432583793d272a5c1f2a7c313e984766e368b8ad699708956803d",
+        "textchars": 677
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/01-Speed-Limit-Witnesses/explore_boundary.py": {
+        "bytes": 927,
+        "sha256": "3c73be1517d153ecd945ac8d99bb9d54aab1c17ca9ed1f24ba8b92f4402531d4",
+        "textchars": 927
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/01-Speed-Limit-Witnesses/manuscript.html": {
+        "bytes": 112606,
+        "sha256": "a9a9587ef9b7305974f738c4945a70b8ebd9f773755f8bd36248b87be9173809",
+        "textchars": 112021
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/01-Speed-Limit-Witnesses/manuscript.md": {
+        "bytes": 16447,
+        "sha256": "d25f24c3473c88ae1f8a5892ae02ef0ca7d3e1a67b468d28bb7ffb4472a58b9b",
+        "textchars": 16436
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/01-Speed-Limit-Witnesses/manuscript.tex": {
+        "bytes": 19683,
+        "sha256": "d43a59b88639357c6118dd73a8bd6a302d6d6574313366fb5afd60ae2d1e2868",
+        "textchars": 19678
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/01-Speed-Limit-Witnesses/selection-and-log.html": {
+        "bound": 2,
+        "bytes": 24452,
+        "sha256": "5a6522a87a6d1de0130b64bb475794c3fda4cc8646c620619cc24f06b5e7c053",
+        "textchars": 24375
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/01-Speed-Limit-Witnesses/selection-and-log.md": {
+        "bound": 2,
+        "bytes": 13076,
+        "sha256": "2fd7f9767870a993e76c80b04c9ed9b453ffd1a45149ee48449b9104e7ca41da",
+        "textchars": 13023
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/01-Speed-Limit-Witnesses/verify_witness.py": {
+        "bytes": 2741,
+        "sha256": "0e8145a20ff027ce5e07d19a2a121c4a369f16dab8ee323d83cf417c455b27b6",
+        "textchars": 2741
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/02-Original-Energy-Moment-Manuscript/README.md": {
+        "bytes": 812,
+        "sha256": "b40cf7bb252748a800f5fa145ef0b019abd7552fe00a94be0c7d9725033cc3fd",
+        "textchars": 812
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/02-Original-Energy-Moment-Manuscript/addendum.html": {
+        "bytes": 97373,
+        "sha256": "3760b55321c211d11f0b0cfffbe19254796ebc1312d091cc9490bee94f481c3b",
+        "textchars": 96847
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/02-Original-Energy-Moment-Manuscript/addendum.md": {
+        "bytes": 16713,
+        "sha256": "1c6eed4b594c1e8f701fdf997e723182ccf7e305b733baabea9806dd89db0202",
+        "textchars": 16706
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/02-Original-Energy-Moment-Manuscript/addendum.pdf": {
+        "bytes": 269170,
+        "sha256": "409fb5b0f9d6fd3721db4ea0c0da23cfad227b82c960f7e4531023360f39646c",
+        "textchars": 17440
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/02-Original-Energy-Moment-Manuscript/addendum.tex": {
+        "bytes": 19690,
+        "sha256": "d879ce73b8a06512f97497515d744bfe50a8a5fdd46f858ecd20abc76cc5cf4f",
+        "textchars": 19687
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/02-Original-Energy-Moment-Manuscript/companion/exact-checks.txt": {
+        "bytes": 313,
+        "sha256": "72a98d8a498c14ff67ef939b26b90017748aa2b45792913b4d54517a6eaa5a0a",
+        "textchars": 313
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/02-Original-Energy-Moment-Manuscript/companion/verify_witness.py": {
+        "bytes": 2741,
+        "sha256": "0e8145a20ff027ce5e07d19a2a121c4a369f16dab8ee323d83cf417c455b27b6",
+        "textchars": 2741
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/02-Original-Energy-Moment-Manuscript/companion/witness-proof.html": {
+        "bytes": 112606,
+        "sha256": "a9a9587ef9b7305974f738c4945a70b8ebd9f773755f8bd36248b87be9173809",
+        "textchars": 112021
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/02-Original-Energy-Moment-Manuscript/companion/witness-proof.md": {
+        "bytes": 16447,
+        "sha256": "d25f24c3473c88ae1f8a5892ae02ef0ca7d3e1a67b468d28bb7ffb4472a58b9b",
+        "textchars": 16436
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/02-Original-Energy-Moment-Manuscript/diagnostics.txt": {
+        "bytes": 920,
+        "sha256": "97d9d4609481a4e867e11a8a73f7ed412ddceae16954f1078739bcb8ef1e20e7",
+        "textchars": 920
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/02-Original-Energy-Moment-Manuscript/replay_frontier.py": {
+        "bytes": 3215,
+        "sha256": "0c93175980dd20be2ec214b29992e72d56b7d8b9d3677f7c72d8bb0faae46242",
+        "textchars": 3215
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/03-Global-Frontier/README.md": {
+        "bytes": 1832,
+        "sha256": "3c7a0b478107f1874f3e7d2bd2d9c94937ba47be1d8f2d965b4371b2854abb25",
+        "textchars": 1832
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/03-Global-Frontier/crossing-checks.txt": {
+        "bytes": 442,
+        "sha256": "c3295b6e462ac626d3db17118ce8c4183aace3d883a8d19ecd7a0f3b01c39b53",
+        "textchars": 442
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/03-Global-Frontier/explore_four_phase.py": {
+        "bytes": 1999,
+        "sha256": "9f0a88d3ff5eacc96262eb3e2280dbba8462da55b8b850c5bf2ba0f2840fb7c2",
+        "textchars": 1997
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/03-Global-Frontier/far-slopes.html": {
+        "bytes": 29313,
+        "sha256": "5ef7ad71156e69330a1da7351b4fc5533ac896b9399f6b2cdefecff9879340ac",
+        "textchars": 29041
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/03-Global-Frontier/far-slopes.md": {
+        "bytes": 3817,
+        "sha256": "a338fb7dc2e0cb4bdce8319746301a71d23f2cdef460bf3e31c474757c12e6d3",
+        "textchars": 3814
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/03-Global-Frontier/far-slopes.pdf": {
+        "bytes": 195533,
+        "sha256": "626f466c0b744115423c3a0e03cc9ee36deba6b833e5fb562c59edb39b30b8ad",
+        "textchars": 4209
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/03-Global-Frontier/far-slopes.tex": {
+        "bytes": 5752,
+        "sha256": "269a49acb7a41acdf74bb7a81482275621339a33089eea6cab0260ca0e90eee1",
+        "textchars": 5751
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/03-Global-Frontier/first-zero-density.html": {
+        "bytes": 21679,
+        "sha256": "fbd06db58a14137c124f69b3e957905867d90d65e30e5144180e5fb54992ac83",
+        "textchars": 21592
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/03-Global-Frontier/first-zero-density.md": {
+        "bytes": 3163,
+        "sha256": "0102587d5464ac5db066f0919c38a7807ab3a4ef265066e797ae976df14df191",
+        "textchars": 3163
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/03-Global-Frontier/first-zero-density.pdf": {
+        "bytes": 167938,
+        "sha256": "4cd3647ca012074495f10c4b34e1a53fe165c51b3a75208f9264853b588826d6",
+        "textchars": 3090
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/03-Global-Frontier/first-zero-density.tex": {
+        "bytes": 5065,
+        "sha256": "873350328bcb57b4dd0eed6357eac7503e6648bbd534aa628864c33f2b8eb1be",
+        "textchars": 5065
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/03-Global-Frontier/four-level.html": {
+        "bytes": 112675,
+        "precision": 1,
+        "sha256": "82b3a438a5541b8d87eeacabcb264e8606c6e1dd094d326c46c8120aaebe4dcf",
+        "textchars": 112164
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/03-Global-Frontier/four-level.md": {
+        "bytes": 20578,
+        "precision": 1,
+        "sha256": "8c2af235242a671840a398121233cb2e9bf4cdc2d93b38807c72ea8949679f1e",
+        "textchars": 20570
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/03-Global-Frontier/four-level.pdf": {
+        "bytes": 281393,
+        "precision": 1,
+        "sha256": "baa1ab802dc2f24b5a5a449d39f8418507e98aa6a5c08e4a8817ef8f2eb71f5c",
+        "textchars": 21788
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/03-Global-Frontier/four-level.tex": {
+        "bytes": 24052,
+        "precision": 1,
+        "sha256": "732281a250b91a5b4234b8a2e24477ee59eb1f1a6091ef5224b0d3ebb625305b",
+        "textchars": 24048
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/03-Global-Frontier/four-phase-exploration.txt": {
+        "bytes": 639,
+        "sha256": "dbb72c5857ae15a2f1ccf26d7211a8b0a6cc8583a2539b51c939e0286b9c3922",
+        "textchars": 635
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/03-Global-Frontier/global-foundations.html": {
+        "bytes": 80044,
+        "sha256": "a5a232b4f60f76d1004e6c272d8f5acab334066ed893ee90d06aab1852fa59c5",
+        "textchars": 79664
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/03-Global-Frontier/global-foundations.md": {
+        "bytes": 12865,
+        "sha256": "fff5f7fdf0f44c871c1d34a2b19e84612ce8f0eba292693b802a81f4ae135294",
+        "textchars": 12859
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/03-Global-Frontier/verify_crossing.py": {
+        "bytes": 3345,
+        "sha256": "e64fee5df0b4a05008cb470b85d83274317cf1a3ebdd138989a1fe1ab51ed071",
+        "textchars": 3345
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/03-Global-Frontier/verify_linear_tail.py": {
+        "bytes": 1841,
+        "sha256": "4ed6477ba6c2aa93e68a28013bb5c27c70b8f63806acf810ab39805d382a1718",
+        "textchars": 1841
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/04-Large-p-Transition/Large-p-Transition.html": {
+        "bytes": 56414,
+        "sha256": "e9c47e70209097b5ef675fd17d27724b810511b3827ef8ea7bbd267e4b658018",
+        "textchars": 56138
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/04-Large-p-Transition/Large-p-Transition.md": {
+        "bytes": 11775,
+        "sha256": "4c35dce8bee3f8e51a4097472172fbb5925e1658c1d6ab91dfcca7a471b73c42",
+        "textchars": 11770
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/04-Large-p-Transition/check_onset.py": {
+        "bytes": 1157,
+        "sha256": "b1fae37b11c195465de36646ba69cdce63af20713abb4a9c0eb37ccfd32074ee",
+        "textchars": 1157
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/04-Large-p-Transition/numerical-checks.txt": {
+        "bytes": 221,
+        "sha256": "fcb94f472ee78d7df850a7c3c256aa5c25fb7cfd40fc2ac7ef717e334cdd8fb9",
+        "textchars": 221
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/05-Stability-and-Phase-Cascade/OVERVIEW.html": {
+        "bytes": 16344,
+        "precision": 1,
+        "sha256": "059ebddd390dd5ed5a731216b75959ae3878e35105c3b2c9b5dacb4e4af8ac42",
+        "textchars": 16316
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/05-Stability-and-Phase-Cascade/OVERVIEW.md": {
+        "bytes": 5022,
+        "precision": 1,
+        "sha256": "68266acd071a6e16fc0244a9a96c3aa89fca53cfe0b6b3cd59e5ed7d8499d408",
+        "textchars": 5022
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/05-Stability-and-Phase-Cascade/ROOT-LOG.md": {
+        "bytes": 1792,
+        "sha256": "1685e4fd0bc15f5fc36b4c3b0366b928e180e2e49430abf770607ccaf31cc84e",
+        "textchars": 1792
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/05-Stability-and-Phase-Cascade/abstract/RESEARCH-LOG.html": {
+        "bytes": 4456,
+        "sha256": "41ec13be6a3816937fe92d557c2d7832eb0721f5f8fe09f6c5f58a21e1407b6e",
+        "textchars": 4448
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/05-Stability-and-Phase-Cascade/abstract/RESEARCH-LOG.md": {
+        "bytes": 2574,
+        "sha256": "3258b58cd97a7944efce8486121b49f688dbd03a2e4c3d29e8127be66a091c32",
+        "textchars": 2568
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/05-Stability-and-Phase-Cascade/abstract/check_geometry.py": {
+        "bytes": 2255,
+        "precision": 1,
+        "sha256": "86dc24c7fc40482272481607e4968fa794208b460b06fb07f85f31b785de372a",
+        "textchars": 2255
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/05-Stability-and-Phase-Cascade/abstract/geometry-checks.txt": {
+        "bytes": 570,
+        "sha256": "e660c7fe88b67fe9a66a5ad5485e2a3068bd4c3b2687c9cd87da3cc43473959e",
+        "textchars": 570
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/05-Stability-and-Phase-Cascade/abstract/premise-replay.txt": {
+        "bytes": 1332,
+        "sha256": "8313c472f057e5b5359b672c0ba7209fc6a3cc3d035fd7633a0dbd4c8b6b8f5f",
+        "textchars": 1332
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/05-Stability-and-Phase-Cascade/abstract/stability-geometry.html": {
+        "bytes": 86051,
+        "sha256": "996c7c4ffdbac8d5cb9ad4e2d7dd683ad46b921da523cd7d725f92b0498149f3",
+        "textchars": 85661
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/05-Stability-and-Phase-Cascade/abstract/stability-geometry.md": {
+        "bytes": 21934,
+        "sha256": "220597cff5f4faabcd75ad9574b2df5e74f54301dd3ca41c3ffedb938855d569",
+        "textchars": 21924
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/05-Stability-and-Phase-Cascade/abstract/stability-geometry.pdf": {
+        "bytes": 273828,
+        "sha256": "f7fdc6ca7c2192d4e4b9d050ad588dfbd1f81afe4b3417cf6e3243348df4d13c",
+        "textchars": 22311
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/05-Stability-and-Phase-Cascade/abstract/stability-geometry.tex": {
+        "bytes": 24954,
+        "sha256": "7e4b0c9b672ded5c65359fa1be75aae1bf52e6f1f15b9ec69252f02b3b703b09",
+        "textchars": 24950
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/05-Stability-and-Phase-Cascade/check_crossover.py": {
+        "bytes": 1762,
+        "sha256": "27cef0021d631b0e6a838fa60f1e565a2e337b8256088bde287aebe1d55bea1a",
+        "textchars": 1762
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/05-Stability-and-Phase-Cascade/crossover-checks.txt": {
+        "bytes": 248,
+        "sha256": "c24e8a1eb922dc414a982dcc2fbe3a9cc194b640050631f85d364b399a5bc0d2",
+        "textchars": 248
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/05-Stability-and-Phase-Cascade/large-p-crossover.html": {
+        "bytes": 46739,
+        "sha256": "73278f50f5e243d71b29d277a402632868cac12b87c74563c914716505edfd45",
+        "textchars": 46547
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/05-Stability-and-Phase-Cascade/large-p-crossover.md": {
+        "bytes": 8243,
+        "sha256": "ce94c636558c382038c683b4296e4f9da314925421bff0772144abe23dc3c4c6",
+        "textchars": 8243
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/05-Stability-and-Phase-Cascade/multiple-vacancies.html": {
+        "bytes": 25433,
+        "sha256": "80a015480751d52306fc43fe2f6e55aade32f21a300f8f482ebfde1e85371000",
+        "textchars": 25324
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/05-Stability-and-Phase-Cascade/multiple-vacancies.md": {
+        "bytes": 7219,
+        "sha256": "1ff031f65ac25bcf357432da5f06b93395299c7b43873fb140fc79678f98b738",
+        "textchars": 7219
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/05-Stability-and-Phase-Cascade/quantum/cascade-checks.txt": {
+        "bytes": 553,
+        "sha256": "a0f0f91805aa10da853474e0e52a232d885f53bb985d98267df3c54eaf22b019",
+        "textchars": 553
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/05-Stability-and-Phase-Cascade/quantum/cascade.html": {
+        "bytes": 100512,
+        "precision": 1,
+        "sha256": "99573582b7867f49a48a7c6fef31d2d4d318c644578d4f79d7df92db93ff1f8e",
+        "textchars": 100122
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/05-Stability-and-Phase-Cascade/quantum/cascade.md": {
+        "bytes": 17170,
+        "precision": 1,
+        "sha256": "ab73b92fa1b30d993ee4fed27060292d39db4cffc97535bf298712193310c390",
+        "textchars": 17158
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/05-Stability-and-Phase-Cascade/quantum/cascade.pdf": {
+        "bytes": 277332,
+        "precision": 1,
+        "sha256": "f81e0a633172cb3eec38940ed1566dc893adb9f3e002c378ac3419c43fc736fb",
+        "textchars": 17722
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/05-Stability-and-Phase-Cascade/quantum/check_cascade.py": {
+        "bytes": 1387,
+        "sha256": "5a0ff8a82761567c3c9acfaf23a4033a6af57305d9a3369db72614815499484d",
+        "textchars": 1387
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/05-Stability-and-Phase-Cascade/quantum/research-log.html": {
+        "bytes": 5804,
+        "sha256": "3fa16c2374caf7772d7274220f8e8c72136ec208e5cb2a1fe4ac6cbbe76b6c04",
+        "textchars": 5799
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/05-Stability-and-Phase-Cascade/quantum/research-log.md": {
+        "bytes": 2748,
+        "sha256": "cf9b3075103f2d1c6151b5743f682bf46bcadf669c284fca7f94f96746c62978",
+        "textchars": 2745
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/06-Uniform-Cascade-and-Fixed-p-Tails/cascade/RESEARCH-LOG.html": {
+        "bytes": 5155,
+        "precision": 1,
+        "sha256": "8f3686a9ff6a50e4031955f9a13d79467b3f6c028b37d86485b7ac01b5a7b0d7",
+        "textchars": 5146
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/06-Uniform-Cascade-and-Fixed-p-Tails/cascade/RESEARCH-LOG.md": {
+        "bytes": 3227,
+        "precision": 1,
+        "sha256": "5c25841178daa92e722dd96dba930a0d8b07eae9b36bd76df1897364c7abac66",
+        "textchars": 3218
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/06-Uniform-Cascade-and-Fixed-p-Tails/cascade/scaling-checks.txt": {
+        "bytes": 1381,
+        "sha256": "2aabad7a129e33a22e10ef6961f4b2e759d5c9004f9aed677bc917573f7bbf5b",
+        "textchars": 1381
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/06-Uniform-Cascade-and-Fixed-p-Tails/cascade/uniform-cascade.html": {
+        "bytes": 191293,
+        "sha256": "bbb79337b4d1c19a2091a7196952b549e5b887acfba46032f66eece1df974b9d",
+        "textchars": 190508
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/06-Uniform-Cascade-and-Fixed-p-Tails/cascade/uniform-cascade.md": {
+        "bytes": 31320,
+        "sha256": "fef12b5fcc0d78fa56fb08acb4edf82422056d556536fe6560f57c6561abe6e4",
+        "textchars": 31298
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/06-Uniform-Cascade-and-Fixed-p-Tails/cascade/uniform-cascade.pdf": {
+        "bytes": 350285,
+        "sha256": "77a9a2572988ba1ecef2317dca1176959ea6659f8c598b8a6d52471691e1fdc2",
+        "textchars": 34540
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/06-Uniform-Cascade-and-Fixed-p-Tails/cascade/verify_scaling.py": {
+        "bytes": 4704,
+        "sha256": "f81a4673c04ae9b0ca4dd0c68e5a5dbf6e3da8f68aaead9b5c6beff146115cb7",
+        "textchars": 4704
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/06-Uniform-Cascade-and-Fixed-p-Tails/global/CHECKS.txt": {
+        "bytes": 1370,
+        "sha256": "991f5a257d2caac6cb84c63ea53ac789959669c7ef95816138a3851c735f53ed",
+        "textchars": 1364
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/06-Uniform-Cascade-and-Fixed-p-Tails/global/Fixed-p-quantum-phase-tail.html": {
+        "bytes": 172821,
+        "sha256": "0ebb4b31732217cc92f91849d1a951571955e508ef32ea01196206fae3dc7e3c",
+        "textchars": 171701
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/06-Uniform-Cascade-and-Fixed-p-Tails/global/REPORT.html": {
+        "bytes": 170755,
+        "sha256": "15256c786e92dab6ed7937dc629dae010df2c897c0e8b3303e277e1934d5d9f0",
+        "textchars": 169635
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/06-Uniform-Cascade-and-Fixed-p-Tails/global/REPORT.md": {
+        "bytes": 32180,
+        "sha256": "f35eb3521b3ed8264489d20736f2c083b4be1fd899060c01453f1e2ff10552eb",
+        "textchars": 32154
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/06-Uniform-Cascade-and-Fixed-p-Tails/global/RESEARCH-LOG.html": {
+        "bytes": 4675,
+        "sha256": "b8fef3c24a6aff78c291eade671f8b908b2c1b010493c78a972433fbfe931c2a",
+        "textchars": 4659
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/06-Uniform-Cascade-and-Fixed-p-Tails/global/RESEARCH-LOG.md": {
+        "bytes": 2772,
+        "sha256": "1620b15f6d0f245ca0a6ab92c25fe71f776998cf455efa1b034b71be89bfaa24",
+        "textchars": 2766
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/06-Uniform-Cascade-and-Fixed-p-Tails/global/Tail-ripple.html": {
+        "bytes": 28848,
+        "sha256": "7091c3168c57ac542e63b64ad958584885ac338e7bf1447d486512502ec49298",
+        "textchars": 28658
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/06-Uniform-Cascade-and-Fixed-p-Tails/global/Tail-ripple.md": {
+        "bytes": 4234,
+        "sha256": "807b22dfab726c37f20e94a8180c67bb74bf2b96b778027b5f3c5c3c4925ce98",
+        "textchars": 4234
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/06-Uniform-Cascade-and-Fixed-p-Tails/global/check_tail.py": {
+        "bytes": 2482,
+        "sha256": "de9d68053f213d372d7b22164cfdae93b3fa1e4d1279df63c2cc0c6acb09f93b",
+        "textchars": 2476
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/07-Negative-Slope-and-Joint-Limit/joint-limit/BRIDGE.html": {
+        "bytes": 155517,
+        "sha256": "0ce7cd94d397d417484dd29b00b7b5b330b9c8dd5ad30b78a8e695374c614f56",
+        "textchars": 154712
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/07-Negative-Slope-and-Joint-Limit/joint-limit/BRIDGE.md": {
+        "bytes": 27039,
+        "sha256": "65313cd2ce3d06165398e97c5acfa49ae04c8bf96e31ad7841dfbc6c38948188",
+        "textchars": 27026
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/07-Negative-Slope-and-Joint-Limit/joint-limit/CHECKS.txt": {
+        "bytes": 777,
+        "sha256": "5ddad52aa6b2529020a2352e5aefb490d443651a595cb6ba05893d1b68c90c3b",
+        "textchars": 774
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/07-Negative-Slope-and-Joint-Limit/joint-limit/RESEARCH-LOG.html": {
+        "bytes": 4162,
+        "sha256": "8d49890ec39b2e62c27953ff2778ef609b586420cfc6f905bd3ed6d405208654",
+        "textchars": 4142
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/07-Negative-Slope-and-Joint-Limit/joint-limit/RESEARCH-LOG.md": {
+        "bytes": 2271,
+        "sha256": "a165209fddb696a2ed0f5e2356f26980933793d0452ea46e99415093b83868d6",
+        "textchars": 2255
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/07-Negative-Slope-and-Joint-Limit/joint-limit/check_bridge.py": {
+        "bytes": 2862,
+        "precision": 1,
+        "sha256": "8b860802d4f965788d4cc0aae9c65e2a8248fd1a187374c89a16e065c1fc5128",
+        "textchars": 2859
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/07-Negative-Slope-and-Joint-Limit/quantum/NEGATIVE-AXIS.html": {
+        "bytes": 124527,
+        "sha256": "3de000cac6c9adb07795805dd7032c8e6b6c2193549fb4e126399e804a824b16",
+        "textchars": 123941
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/07-Negative-Slope-and-Joint-Limit/quantum/NEGATIVE-AXIS.md": {
+        "bytes": 25037,
+        "sha256": "e970f0a57d499ced0d5ef421cf17ce6ad2f78f01e60a4afc5b3c9749260c8567",
+        "textchars": 25026
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/07-Negative-Slope-and-Joint-Limit/quantum/NEGATIVE-AXIS.pdf": {
+        "bytes": 268832,
+        "sha256": "0293d2aa59616c95c429803fe1513a840b24cce9be58c676e0eb2c0ce917bc28",
+        "textchars": 25480
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/07-Negative-Slope-and-Joint-Limit/quantum/RESEARCH-LOG.html": {
+        "bytes": 5207,
+        "sha256": "eaf6fc7b8b4ce76031b33613a7112578c4a60ab786d8104add815ecb888338fb",
+        "textchars": 5200
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/07-Negative-Slope-and-Joint-Limit/quantum/RESEARCH-LOG.md": {
+        "bytes": 3276,
+        "sha256": "62e61a3c6abab178d2e705d8ddbc65308182f2fa61d357588c660ca611d600f9",
+        "textchars": 3269
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/07-Negative-Slope-and-Joint-Limit/quantum/exact-checks.txt": {
+        "bytes": 169,
+        "sha256": "e28018618cff1e7d47935533eb53eef93ef65ab388265aea537b9babd801fa04",
+        "textchars": 169
+      },
+      "01-Original-Quantum-Research/01-Orthogonalization-and-Phases/07-Negative-Slope-and-Joint-Limit/quantum/verify_threshold.py": {
+        "bytes": 927,
+        "sha256": "598e9eeb42382c94a9bf4d4d85685e1d3019a970432a36276c37ff13c20a3fd8",
+        "textchars": 926
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/01-First-Zero-and-Bounded-Bands/DETUNING.html": {
+        "bytes": 50986,
+        "sha256": "139b90c392079f36b51d6853a4703c63581b296a1576a45197af1e1fccccc70a",
+        "textchars": 50752
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/01-First-Zero-and-Bounded-Bands/DETUNING.md": {
+        "bytes": 9889,
+        "sha256": "6c87420fcb445a8d43afb0c9fd2d8738a76c46eff8dccd6a6775f77e81d55fe5",
+        "textchars": 9889
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/01-First-Zero-and-Bounded-Bands/FULL-SMALL-BAND.html": {
+        "bytes": 16381,
+        "sha256": "ac7dc910fec9d03af731e95c99254fa6e1ebc38e3e78d2e1b323dce4741c7c9d",
+        "textchars": 16342
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/01-First-Zero-and-Bounded-Bands/FULL-SMALL-BAND.md": {
+        "bytes": 4065,
+        "sha256": "1778690c2739c3c6e1b035df166d214be1c6a1850c847ea84d3b29554e688cd1",
+        "textchars": 4059
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/01-First-Zero-and-Bounded-Bands/MANUSCRIPT.html": {
+        "bytes": 66563,
+        "sha256": "a792b528f978b52b8622acd66f00007dff85dc661d8ce06203f50c9789e4c314",
+        "textchars": 66142
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/01-First-Zero-and-Bounded-Bands/MANUSCRIPT.md": {
+        "bytes": 10097,
+        "sha256": "64d88e183dc8ff44596b47dff9addf7f226e1f5ab94f921f10e8a4e674c25d39",
+        "textchars": 10095
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/01-First-Zero-and-Bounded-Bands/RESEARCH-LOG.html": {
+        "bytes": 8324,
+        "sha256": "cf90a073ca79d41746bb135d3ab51c4a96bcd8a931d1d1f2003da92c81da001f",
+        "textchars": 8287
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/01-First-Zero-and-Bounded-Bands/RESEARCH-LOG.md": {
+        "bytes": 3539,
+        "sha256": "6f08cbe5a75d8a4d2dbcd7bc43c03db8420fc0b05019cc885162c1d02fc52e66",
+        "textchars": 3531
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/01-First-Zero-and-Bounded-Bands/RIGIDITY.html": {
+        "bytes": 35701,
+        "sha256": "b8cec77a3f88b5104dd42fc667a6355a67834140ad46948e10e260360fd2bfba",
+        "textchars": 35476
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/01-First-Zero-and-Bounded-Bands/RIGIDITY.md": {
+        "bytes": 6403,
+        "sha256": "b169dc3c14be11313d310935b47cb2704c4dbd41778142d119b730c3dd158e07",
+        "textchars": 6403
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/01-First-Zero-and-Bounded-Bands/check_reachable.py": {
+        "bytes": 2664,
+        "sha256": "83f34e07df0c82eca0cfc43bc940b6056d189fa75606f5411e46acab156f3f08",
+        "textchars": 2664
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/01-First-Zero-and-Bounded-Bands/checks.txt": {
+        "bytes": 974,
+        "sha256": "7da59a955ce462053798f75cf6ff07704a4079fd4a68d27f197e016fce1b6f3d",
+        "textchars": 974
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/01-First-Zero-and-Bounded-Bands/finite-spectra.html": {
+        "bytes": 17554,
+        "sha256": "f07e108aade211e52bd0b2000126f7132eb04d0b20e15c311da11c387d9ecfb7",
+        "textchars": 17467
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/01-First-Zero-and-Bounded-Bands/finite-spectra.md": {
+        "bytes": 6054,
+        "sha256": "ff2d60dcd74f56203464f336e1fd8c04169601db58411c8452b99a94e3fc826f",
+        "textchars": 6052
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/01-First-Zero-and-Bounded-Bands/quantum-compact-stability.html": {
+        "bytes": 37264,
+        "sha256": "d899fadd8078a8e365f4d659e7b697481ecf74b70fbb171d89f725e87ab6c698",
+        "textchars": 37115
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/01-First-Zero-and-Bounded-Bands/quantum-compact-stability.md": {
+        "bytes": 9725,
+        "sha256": "a0138295815e990bd1b9451216f9ad137e5b5d7884d41c255f86891461884b32",
+        "textchars": 9725
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/02-Three-Readings/CLOCK-JUMP.html": {
+        "bytes": 62295,
+        "clock": 9,
+        "sha256": "07d6ca5d1805228b5f15ef98040a2165a4f1fd8fe011e95728c079d08b9ef87f",
+        "textchars": 62009
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/02-Three-Readings/CLOCK-JUMP.md": {
+        "bytes": 10837,
+        "clock": 5,
+        "sha256": "abfd59db5c67eff88574a1f8d3421f48b576dfe9c216b22dc6ce44195c283fc1",
+        "textchars": 10837
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/02-Three-Readings/CLOCK-NOISE.html": {
+        "bytes": 24920,
+        "clock": 11,
+        "sha256": "17fb22c4732e6573552a313755492bcae93faa0e972427fcf1021a83c23df2a3",
+        "textchars": 24805
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/02-Three-Readings/CLOCK-NOISE.md": {
+        "bytes": 4236,
+        "clock": 8,
+        "sha256": "eaa1a64c546fd4d425621c1a77a93c7b60d7b99916e248bcc3f55da3c49b2c07",
+        "textchars": 4236
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/02-Three-Readings/RESEARCH-LOG.html": {
+        "bytes": 6793,
+        "clock": 6,
+        "sha256": "47d923d7aa7cf45ac3de63f1bd8fcc8599e2688e4d9598a492de49c3d16adfd1",
+        "textchars": 6783
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/02-Three-Readings/RESEARCH-LOG.md": {
+        "bytes": 4391,
+        "clock": 6,
+        "sha256": "281b465a4464d4fcefb963d9a4fcbbad705defe3954086b06c96bd387c4fbfd3",
+        "textchars": 4389
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/02-Three-Readings/RESONANCE.html": {
+        "bytes": 24880,
+        "clock": 1,
+        "sha256": "afb3bddfe1c5161eaf6461145a26a4c9b9f6501664395d5256a4c263aec73f1c",
+        "textchars": 24774
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/02-Three-Readings/RESONANCE.md": {
+        "bytes": 3663,
+        "clock": 1,
+        "sha256": "f5607b67ee202b4b7cd7b97ab7991d872c4dc1753cbbf71dd3614c660ec91f01",
+        "textchars": 3663
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/02-Three-Readings/STABILITY.html": {
+        "bytes": 21432,
+        "sha256": "3aa653e9fcc2b60c1b281c0b4e3c4edd3f2a5b77f3ba0ead0287c225fc08e4a2",
+        "textchars": 21351
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/02-Three-Readings/STABILITY.md": {
+        "bytes": 3917,
+        "sha256": "f11e73d12d8ce5e59d73daeaad712e1b9b16c5e536c2744aa0c6bffb258c70fa",
+        "textchars": 3917
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/02-Three-Readings/TWO-TIME.html": {
+        "bytes": 43877,
+        "clock": 1,
+        "sha256": "d37a5209fe4f72fcae05a7e070c93f3a40ed30b4b13b8102baabb97f33e86067",
+        "textchars": 43695
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/02-Three-Readings/TWO-TIME.md": {
+        "bytes": 7995,
+        "clock": 1,
+        "sha256": "756af047c3c33c3cf4f12aff6251fe53ce0a18f3c70953e55796a63b6d03d47a",
+        "textchars": 7993
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/02-Three-Readings/check_evolution.py": {
+        "bytes": 2271,
+        "clock": 1,
+        "sha256": "35c4e5be476ea0293021f623804f22d55b9427fb131288cc1f37b755069d3573",
+        "textchars": 2271
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/02-Three-Readings/checks.txt": {
+        "bytes": 596,
+        "clock": 1,
+        "sha256": "8ce4639d21f16bd6d2b957922d3cabd64552a38149273f84db0876159226f303",
+        "textchars": 596
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/02-Three-Readings/independent-two-zero-proof/check_two_zeros.py": {
+        "bytes": 1420,
+        "sha256": "8ad6149ab5da4a5a74f2ff27266bfbc3332068a4766bc78ee5818a612394e197",
+        "textchars": 1420
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/02-Three-Readings/independent-two-zero-proof/two-zero-bandwidth.html": {
+        "bytes": 56540,
+        "sha256": "8937a7c463e8bbf32a547ea0891d1f369354cf5c252f8cb673c22b33226603f8",
+        "textchars": 56279
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/02-Three-Readings/independent-two-zero-proof/two-zero-bandwidth.md": {
+        "bytes": 9832,
+        "sha256": "cf5c3d1b3d14b15dee806d7e20f241da940972632fa837f6862438a5246bdf7c",
+        "textchars": 9832
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/02-Three-Readings/independent-two-zero-proof/two-zero-checks.txt": {
+        "bytes": 850,
+        "sha256": "16c86f99ee4ced90e0a8a9882aaaf4c692aa39e209580e291ef5e22d7bda0df6",
+        "textchars": 850
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/03-General-Detuning-and-Terminal-Limit/appendix.html": {
+        "bytes": 46404,
+        "clock": 2,
+        "sha256": "722e093a3dfe96f5fb37daa3456a61d41c196306722877e288b0d7aba0c10899",
+        "textchars": 46158
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/03-General-Detuning-and-Terminal-Limit/appendix.md": {
+        "bytes": 10589,
+        "clock": 1,
+        "sha256": "9e7ccac51990ce09170eb19ec8218b8c53c1ff4dfe2aff8d6468eb95a5222185",
+        "textchars": 10586
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/03-General-Detuning-and-Terminal-Limit/clock.html": {
+        "bytes": 24038,
+        "clock": 3,
+        "sha256": "a01f2991d17cf1658b105a9b06d87d4eaf230795a6dc8328b89a733a046e0a89",
+        "textchars": 23908
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/03-General-Detuning-and-Terminal-Limit/clock.md": {
+        "bytes": 5109,
+        "clock": 2,
+        "sha256": "b120b53d34de5ce8bf167e3323198bb02abe4f47cfec344667a0eea17dc48030",
+        "textchars": 5109
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/03-General-Detuning-and-Terminal-Limit/general-detuning.html": {
+        "bytes": 46404,
+        "clock": 2,
+        "sha256": "722e093a3dfe96f5fb37daa3456a61d41c196306722877e288b0d7aba0c10899",
+        "textchars": 46158
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/04-Exact-Four-Reading-Classification/START-HERE.html": {
+        "bytes": 34182,
+        "clock": 2,
+        "sha256": "cd3ab76ee069add45d2124b9f0fa0019ae480910d9f848967285c35216c3d288",
+        "textchars": 34109
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/04-Exact-Four-Reading-Classification/general-detuning.html": {
+        "bytes": 46545,
+        "clock": 2,
+        "sha256": "136c1269eb011c54e6a30fd9e6f06208dcb1f49ed00634f1137a8578c150ca1d",
+        "textchars": 46299
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/04-Exact-Four-Reading-Classification/generic-proof.html": {
+        "bytes": 35944,
+        "clock": 2,
+        "sha256": "6108f2f21c0ea4ca4730f3ad09f0f0f806da61de280b040452ec10e7aa914b70",
+        "textchars": 35792
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/04-Exact-Four-Reading-Classification/generic-proof.md": {
+        "bytes": 9038,
+        "clock": 1,
+        "sha256": "ad6142686816637dc274063b302696056c36bbfe5c8463e19584c5edfec4aaf6",
+        "textchars": 9036
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/04-Exact-Four-Reading-Classification/proof.html": {
+        "bytes": 34182,
+        "clock": 2,
+        "sha256": "cd3ab76ee069add45d2124b9f0fa0019ae480910d9f848967285c35216c3d288",
+        "textchars": 34109
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/04-Exact-Four-Reading-Classification/proof.md": {
+        "bytes": 7342,
+        "clock": 1,
+        "sha256": "7abaedf39db9d8e5d6c883c0f8906e4b127de6d2f232249685bc09d84dcdabe3",
+        "textchars": 7340
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/04-Exact-Four-Reading-Classification/verify-generic.js": {
+        "bytes": 5541,
+        "sha256": "b30225d70bae7686a437fb21e8c5c5fdea5fe4565420387d92e68296ffb8be7f",
+        "textchars": 5541
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/04-Exact-Four-Reading-Classification/verify-palindromic.js": {
+        "bytes": 5409,
+        "sha256": "97c6005f07583acfa151cd49d88c3db9ac2fd6d5e0980d400acf4f6bfeb95aaa",
+        "textchars": 5409
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/04-Exact-Four-Reading-Classification/verify-terminal.js": {
+        "bytes": 5734,
+        "sha256": "025c01c3b24a6931d3b4fea02db14f52eb369a5723cebfa6bca06c3786c11eb2",
+        "textchars": 5734
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/05-Four-Reading-Overlap-Tolerance/OVERLAP-TOLERANCE.html": {
+        "bytes": 36632,
+        "clock": 2,
+        "sha256": "26998bf111feb966cc2ef722ca79bc58e957b951695b95ca345825cd98db9e38",
+        "textchars": 36427
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/05-Four-Reading-Overlap-Tolerance/OVERLAP-TOLERANCE.md": {
+        "bytes": 9385,
+        "clock": 1,
+        "sha256": "2cfc18eb09c99af533745bbbd4fbff94d62dbb8f6bb59cc65fd78ef57785eb93",
+        "textchars": 9377
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/05-Four-Reading-Overlap-Tolerance/verify-generic.js": {
+        "bytes": 5726,
+        "sha256": "a933bc311639879a316138e2fbe8a7ff0ec9f5c0265527b909dd67e8cb1ebaac",
+        "textchars": 5726
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/05-Four-Reading-Overlap-Tolerance/verify-terminal.js": {
+        "bytes": 6170,
+        "sha256": "a7b00afc2496fae06c8045ea3ddbc74bb62ee7710e8e635ad0200ee00d0e5020",
+        "textchars": 6170
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/06-Large-Clock-Bandwidth/START-HERE.html": {
+        "bytes": 40878,
+        "clock": 9,
+        "sha256": "8754e9a2450857c85e1a7bf8dbc4f1e872f7a3c802dc38dab12e25ef7faef19b",
+        "textchars": 40645
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/06-Large-Clock-Bandwidth/check-constants.py": {
+        "bytes": 1111,
+        "sha256": "6b6c5c6c751d21974521398070dd8fb715bb8b86db77182aee173062615aa1de",
+        "textchars": 1111
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/06-Large-Clock-Bandwidth/large-clocks.html": {
+        "bytes": 40878,
+        "clock": 9,
+        "sha256": "8754e9a2450857c85e1a7bf8dbc4f1e872f7a3c802dc38dab12e25ef7faef19b",
+        "textchars": 40645
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/06-Large-Clock-Bandwidth/large-clocks.md": {
+        "bytes": 9067,
+        "clock": 8,
+        "sha256": "4c60886d258e82656bd3ca5e7438297a2766d4b203467131bf3c51c3731dce10",
+        "textchars": 9065
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/07-Fixed-Overlap-and-Readout/FIXED-OVERLAP.md": {
+        "bytes": 9221,
+        "clock": 3,
+        "sha256": "13cc2a26439c8c3103b4497eebf58ae3a87c96124ac7d58c4b1d20e3ecca954d",
+        "textchars": 9214
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/07-Fixed-Overlap-and-Readout/START-HERE.html": {
+        "bytes": 42048,
+        "clock": 5,
+        "sha256": "ae1d728ecada5b7ad0234495aecb6a5b65b170f87749e64438ecd9c1c5fbb5f7",
+        "textchars": 41824
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/07-Fixed-Overlap-and-Readout/check-fixed-overlap.py": {
+        "bytes": 736,
+        "sha256": "e923d2921fea7ab8595f94ad3a9c998853ad08f5e8d3a796e52e01a86d0b4437",
+        "textchars": 736
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/07-Fixed-Overlap-and-Readout/check-readout.py": {
+        "bytes": 980,
+        "sha256": "e7e5b2509ffa8543b7e59f7aa0435ecfb95ca9343315acc2b50f5822cdbad2b0",
+        "textchars": 980
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/07-Fixed-Overlap-and-Readout/fixed-overlap.html": {
+        "bytes": 47680,
+        "clock": 4,
+        "sha256": "d6184e18a17f0c375ed5e9dd123028181c0c2a55ed6262730dffb3fdc48d8813",
+        "textchars": 47421
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/07-Fixed-Overlap-and-Readout/readout.html": {
+        "bytes": 42048,
+        "clock": 5,
+        "sha256": "ae1d728ecada5b7ad0234495aecb6a5b65b170f87749e64438ecd9c1c5fbb5f7",
+        "textchars": 41824
+      },
+      "01-Original-Quantum-Research/02-Quantum-Clocks-and-Readout/07-Fixed-Overlap-and-Readout/readout.md": {
+        "bytes": 8624,
+        "clock": 4,
+        "sha256": "80a58c695bf572dda3d4248ae45dbdd1a4f8fdefbc99a6d55358ddec7d9f5c91",
+        "textchars": 8618
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Extremal Measures/analytic/RESEARCH-LOG.html": {
+        "bytes": 4784,
+        "sha256": "188ccad61bf35baa337070070cd976ce283875cde306da783bc9bf50e9d62c9e",
+        "textchars": 4774
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Extremal Measures/analytic/RESEARCH-LOG.md": {
+        "bytes": 2816,
+        "sha256": "87e1be0efdc25dc471d52eaa99c9949d19c82c8f507fb5d59d61a1760806f76c",
+        "textchars": 2808
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Extremal Measures/analytic/check_tame.py": {
+        "bytes": 1673,
+        "sha256": "078563525f0abec6930ef8ee3717c374863fc7bb52a48bfa0610453cdec3c762",
+        "textchars": 1673
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Extremal Measures/analytic/sharp-tail-transfer.html": {
+        "bytes": 40480,
+        "sha256": "51968f6c4205428855f28c93782d98cd645a19dad254fc6f1b94d2fe0bfad0a5",
+        "textchars": 40245
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Extremal Measures/analytic/sharp-tail-transfer.md": {
+        "bytes": 7768,
+        "sha256": "a712e552ff74bddd537b6de58e115d3a30fd7e2b1913e2e887a875b7189a2c83",
+        "textchars": 7764
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Extremal Measures/analytic/sharp-tail-transfer.pdf": {
+        "bytes": 223685,
+        "sha256": "f177f141dfb38e9f0ce410c862cf8c4f024768a6291d8453e1f4ef855319e8de",
+        "textchars": 8063
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Extremal Measures/analytic/sharp-tail-transfer.tex": {
+        "bytes": 9962,
+        "sha256": "0599d7b8dc10727b3e43b767cdefe5a11f0dd270c5a2b2d24734017e8a3182c1",
+        "textchars": 9962
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Extremal Measures/analytic/tame-checks.txt": {
+        "bytes": 668,
+        "sha256": "7c530a06ef44d6a22d5c611ab0563d0f7a11d6672a175be48f04047016ee6dce",
+        "textchars": 668
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Extremal Measures/analytic/tame-modulus.html": {
+        "bytes": 87977,
+        "precision": 1,
+        "sha256": "3c16796a6ee38dc44d12fbdd49b0270149b0f2febe6e40deaa81e80f2243e7ee",
+        "textchars": 87568
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Extremal Measures/analytic/tame-modulus.md": {
+        "bytes": 23278,
+        "precision": 1,
+        "sha256": "3fe85eb06363bf6916a49416aab4052fc15623d2085de736252824b4b35372c3",
+        "textchars": 23263
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Extremal Measures/analytic/tame-modulus.pdf": {
+        "bytes": 316424,
+        "precision": 1,
+        "sha256": "8c0a15550e9ce00dddf090b29a20c85e6cb5db132406798a152df300a1912cf5",
+        "textchars": 22631
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Extremal Measures/analytic/tame-modulus.tex": {
+        "bytes": 26289,
+        "precision": 1,
+        "sha256": "eb963b881ca227a6d8a3fe5e58090309dca01b47f8baa7dfb1422f9fea0882a4",
+        "textchars": 26288
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Extremal Measures/realization/LOG.html": {
+        "bytes": 5717,
+        "sha256": "4b67b92172d96acf34eaa03b71345eb9a761ab1a9e43a5acfcf81fec181a7c55",
+        "textchars": 5711
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Extremal Measures/realization/LOG.md": {
+        "bytes": 3736,
+        "sha256": "ce374d59cf17104ce6be0a06059d2c532196e96a403a7ac3930dc2c3f6405fbb",
+        "textchars": 3734
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Extremal Measures/realization/REPORT.html": {
+        "bytes": 85634,
+        "programming": 1,
+        "sha256": "67e846939b068939ffef62d376a686a29f7ba3652eef26f47d453e2371ed26b9",
+        "textchars": 85186
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Extremal Measures/realization/REPORT.md": {
+        "bytes": 16239,
+        "programming": 1,
+        "sha256": "6e65f00e99b4ae7d3ec01eda60f31f118b4dd8bccdd4eb496b5515f4373f8b10",
+        "textchars": 16233
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Extremal Measures/realization/SECOND-PASS.html": {
+        "bytes": 56499,
+        "sha256": "71370e2e0193aeca60314638c3a3bfd6f69e7524dbdc2f950dc6eb819e0cf7f7",
+        "textchars": 56208
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Extremal Measures/realization/SECOND-PASS.md": {
+        "bytes": 10146,
+        "sha256": "62ebff8898f915f844e61925b904e894d7a7352251e7ed2afe05ded9e8258d8a",
+        "textchars": 10139
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Extremal Measures/realization/exact-checks.txt": {
+        "bytes": 91,
+        "sha256": "e38f66425e6e77d2cd821466a17d95819aa5f1ac98018ee8cadbee728a9c0f94",
+        "textchars": 91
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Extremal Measures/realization/exact_checks.py": {
+        "bytes": 1064,
+        "sha256": "d7f4baa9a715e7e27264d24a7486bbc0a2515c3b43dac58e322b0bc2c11564db",
+        "textchars": 1064
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Stability and Computability/geometry/CHECKS.txt": {
+        "bytes": 366,
+        "sha256": "7f9a3c1161a82ea4e9f2639ddb783dd05fb09ab0dd960c30179911c2e94ccf5f",
+        "textchars": 366
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Stability and Computability/geometry/MANUSCRIPT.html": {
+        "bytes": 109074,
+        "sha256": "83d7ebe4580b2b60d1edf50fa9ed5b224934df36a58fd1d1b62659e56e7e493a",
+        "textchars": 108505
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Stability and Computability/geometry/MANUSCRIPT.md": {
+        "bytes": 20585,
+        "sha256": "05ae8b630ca4fce61d89b387d2dc864c31f3d1fe0d3bcdc5e220818a7daae1e0",
+        "textchars": 20582
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Stability and Computability/geometry/RESEARCH-LOG.html": {
+        "bytes": 14379,
+        "sha256": "3a17f64b838197d1af10ea14ac83c377a20861e707127ded188d95dcb6142b11",
+        "textchars": 14361
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Stability and Computability/geometry/RESEARCH-LOG.md": {
+        "bytes": 5266,
+        "sha256": "c4bca74a5658f6cbae70ae23cdec38daa44353439acb6fca6913330e0fbba2d1",
+        "textchars": 5264
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Stability and Computability/geometry/check_witness.py": {
+        "bytes": 2807,
+        "sha256": "c212920e6705f7b4bfd00eb2bdeccd35d1bd542658eb5a500357bb6f7a8fca23",
+        "textchars": 2807
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Stability and Computability/logic/OPEN-PROBLEMS.html": {
+        "bytes": 5356,
+        "sha256": "f98f846100f17742ddf1b342f5e1dcde2c0cf1da204007f4938ccf00368e852c",
+        "textchars": 5328
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Stability and Computability/logic/OPEN-PROBLEMS.md": {
+        "bytes": 2487,
+        "sha256": "36324352951696576d131c1545629e07bd6b2a8ae91310d7cfd5e71b2dea1107",
+        "textchars": 2473
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Stability and Computability/logic/RESEARCH-LOG.html": {
+        "bytes": 6543,
+        "sha256": "d299565e68766f08712e83ef1bd2dacd120eb3e15cbf214856a646a38cf0b297",
+        "textchars": 6534
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Stability and Computability/logic/RESEARCH-LOG.md": {
+        "bytes": 2934,
+        "sha256": "65ce4165a05790f54fa481ef031812ba8f8feb3c94af6d7af91f027028d6c854",
+        "textchars": 2931
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Stability and Computability/logic/SKOLEM-BRIDGE.html": {
+        "bytes": 7698,
+        "sha256": "f6093bce6bf0d2f8df78f8d116246ae343eb8175cd658af9e519f5180407a354",
+        "textchars": 7668
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Stability and Computability/logic/SKOLEM-BRIDGE.md": {
+        "bytes": 1368,
+        "sha256": "381b3bfa35904b4b948054fbe6af7caab093ad3c23552f68a793ec6278470514",
+        "textchars": 1364
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Stability and Computability/logic/check-output.txt": {
+        "bytes": 128,
+        "sha256": "9b03b7a137e59eab6e4646eb54110c5de5aa4f08719f02cfd135b9cbafdec31a",
+        "textchars": 128
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Stability and Computability/logic/complexity.html": {
+        "bytes": 105219,
+        "sha256": "b0a490c03624224b6f2fd636aedcf266b707455de85eeb89e27d5c790d52735e",
+        "textchars": 104772
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Stability and Computability/logic/complexity.md": {
+        "bytes": 26728,
+        "sha256": "292ad9158095284b96eda791cb17ad46ddbea21e020438d4d1f2a2445f93cb83",
+        "textchars": 26715
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Stability and Computability/logic/complexity.pdf": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "textchars": 0
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Stability and Computability/logic/complexity.tex": {
+        "bytes": 29163,
+        "sha256": "f9ac9d393317f07cd6f4ed3f887da5c4564abe9bba15cc0d2fa2939f9a6212aa",
+        "textchars": 29160
+      },
+      "01-Original-Quantum-Research/03-Supporting-Mathematics/Stability and Computability/logic/verify_complexity.py": {
+        "bytes": 1863,
+        "sha256": "27b9dbdc21749a6b7ee65e1116a47d8055448d4b5d324f3c85e6887928423287",
+        "textchars": 1863
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Quantum-Channel-Moments/README.md": {
+        "bytes": 888,
+        "sha256": "fcacbf8e298cfdd0a430ce876c78d6b7ddeac1138a52ea13e07be4067b23dcf5",
+        "textchars": 883
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Quantum-Channel-Moments/channel-moments.pdf": {
+        "bytes": 245575,
+        "sha256": "7e29b688b34d4c813047114842d07752a5922654c778656f681d096d7719eae2",
+        "textchars": 13252
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Quantum-Channel-Moments/channel-moments.tex": {
+        "bytes": 14238,
+        "sha256": "a32dc978d37ef148d3d1c26194bc510fcc1d235e20f64912e7d7b656f63f85f6",
+        "textchars": 14238
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Quantum-Channel-Moments/check-output.txt": {
+        "bytes": 1650,
+        "sha256": "e5c531b3e6054a8e44f9fc8a57ccc70724011df0ff814c3c06d23a2a78350165",
+        "textchars": 1650
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Quantum-Channel-Moments/check.py": {
+        "bytes": 3502,
+        "sha256": "29b1e2737514089bfa3fa3fe384f792e9fd4b51b1b1557507014b5918095992f",
+        "textchars": 3502
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Quantum-Channel-Moments/check_marginals-output.txt": {
+        "bytes": 430,
+        "sha256": "8da9fa6a689eeb848d0d0b98a74f85b6b5d33aa33ed455950909c9d04dd43bed",
+        "textchars": 430
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Quantum-Channel-Moments/check_marginals.py": {
+        "bytes": 1849,
+        "sha256": "3675df60a9ec2277726ab193b0e29ce4a761b83c6f98c5914b3ecb5e630044f2",
+        "textchars": 1848
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Quantum-Channel-Moments/priority.html": {
+        "bytes": 8598,
+        "sha256": "9a9a51c94d676a4697dfbce7cfeb4274ebd02a81ae1abb5b62f315f72ff17891",
+        "textchars": 8513
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Quantum-Channel-Moments/priority.md": {
+        "bytes": 6478,
+        "sha256": "273460b805e4110b0bb86a4de56230529f10adbd4de60f9da95b52bd73c74e16",
+        "textchars": 6399
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Quantum-Channel-Moments/proof.html": {
+        "bytes": 18321,
+        "sha256": "bce1b4eb9aaa32230c65060bdc968373adef5d321b2100531efa4bfde1337c32",
+        "textchars": 17899
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Quantum-Channel-Moments/proof.md": {
+        "bytes": 15480,
+        "sha256": "9966829a907f118d3508b3b9699c4635ba96bbf1ab78f0dfccad09d8d43316c6",
+        "textchars": 15069
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Quantum-Channel-Moments/two-copy-environment.html": {
+        "bytes": 3578,
+        "sha256": "7d953705a2345be0d372f206547819b47150559d98a0f5d2dc798a06c3798504",
+        "textchars": 3505
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Quantum-Channel-Moments/two-copy-environment.md": {
+        "bytes": 1664,
+        "sha256": "9dd2fbc0287fc83cf7e29edc4c54afc5e6cf16508c43288f45b97a19240fa1ed",
+        "textchars": 1593
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Quantum-State-Transfer/README.md": {
+        "bytes": 1229,
+        "sha256": "837b587e6bff6e9c4b1417cd66f9cab29d24fd3fae1e319fd675a622b8fb2960",
+        "textchars": 1223
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Quantum-State-Transfer/magnetic-rings.html": {
+        "bytes": 6012,
+        "sha256": "f4d08a475021effc8fe4d58bce45f2d83de86b41cc206e9fa6b92cf17fe07c20",
+        "textchars": 5851
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Quantum-State-Transfer/magnetic-rings.md": {
+        "bytes": 4113,
+        "sha256": "590c42915d40a30d7a4582863d484e7af2101d33b4dbb4389f64d2db3cb49296",
+        "textchars": 3953
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Quantum-State-Transfer/paper.pdf": {
+        "bytes": 260882,
+        "sha256": "705494e08f1059d2a42f30f6f10cdf707b1250ef2428a4f324dc49a7c5f0ddfb",
+        "textchars": 14733
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Quantum-State-Transfer/paper.tex": {
+        "bytes": 15175,
+        "sha256": "c990961c9bacb55a9f10294a7cdf5b318b0e856f9d3f434c052efbde3d046cad",
+        "textchars": 15175
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Quantum-State-Transfer/verification-results.txt": {
+        "bytes": 335,
+        "sha256": "c9c906a0d8b53a5fa4529fd3b7a436799e815830c869a47bf74adcca25b90d92",
+        "textchars": 335
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Quantum-State-Transfer/verify-pgst.py": {
+        "bytes": 2425,
+        "sha256": "3659fdd67a413c7eb487b9727e185f18e0db601827012dc508433f676073c6cf",
+        "textchars": 2425
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Quantum-State-Transfer/verify.py": {
+        "bytes": 3340,
+        "sha256": "738c81aff5bc4968bbcdd76f2c94c5d97e255f5a03f1011e751c33b881cfddd3",
+        "textchars": 3339
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Werner-States/Code-Supports-and-Separability/separability-reduction.html": {
+        "bound": 2,
+        "bytes": 12177,
+        "sha256": "9def201d30184014c6f9c417eaaf3d51cb89dee37b3fa82fabafb3e2f5fdaca1",
+        "textchars": 11968
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Werner-States/Code-Supports-and-Separability/separability-reduction.md": {
+        "bound": 2,
+        "bytes": 9882,
+        "sha256": "e8ec406c9147a884a8fe010ae65afaeac0f73160902a948ccd1235cf74cde5f1",
+        "textchars": 9694
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Werner-States/Code-Supports-and-Separability/verification-separability.txt": {
+        "bytes": 123,
+        "sha256": "95239256c83f1e1d37308460a838feb8859c42c23dd9540f99e0467b8acfed40",
+        "textchars": 123
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Werner-States/Code-Supports-and-Separability/verification.txt": {
+        "bytes": 303,
+        "sha256": "2b308713ddaa0c511312e3779d7d026113356ccab1b0d56dfefb46a4fe650f2d",
+        "textchars": 303
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Werner-States/Code-Supports-and-Separability/verify.py": {
+        "bytes": 4520,
+        "sha256": "0f170cf878554e59527e7e1f95a436730ab0567dcd56992afe13fb9b37661c1b",
+        "textchars": 4520
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Werner-States/Code-Supports-and-Separability/verify_separability.py": {
+        "bytes": 2627,
+        "sha256": "48791616b21fc50ec7d46020c1137225883620f0bbe48566f76370c4d1e8a9fc",
+        "textchars": 2627
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Werner-States/Code-Supports-and-Separability/werner-code-supports.html": {
+        "bound": 7,
+        "bytes": 12834,
+        "sha256": "817347ab542744397d1fd24b5d1faafb1a72b58a98a8a1e7334f19e897b6610a",
+        "textchars": 12596
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Werner-States/Code-Supports-and-Separability/werner-code-supports.md": {
+        "bound": 7,
+        "bytes": 10393,
+        "sha256": "243a99c0374475275ab8027a7c419b358bc62833c13d6263f973bc1435d38a4f",
+        "textchars": 10169
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Werner-States/Five-Word-Certificate/README.md": {
+        "bytes": 504,
+        "sha256": "776d7db72f5a4e8581b1c246c373d4fcaf5e264f84356e13e6f3d66f16262fe7",
+        "textchars": 502
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Werner-States/Five-Word-Certificate/five-words-4979.txt": {
+        "bytes": 681,
+        "sha256": "40366d5f89b3105acf6d790ea8aad353839fc0cfd2b4982a58f9fb84c932d866",
+        "textchars": 681
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Werner-States/Five-Word-Certificate/five-words-endpoint.txt": {
+        "bytes": 674,
+        "sha256": "339c551a322ce5490e2f673ec213894bde31cbde30bdff1d83daeeb7a81c54d0",
+        "textchars": 674
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Werner-States/Five-Word-Certificate/five-words.html": {
+        "bound": 2,
+        "bytes": 54237,
+        "sha256": "861b687032c1ef4bf2b010974f9bb0e3118c4fe711a216d6451267424c879fd2",
+        "textchars": 54025
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Werner-States/Five-Word-Certificate/five-words.md": {
+        "bound": 2,
+        "bytes": 13136,
+        "sha256": "1114b4f66e08bffee6cee78766a7e743256f35dc4b0266e6ac5c5f59ccee7eca",
+        "textchars": 13124
+      },
+      "01-Original-Quantum-Research/04-Earlier-Quantum-Projects/Werner-States/Five-Word-Certificate/verify_five_words.py": {
+        "bytes": 6063,
+        "sha256": "96ca3760403fa37c71b7e6be9455d78e3909548569d6d0672b27c9b3151fb5aa",
+        "textchars": 6063
+      },
+      "01-Original-Quantum-Research/ARCHIVE-CHECKS.txt": {
+        "bytes": 766,
+        "sha256": "461852c38c70886ff84601ddaae433cf7d7a0ec23266c2118a1fc1cc645de985",
+        "textchars": 766
+      },
+      "01-Original-Quantum-Research/REPRODUCE.html": {
+        "bytes": 3425,
+        "clock": 2,
+        "sha256": "1ba1bbedfb46217e664397398bd49aae442630613f585a24b11d888bf64f7621",
+        "textchars": 3423
+      },
+      "01-Original-Quantum-Research/REPRODUCE.md": {
+        "bytes": 1578,
+        "clock": 2,
+        "sha256": "b05c1be676149a74293984d21f24a88c8d93123798b6fb83546a9658d3e0f804",
+        "textchars": 1578
+      },
+      "01-Original-Quantum-Research/START-HERE.html": {
+        "bytes": 10536,
+        "clock": 25,
+        "precision": 1,
+        "sha256": "a2292bce9ebf1b231472331ebb52a23673e379ebb24389aa82eeb6828a2cbb60",
+        "textchars": 10534
+      },
+      "01-Original-Quantum-Research/START-HERE.md": {
+        "bytes": 7032,
+        "clock": 23,
+        "precision": 1,
+        "sha256": "628760f0a50499d3c4e26b5e313a596354761400657a57c073a20673d2732776",
+        "textchars": 7030
+      },
+      "02-Quantum-Timing-Research/BRIEF.txt": {
+        "bound": 6,
+        "bytes": 17418,
+        "clock": 55,
+        "precision": 6,
+        "programming": 1,
+        "sha256": "5630dbeb7bfcdc46915b253beb32c19b33d87543ba6ccdd70ce86f7e8c46e2ae",
+        "textchars": 17379
+      },
+      "02-Quantum-Timing-Research/OVERVIEW.html": {
+        "bytes": 13219,
+        "clock": 18,
+        "control": 2,
+        "sha256": "37288b22c01866ad50d5b0c88b413d0458328e22ed61844d11e99f31e10e39ef",
+        "textchars": 13181
+      },
+      "02-Quantum-Timing-Research/OVERVIEW.md": {
+        "bytes": 5648,
+        "clock": 17,
+        "control": 1,
+        "sha256": "181dcf6aa4295a18f8b124e6d6ecdcbeca9b1fda9e2230704abb8c2996474302",
+        "textchars": 5640
+      },
+      "02-Quantum-Timing-Research/capacity/MANUSCRIPT.html": {
+        "bytes": 28132,
+        "clock": 16,
+        "precision": 1,
+        "programming": 1,
+        "sha256": "2fdd04d2300f7651a51ba5de16b13252f6f4cddb9a09cfa83115bb03d468b2a0",
+        "textchars": 27095
+      },
+      "02-Quantum-Timing-Research/capacity/MANUSCRIPT.md": {
+        "bytes": 24593,
+        "clock": 15,
+        "precision": 1,
+        "programming": 1,
+        "sha256": "c205446d8948775671fc5b484adafdb99f4de3e3c87641d975d52143ef247057",
+        "textchars": 23563
+      },
+      "02-Quantum-Timing-Research/capacity/README.html": {
+        "bytes": 2276,
+        "clock": 3,
+        "sha256": "bf9214979abb7953a29a9a49ac80fec3ba9d9215cd619d77706cd37c9ad0e212",
+        "textchars": 2276
+      },
+      "02-Quantum-Timing-Research/capacity/README.md": {
+        "bytes": 464,
+        "clock": 1,
+        "sha256": "2929006dcec76610d57243993ad08e42dc4e14e31dd13efa91307fdd2c60ed97",
+        "textchars": 464
+      },
+      "02-Quantum-Timing-Research/capacity/RESEARCH-LOG.html": {
+        "bytes": 5027,
+        "clock": 2,
+        "sha256": "79511088ae827a033ea3274e040b663a8f97d62b6df060f43de903987543f8ea",
+        "textchars": 5022
+      },
+      "02-Quantum-Timing-Research/capacity/RESEARCH-LOG.md": {
+        "bytes": 3152,
+        "clock": 2,
+        "sha256": "5b8c2f01d8bdc25b111df68ef7243b7dd49514a296f29ae4aee75caf54d887e5",
+        "textchars": 3150
+      },
+      "02-Quantum-Timing-Research/capacity/VERIFICATION.txt": {
+        "bytes": 1543,
+        "sha256": "aabad3761d2eff72d396d42171a02f631999ebeeac3801ca931d49b09c368a1a",
+        "textchars": 1539
+      },
+      "02-Quantum-Timing-Research/capacity/verify.py": {
+        "bytes": 3305,
+        "sha256": "13035721a78804e69ba668f544b545ea0ad47f0963d0a79bcce92b5648ffa902",
+        "textchars": 3304
+      },
+      "02-Quantum-Timing-Research/codes/AUDIT.html": {
+        "bytes": 4483,
+        "clock": 2,
+        "sha256": "efba6e8376e4740278f7c2fe3df66e17fefcd5020d24945b7cfca4c614df7f3f",
+        "textchars": 4478
+      },
+      "02-Quantum-Timing-Research/codes/AUDIT.md": {
+        "bytes": 2273,
+        "clock": 2,
+        "sha256": "4afec5c508dd9482c3b4a3b3850b5cfb5806f01af5449810d97d5edb533f3101",
+        "textchars": 2269
+      },
+      "02-Quantum-Timing-Research/codes/FINITE-ARC.html": {
+        "bytes": 18446,
+        "clock": 5,
+        "sha256": "6b0899e0350ad3d0746e804fe54ff46ad8f4ce48553ea8dfa15862da67394a03",
+        "textchars": 18377
+      },
+      "02-Quantum-Timing-Research/codes/FINITE-ARC.md": {
+        "bytes": 3599,
+        "clock": 2,
+        "sha256": "c0c460f82d50528dd6972d8943bde6099dc48afd71d4b78c4d5ed540ae74d26e",
+        "textchars": 3595
+      },
+      "02-Quantum-Timing-Research/codes/MANUSCRIPT.html": {
+        "bytes": 75313,
+        "clock": 17,
+        "sha256": "9ba265cadd6ca4c387830ac3edbe79a959ca700925517b49a6a3ded956ca7ffd",
+        "textchars": 74958
+      },
+      "02-Quantum-Timing-Research/codes/MANUSCRIPT.md": {
+        "bytes": 18109,
+        "clock": 15,
+        "sha256": "40c56689f5ee2a008e76606bc0469259abebf848b1a1f0919e47d07665cf12b5",
+        "textchars": 18100
+      },
+      "02-Quantum-Timing-Research/codes/check-output.txt": {
+        "bytes": 450,
+        "sha256": "989f2fea09b1b610a4b292ee14225ac386a167c5a289e33777a333810d58f072",
+        "textchars": 450
+      },
+      "02-Quantum-Timing-Research/codes/check.py": {
+        "bytes": 2778,
+        "precision": 1,
+        "sha256": "34585c486ce627d1501bc31f57520bd2d861df22f1157fe41b5cadca760985ee",
+        "textchars": 2778
+      },
+      "02-Quantum-Timing-Research/experiment/REPORT.html": {
+        "bytes": 86902,
+        "clock": 18,
+        "sha256": "2c2f0ec7eca17450c0cb74ce411334728fbeec3a13d2369fb93086702a51bda5",
+        "textchars": 86346
+      },
+      "02-Quantum-Timing-Research/experiment/REPORT.md": {
+        "bytes": 22333,
+        "clock": 18,
+        "sha256": "876ece41688836b07a03d0b59e768e6a053453eddd1a1c911e96a3158679ff21",
+        "textchars": 22320
+      },
+      "02-Quantum-Timing-Research/experiment/checks.txt": {
+        "bytes": 2149,
+        "sha256": "6a1e039392bcec072d14eb9e05f4c358361208cbec1f6daf7d0d7aae1765daca",
+        "textchars": 2149
+      },
+      "02-Quantum-Timing-Research/experiment/sideinfo-checks.txt": {
+        "bytes": 1413,
+        "sha256": "6d82446d914ca8cf53f2ebbe9ab7899d7b7fec2c7e5796f42b5968e73db0e4bc",
+        "textchars": 1409
+      },
+      "02-Quantum-Timing-Research/experiment/sideinfo.py": {
+        "bytes": 2056,
+        "clock": 1,
+        "sha256": "f59de2612ad40d5a51ddd6c6e2678a8e3cb74224e739c7f4ee71a023ae48e6eb",
+        "textchars": 2052
+      },
+      "02-Quantum-Timing-Research/experiment/verify.py": {
+        "bytes": 4354,
+        "clock": 3,
+        "sha256": "04378f2be1774769343dd62a926b1fc8142a90d4f4f28211137e8a611434b19f",
+        "textchars": 4354
+      },
+      "02-Quantum-Timing-Research/open/AUDIT.html": {
+        "bound": 1,
+        "bytes": 4818,
+        "sha256": "de8944d7fdef57f36e5571f972373d25533401e1509d4e581b9177bdf7aefb8a",
+        "textchars": 4810
+      },
+      "02-Quantum-Timing-Research/open/AUDIT.md": {
+        "bound": 1,
+        "bytes": 2586,
+        "sha256": "ef862322a5214ff546b555a1bba6afcd539d402973e447c7e954d64180bec0ed",
+        "textchars": 2580
+      },
+      "02-Quantum-Timing-Research/open/CHECKS.txt": {
+        "bytes": 1608,
+        "sha256": "b8c19481c9bac3d8ee329bfcb0064bd699cf11b35f976cdeb29de8ac59f9f5a3",
+        "textchars": 1602
+      },
+      "02-Quantum-Timing-Research/open/MANUSCRIPT.html": {
+        "bound": 2,
+        "bytes": 95409,
+        "clock": 10,
+        "control": 1,
+        "sha256": "86496737287ef028bcb1a126fc8d71ebb45b98ca73c4a1b6b2736affa339c571",
+        "textchars": 94941
+      },
+      "02-Quantum-Timing-Research/open/MANUSCRIPT.md": {
+        "bound": 2,
+        "bytes": 21966,
+        "clock": 8,
+        "control": 1,
+        "sha256": "ead62e5c6d603aaddeac1e4d733ceff04d2233eb2143081a70b309e489b3e55b",
+        "textchars": 21950
+      },
+      "02-Quantum-Timing-Research/open/verify.py": {
+        "bytes": 4594,
+        "sha256": "201747737738b176cf05d093281df3d34423ba734bec33dcced8a15dea293bc5",
+        "textchars": 4593
+      },
+      "02-Quantum-Timing-Research/resources/Mean-energy-of-a-clock-reference.html": {
+        "bound": 3,
+        "bytes": 118093,
+        "clock": 15,
+        "precision": 1,
+        "sha256": "65be23afbc5907429a8a9a6e252d686ce23e38c60c5c187f59ba46a33340304b",
+        "textchars": 117438
+      },
+      "02-Quantum-Timing-Research/resources/Mean-energy-of-a-clock-reference.md": {
+        "bound": 3,
+        "bytes": 30195,
+        "clock": 12,
+        "precision": 1,
+        "sha256": "0cdd1db75fdfb9cb2d4d8f5042e410c542c97b389f307d568ab6eb60e492b0be",
+        "textchars": 30167
+      },
+      "02-Quantum-Timing-Research/resources/Research-log-and-independent-review.html": {
+        "bound": 1,
+        "bytes": 6220,
+        "clock": 2,
+        "sha256": "d0d203b96f3a434c1b64ff1e0e0dfca83b590043e8b5a21cd5cb2b4bfce480ba",
+        "textchars": 6214
+      },
+      "02-Quantum-Timing-Research/resources/Research-log-and-independent-review.md": {
+        "bound": 1,
+        "bytes": 4157,
+        "clock": 2,
+        "sha256": "21002f987be9bbc37aef664a85ecffb2326edcf4740453e115b062cbae25e7cd",
+        "textchars": 4155
+      },
+      "02-Quantum-Timing-Research/resources/joint-checks.txt": {
+        "bytes": 150,
+        "sha256": "069ea767666adbc19c8890f8331761e118f613ae98f4f814757ac9d6e0c881a6",
+        "textchars": 150
+      },
+      "02-Quantum-Timing-Research/resources/verified-output.txt": {
+        "bytes": 494,
+        "sha256": "74dc540038549adba6ed6a7051b89200d07ae6ca46421f031f1fce13c8da8c56",
+        "textchars": 494
+      },
+      "02-Quantum-Timing-Research/resources/verify_joint.py": {
+        "bytes": 1600,
+        "sha256": "0efdb388a2fb26f4c450423474a9428b6a92c8be67b841ab999ccd2ac6feba95",
+        "textchars": 1600
+      },
+      "02-Quantum-Timing-Research/resources/verify_reference.py": {
+        "bytes": 4104,
+        "sha256": "de64a118ba69d44bc0d1c096065ee82394378ff9884e2b9d0cfd731f0e517b4d",
+        "textchars": 4104
+      },
+      "02-Quantum-Timing-Research/singular/AUDIT-LOG.html": {
+        "bytes": 5137,
+        "clock": 10,
+        "precision": 1,
+        "sha256": "4e7f7fc03a7bea7b8356eb345530658230f00e76095d989b2f8cd84770ed4dda",
+        "textchars": 5122
+      },
+      "02-Quantum-Timing-Research/singular/AUDIT-LOG.md": {
+        "bytes": 3288,
+        "clock": 9,
+        "precision": 1,
+        "sha256": "54f0b8b82284c088f3fa703445530b24ede7de55097c4693596fe19472dd1869",
+        "textchars": 3277
+      },
+      "02-Quantum-Timing-Research/singular/CALIBRATION.html": {
+        "bytes": 46915,
+        "clock": 12,
+        "sha256": "82daa76b2e06d65aca9f1835bc10616b9f58811db128cacb09fbb21dcaabb8ad",
+        "textchars": 46644
+      },
+      "02-Quantum-Timing-Research/singular/CALIBRATION.md": {
+        "bytes": 11552,
+        "clock": 10,
+        "sha256": "b89daa3a6c878ca29075230c42f29eea6d2e386e6aaf5cc1337c6f1b3545dbb2",
+        "textchars": 11545
+      },
+      "02-Quantum-Timing-Research/singular/JITTER.html": {
+        "bytes": 83883,
+        "clock": 23,
+        "programming": 1,
+        "sha256": "564a70ee01a02e1e0255a21578cc20ed5f11b800b610edd2631040cb014e6825",
+        "textchars": 83505
+      },
+      "02-Quantum-Timing-Research/singular/JITTER.md": {
+        "bytes": 17516,
+        "clock": 19,
+        "programming": 1,
+        "sha256": "e943f1cd159e885229b8698de35998c527cdb65d617f7996a6f7462bf004d576",
+        "textchars": 17515
+      },
+      "02-Quantum-Timing-Research/singular/READOUT-CHECKS.txt": {
+        "bytes": 814,
+        "sha256": "638b38b032decc2b6ebf06c6cf182892ddc038b960ccac9c68a6eab62f20f9cb",
+        "textchars": 814
+      },
+      "02-Quantum-Timing-Research/singular/VERIFICATION.txt": {
+        "bytes": 1277,
+        "sha256": "29cf4dddbc59d1b4e9b3a1d2031e70fb25d8dc5133499c5bc1b1032a77040f70",
+        "textchars": 1277
+      },
+      "02-Quantum-Timing-Research/singular/verify.py": {
+        "bytes": 2017,
+        "sha256": "e631b6676ea2a4fef20be09f7bcf5bd2b337b3e4c9d097d98957f95c6789bf6c",
+        "textchars": 2002
+      },
+      "02-Quantum-Timing-Research/singular/verify_readout.py": {
+        "bytes": 1696,
+        "sha256": "9cc6dd2cf44275758dca2c16d3d6fde043ff372f496ef7fc2bc57c984faf03ba",
+        "textchars": 1695
+      },
+      "02-Quantum-Timing-Research/synthesis/CONTINUUM-DOUBLE-ZERO.html": {
+        "bytes": 32172,
+        "clock": 4,
+        "sha256": "351ac953142fc7009df707c2ecefe3d75fd7d31dbb61d91ddbf82773f2353b1d",
+        "textchars": 32000
+      },
+      "02-Quantum-Timing-Research/synthesis/CONTINUUM-DOUBLE-ZERO.md": {
+        "bytes": 5137,
+        "clock": 4,
+        "sha256": "96bf9fa2631cee63fbb041c42db0699e19eeeaa7348ee230086115de0be3bf93",
+        "textchars": 5137
+      },
+      "02-Quantum-Timing-Research/synthesis/PARENT-AUDIT.html": {
+        "bytes": 13165,
+        "clock": 5,
+        "sha256": "b435b948766e288749c0628c0e2d45d6423247f52f7c56638a2805efc3a203cf",
+        "textchars": 13113
+      },
+      "02-Quantum-Timing-Research/synthesis/PARENT-AUDIT.md": {
+        "bytes": 6893,
+        "clock": 5,
+        "sha256": "bc94984b20fd651658b511f1c21013dd9d9283507b278135697168e5bda700d8",
+        "textchars": 6885
+      },
+      "02-Quantum-Timing-Research/synthesis/REPRODUCE.html": {
+        "bytes": 4475,
+        "clock": 4,
+        "sha256": "4eb2a488e20482a49f1479f12900a245201bd7d607acab66173ecdb19168bbf6",
+        "textchars": 4435
+      },
+      "02-Quantum-Timing-Research/synthesis/REPRODUCE.md": {
+        "bytes": 2474,
+        "clock": 4,
+        "sha256": "536d8fb5156df6daabf04d48ae7fadc1818b37897dbcf70097dc8ac9fde568f0",
+        "textchars": 2436
+      },
+      "02-Quantum-Timing-Research/synthesis/RESEARCH-LOG.html": {
+        "bytes": 6162,
+        "clock": 4,
+        "control": 1,
+        "sha256": "74e8f81487957a0e422ca98f3b4f2b1c9705705c4db83796de8d12522e78962a",
+        "textchars": 6154
+      },
+      "02-Quantum-Timing-Research/synthesis/RESEARCH-LOG.md": {
+        "bytes": 3487,
+        "clock": 4,
+        "control": 1,
+        "sha256": "0509120e514ef88a6c2c463f30ed7962cf3b66358839a926e06cca6a8308d68f",
+        "textchars": 3487
+      },
+      "02-Quantum-Timing-Research/synthesis/SPECTRAL-STABILITY.html": {
+        "bytes": 17189,
+        "clock": 2,
+        "sha256": "7414eafbfb6f8f84010a73336548b59af90b0d5830d591720e940fab3e9526fe",
+        "textchars": 17077
+      },
+      "02-Quantum-Timing-Research/synthesis/SPECTRAL-STABILITY.md": {
+        "bytes": 3287,
+        "clock": 2,
+        "sha256": "880cf44e70f1229c54ff924ed945ce0f9aa8d66d1d91b27037824a573d4f17c1",
+        "textchars": 3283
+      },
+      "02-Quantum-Timing-Research/synthesis/check_reference.py": {
+        "bytes": 1893,
+        "sha256": "41f995e8bb5cd90ad4ffd5bbb98daa736563c123c4f7140da260db089a2d1fd8",
+        "textchars": 1893
+      },
+      "02-Quantum-Timing-Research/synthesis/reference-checks.txt": {
+        "bytes": 1144,
+        "sha256": "a6e922cd538f3b28d7d62080363708a92ecff2c510f78b40f852510300386a4c",
+        "textchars": 1144
+      },
+      "03-Calibration-Followup/START-HERE.html": {
+        "bytes": 6058,
+        "clock": 6,
+        "sha256": "7fce94387ea19af3845fd1aa295aaab323e795466a44ccdf762b0f43d25d2452",
+        "textchars": 5971
+      },
+      "03-Calibration-Followup/START-HERE.md": {
+        "bytes": 2473,
+        "clock": 5,
+        "sha256": "f1ef6e25cc3bb5f3d46541330cec2c8beb7c54daf2f718cfcd6a62fdb2ffee98",
+        "textchars": 2473
+      },
+      "03-Calibration-Followup/finite-experiment/REPORT.html": {
+        "bytes": 134216,
+        "clock": 27,
+        "sha256": "44a02dc1a81afffdbf8e5044ad9b689092e210a255e5198c3b07043a00ecab06",
+        "textchars": 133531
+      },
+      "03-Calibration-Followup/finite-experiment/REPORT.md": {
+        "bytes": 26739,
+        "clock": 21,
+        "sha256": "01a117faf7313a5e05aac88234ec65f21fc7a2217d626e0b30594fceaf670b96",
+        "textchars": 26726
+      },
+      "03-Calibration-Followup/finite-experiment/checks.txt": {
+        "bytes": 2149,
+        "sha256": "6a1e039392bcec072d14eb9e05f4c358361208cbec1f6daf7d0d7aae1765daca",
+        "textchars": 2149
+      },
+      "03-Calibration-Followup/finite-experiment/figure.py": {
+        "bytes": 1349,
+        "clock": 1,
+        "sha256": "1b6cca2ef4924a05a420beefc146b1a73956277b5a19db7be35b554f97b4c47f",
+        "textchars": 1349
+      },
+      "03-Calibration-Followup/finite-experiment/finite-checks.txt": {
+        "bytes": 407,
+        "sha256": "9c661a806b3605fdc32150204dce43a02cbfece08efb541b2df937dbb9834706",
+        "textchars": 407
+      },
+      "03-Calibration-Followup/finite-experiment/finite_certificate.py": {
+        "bytes": 3600,
+        "sha256": "eb5f14f34c4a9f7c31501d9ffda0831b087c7e1a9d164251d0bed65fd4e5f54b",
+        "textchars": 3600
+      },
+      "03-Calibration-Followup/finite-experiment/side-information-curve.svg": {
+        "bytes": 27343,
+        "clock": 2,
+        "sha256": "26bfb0373dd1fb04c0ee630c24135e2d86bb6108c2a7a3e193c18cca0a29ddbe",
+        "textchars": 27333
+      },
+      "03-Calibration-Followup/finite-experiment/sideinfo-checks.txt": {
+        "bytes": 1413,
+        "sha256": "6d82446d914ca8cf53f2ebbe9ab7899d7b7fec2c7e5796f42b5968e73db0e4bc",
+        "textchars": 1409
+      },
+      "03-Calibration-Followup/finite-experiment/sideinfo.py": {
+        "bytes": 2056,
+        "clock": 1,
+        "sha256": "f59de2612ad40d5a51ddd6c6e2678a8e3cb74224e739c7f4ee71a023ae48e6eb",
+        "textchars": 2052
+      },
+      "03-Calibration-Followup/finite-experiment/verify.py": {
+        "bytes": 4354,
+        "clock": 3,
+        "sha256": "04378f2be1774769343dd62a926b1fc8142a90d4f4f28211137e8a611434b19f",
+        "textchars": 4354
+      },
+      "03-Calibration-Followup/partial-calibration/CHECKS.txt": {
+        "bytes": 2504,
+        "sha256": "3187ff45f6005ef03756adc76177c08e823bc9a6fd7437bdc7113468df8e403b",
+        "textchars": 2486
+      },
+      "03-Calibration-Followup/partial-calibration/PARTIAL-CALIBRATION.html": {
+        "bytes": 128630,
+        "clock": 10,
+        "precision": 3,
+        "sha256": "12ccae71a2ecdc60eb4e6f3756f55976150b9e3923d7766b0cecb74ea606d6fb",
+        "textchars": 128264
+      },
+      "03-Calibration-Followup/partial-calibration/PARTIAL-CALIBRATION.md": {
+        "bytes": 15738,
+        "clock": 6,
+        "precision": 3,
+        "sha256": "b62842533556f3b1053f99a2e6eee289cb9c1d52baf3c2bcae5170da637a5a44",
+        "textchars": 15735
+      },
+      "03-Calibration-Followup/partial-calibration/calibration-frontier.svg": {
+        "bytes": 44573,
+        "clock": 1,
+        "sha256": "02e358f60fbc7f35cdcdf7acd385e5b103c514fd5442b3dc5f8262e7ae9e8b06",
+        "textchars": 44573
+      },
+      "03-Calibration-Followup/partial-calibration/verify_partial.py": {
+        "bytes": 4444,
+        "clock": 3,
+        "sha256": "6db6a0cb2bcecb6665db0ec7d2f8e5e4d438153dd01e586ba0825ae1e710312e",
+        "textchars": 4443
+      },
+      "04-Project-Chronos/BRIEF.txt": {
+        "bound": 4,
+        "bytes": 23357,
+        "clock": 35,
+        "control": 2,
+        "precision": 4,
+        "programming": 1,
+        "sha256": "2610c961accefc2d5e1b5fa7bef1d3b05386a6411dfec3bf6c46015f26a94ecf",
+        "textchars": 23303
+      },
+      "04-Project-Chronos/OVERVIEW.html": {
+        "bound": 2,
+        "bytes": 6395,
+        "clock": 3,
+        "control": 2,
+        "sha256": "680b2f353fcd76bf48c26a548c8b221b522775dc13389d2f224fca866d7f5651",
+        "textchars": 6395
+      },
+      "04-Project-Chronos/OVERVIEW.md": {
+        "bound": 2,
+        "bytes": 3886,
+        "clock": 3,
+        "control": 2,
+        "sha256": "fe023fb11a4b3346acc8e5f1e693608701b6a1ecaab3c86c24c5e3e33a112831",
+        "textchars": 3886
+      },
+      "04-Project-Chronos/capacity/AUDIT.html": {
+        "bytes": 4687,
+        "precision": 1,
+        "sha256": "97546bd1dc27eb2cdd5c20d237c0a373c592f743b5642f2f77cebd239073cb49",
+        "textchars": 4687
+      },
+      "04-Project-Chronos/capacity/AUDIT.md": {
+        "bytes": 2682,
+        "precision": 1,
+        "sha256": "307b2d387c6bf1fbc1009e7ac4c03d432c578d0e0a138b7dc3ef1dfdc012f271",
+        "textchars": 2682
+      },
+      "04-Project-Chronos/capacity/CHECKS.txt": {
+        "bytes": 621,
+        "sha256": "a1138094ddfc71652821b60b9a189db63d1bf94cda0370179f8efd36498815ec",
+        "textchars": 621
+      },
+      "04-Project-Chronos/capacity/MANUSCRIPT.md": {
+        "bytes": 19411,
+        "clock": 8,
+        "control": 2,
+        "sha256": "52f515697624cf637f08096c0172a28092501ec0e1f197fc390b388d40ad40c1",
+        "textchars": 18881
+      },
+      "04-Project-Chronos/capacity/figure.py": {
+        "bytes": 1769,
+        "clock": 1,
+        "sha256": "18afce687fbdf981d481847e5a35b7420af0ca2fe021bfd5518e17d4d39ec61c",
+        "textchars": 1769
+      },
+      "04-Project-Chronos/capacity/frontier.svg": {
+        "bytes": 36190,
+        "clock": 1,
+        "sha256": "b5222c836117dcab4a3074cebc79ab9335aa04c62fdda206d900ac0a55a7abec",
+        "textchars": 36176
+      },
+      "04-Project-Chronos/capacity/manuscript.html": {
+        "bytes": 82666,
+        "clock": 11,
+        "control": 2,
+        "sha256": "1617b77f350a73f4d58617638d3526f1b7bc1e379f5518646db47bc85d272195",
+        "textchars": 81951
+      },
+      "04-Project-Chronos/capacity/verify.py": {
+        "bytes": 5246,
+        "precision": 1,
+        "sha256": "3db7ed080afe916404c43bf9bbd8d56e0c7addd4a09f3aaa0a9a93160a96fffb",
+        "textchars": 5245
+      },
+      "04-Project-Chronos/coding/explore2.py": {
+        "bytes": 830,
+        "sha256": "7dc56e11560434e6831736d49113c5ba9cc81a818050ee62272d8d49751ea009",
+        "textchars": 830
+      },
+      "04-Project-Chronos/coding/manuscript.html": {
+        "bound": 5,
+        "bytes": 16544,
+        "clock": 3,
+        "sha256": "73143f40a58512ea0e74f06d93823b6c690d9734f6ca6be631862564739c66e3",
+        "textchars": 16260
+      },
+      "04-Project-Chronos/coding/manuscript.md": {
+        "bound": 5,
+        "bytes": 13521,
+        "clock": 3,
+        "sha256": "145b6fca72e9ff6b89ba1271ee72e56de6da0003f4a8ad43936b5247b81005f4",
+        "textchars": 13245
+      },
+      "04-Project-Chronos/coding/research-log.html": {
+        "bytes": 3712,
+        "sha256": "21a83c800ba29f9542608b816be336b7ea55f0670a46e670d9fad809af34c7aa",
+        "textchars": 3709
+      },
+      "04-Project-Chronos/coding/research-log.md": {
+        "bytes": 1907,
+        "sha256": "1e61ca822ed4f145202dce8b5f48d1c3f8b3e495738b89b23dab7a65e32fd10f",
+        "textchars": 1904
+      },
+      "04-Project-Chronos/coding/verification.txt": {
+        "bytes": 779,
+        "sha256": "67c6878fcc736e7b8f3c1e792fcc8c644a70e3f20371bc2d97ad39c29773b589",
+        "textchars": 779
+      },
+      "04-Project-Chronos/coding/verify.py": {
+        "bytes": 3058,
+        "sha256": "9d6cd29a61da9326b0dad4517c4d4370e5444664d9a51b5f7fdd15f2e0a42aa5",
+        "textchars": 3058
+      },
+      "04-Project-Chronos/foundations/CHECKS.txt": {
+        "bytes": 692,
+        "sha256": "0a24f16438cb547906b269c3a6a976c96375bad374b5336d240ebc7ae28614f6",
+        "textchars": 692
+      },
+      "04-Project-Chronos/foundations/MANUSCRIPT.html": {
+        "bound": 4,
+        "bytes": 62506,
+        "clock": 2,
+        "control": 12,
+        "sha256": "e0b22bdf09982d3dc951de8c4268770cd2620f1898eb2e7a79d9772f8cd6eb28",
+        "textchars": 62156
+      },
+      "04-Project-Chronos/foundations/MANUSCRIPT.md": {
+        "bound": 4,
+        "bytes": 16092,
+        "clock": 2,
+        "control": 12,
+        "sha256": "69ae54d455e03219ea8903308e6ee98cfbe2b25b49e83e9ffdc20d16646ae36b",
+        "textchars": 16079
+      },
+      "04-Project-Chronos/foundations/RESONANCE.html": {
+        "bytes": 15373,
+        "sha256": "53e246b3c497d0c1ba19a260ba4fc17b7ae7d2d6356add2ff37208f48b50685e",
+        "textchars": 15288
+      },
+      "04-Project-Chronos/foundations/RESONANCE.md": {
+        "bytes": 2981,
+        "sha256": "d67dbd99a04368c8bd80b633faa60beea54ca15c2e4f91d8d97004c84ba61550",
+        "textchars": 2979
+      },
+      "04-Project-Chronos/foundations/REVIEW.html": {
+        "bound": 2,
+        "bytes": 5149,
+        "clock": 1,
+        "control": 1,
+        "sha256": "8f68b36389b059f103cf6e544a583501a1d665eaae18936d0a3c951f8198e5d1",
+        "textchars": 5138
+      },
+      "04-Project-Chronos/foundations/REVIEW.md": {
+        "bound": 2,
+        "bytes": 3272,
+        "clock": 1,
+        "control": 1,
+        "sha256": "4f5c76e9cb502ee1905904da52fd35136b71b4c6596d5176bd9f6d8377ddfeb0",
+        "textchars": 3261
+      },
+      "04-Project-Chronos/foundations/verify.py": {
+        "bytes": 3682,
+        "sha256": "19a24fd1ff60ecc46e5029da391cb7a7fa3135bbf4f2370cd0ceb19ae483f9d2",
+        "textchars": 3682
+      },
+      "04-Project-Chronos/geometry/MANUSCRIPT.html": {
+        "bytes": 60565,
+        "clock": 10,
+        "precision": 1,
+        "sha256": "c720c6134c85c23255fd849f1a7e4047e0d7ea22ab7380dd48e4f40b89e26317",
+        "textchars": 60233
+      },
+      "04-Project-Chronos/geometry/MANUSCRIPT.md": {
+        "bytes": 10633,
+        "clock": 7,
+        "precision": 1,
+        "sha256": "728e148983699e95bc12be32f04171e4540c7a92e9e4f066efe15ccbf7cb5b96",
+        "textchars": 10629
+      },
+      "04-Project-Chronos/geometry/MOMENT-STABILITY.html": {
+        "bytes": 49543,
+        "clock": 1,
+        "sha256": "17691bd884ed26c91a5634ea5a894e2ff4585773ca0fdb1904007cf473e23f99",
+        "textchars": 49279
+      },
+      "04-Project-Chronos/geometry/MOMENT-STABILITY.md": {
+        "bytes": 7604,
+        "clock": 1,
+        "sha256": "29739d9cb3ab085726abb630a0f225a90a3b4072d5f7abb1d4d9a71209cfd204",
+        "textchars": 7600
+      },
+      "04-Project-Chronos/geometry/benchmark.py": {
+        "bytes": 2927,
+        "sha256": "8b517deae0ece2df0685b35c4cec179bea716e281b00889ce1b25e7299880940",
+        "textchars": 2927
+      },
+      "04-Project-Chronos/geometry/benchmark.txt": {
+        "bytes": 535,
+        "sha256": "f66d05cfd015b786c16577b173aeb5c23fecd1c041f0c57c3c3aa3d7cc765331",
+        "textchars": 535
+      },
+      "04-Project-Chronos/geometry/check_confluent.py": {
+        "bytes": 1489,
+        "sha256": "9ab32f2c145e258a54b3b8ab3792dcfc3d8acd7f8e7f098711e73eec0bfcc809",
+        "textchars": 1489
+      },
+      "04-Project-Chronos/geometry/confluent-check.txt": {
+        "bytes": 110,
+        "sha256": "28129fe23a19e858d51d644fc31c7c94779a29536521180308d910df36445d6f",
+        "textchars": 110
+      },
+      "04-Project-Chronos/geometry/results.txt": {
+        "bytes": 1303,
+        "sha256": "394d24e06054b1eb349b73336d6ef665bb71cae4ae278e4a5f6db19ee500b1cd",
+        "textchars": 1303
+      },
+      "04-Project-Chronos/geometry/verify.py": {
+        "bytes": 2520,
+        "sha256": "4a752e2336e5f40d69c4d1a98e966e5c17db05c6ca7c8bfcbf4fb3d75d2ddaba",
+        "textchars": 2520
+      },
+      "04-Project-Chronos/observer/CROSS-AUDIT.html": {
+        "bytes": 2984,
+        "sha256": "e9f851cb5e9c484a22c7cfbc1bc9b00d907a64d2a6fd65a4d56b9a2abb965ee5",
+        "textchars": 2977
+      },
+      "04-Project-Chronos/observer/CROSS-AUDIT.md": {
+        "bytes": 1221,
+        "sha256": "f272012edf398eed0c46f928a7518519820a5b49e2ce5b64ed7e133d9851d12d",
+        "textchars": 1216
+      },
+      "04-Project-Chronos/observer/MANUSCRIPT.html": {
+        "bound": 1,
+        "bytes": 14998,
+        "clock": 9,
+        "programming": 1,
+        "sha256": "b1d29f93437dc11cdf63ff5ec2d3f11251ba9c1cd2cdeeb47c169386ada32571",
+        "textchars": 14775
+      },
+      "04-Project-Chronos/observer/MANUSCRIPT.md": {
+        "bound": 1,
+        "bytes": 12401,
+        "clock": 8,
+        "programming": 1,
+        "sha256": "76853b1f0c9e6029a9468206b9a0819851c847516fc493ad6817ab592ae37eee",
+        "textchars": 12185
+      },
+      "04-Project-Chronos/observer/MULTITICK.html": {
+        "bytes": 6908,
+        "sha256": "edd2e6af8ea13596d0535cb19089c137c0ab093a45646ae7395db5e151942a09",
+        "textchars": 6733
+      },
+      "04-Project-Chronos/observer/MULTITICK.md": {
+        "bytes": 4900,
+        "sha256": "d6e6c861b8c3a31234a182c37ed905485d26d829476a271fe7e64b449ce93143",
+        "textchars": 4736
+      },
+      "04-Project-Chronos/observer/verification.txt": {
+        "bytes": 950,
+        "sha256": "cf10c3c65354e97dc63fcdfcefd05b98bd235ffa86cd1cd970c11743acff1056",
+        "textchars": 950
+      },
+      "04-Project-Chronos/observer/verification_multitick.txt": {
+        "bytes": 450,
+        "sha256": "a6bf2cfb1097c631f105d70b5ae1287724480bbe739a4117865ea8fb310ba497",
+        "textchars": 450
+      },
+      "04-Project-Chronos/observer/verify.py": {
+        "bytes": 3137,
+        "sha256": "baf13bf8b3a4f5793408cf1296d6c1fe9566cd1596b6d24b997643ac3293d447",
+        "textchars": 3137
+      },
+      "04-Project-Chronos/observer/verify_multitick.py": {
+        "bytes": 1561,
+        "sha256": "6cf962f73306247e1295a45e5c4637e7133add0c530d76eadff2dfb95013c926",
+        "textchars": 1561
+      },
+      "04-Project-Chronos/thermo/README.html": {
+        "bound": 2,
+        "bytes": 22116,
+        "clock": 4,
+        "sha256": "0bb85ec2790398295f78d8b8f2dc771bfb48089f454e089dce36eec36d3cc3bd",
+        "textchars": 21680
+      },
+      "04-Project-Chronos/thermo/README.md": {
+        "bound": 2,
+        "bytes": 19408,
+        "clock": 3,
+        "sha256": "36acb59604a22cbeec1a59f24a2466be4ca3d8f4c2e7bb24686645d3b115ded1",
+        "textchars": 18992
+      },
+      "04-Project-Chronos/thermo/crossover.py": {
+        "bytes": 1549,
+        "precision": 1,
+        "sha256": "2bdab19a31f69c0fadcb532b05dfb6cfe6277e635ba5ec6547d734217f3cecfd",
+        "textchars": 1547
+      },
+      "04-Project-Chronos/thermo/crossover.txt": {
+        "bytes": 682,
+        "sha256": "57049909d4f2c9835910c6a97875f642abba1dbba19da1e806ed35235f526c60",
+        "textchars": 680
+      },
+      "04-Project-Chronos/thermo/verified.txt": {
+        "bytes": 861,
+        "sha256": "16026150e235edc6efa1ed4aa25c650c3fa441bcfc5030f561e2a813194a7ca3",
+        "textchars": 861
+      },
+      "04-Project-Chronos/thermo/verify.py": {
+        "bytes": 3079,
+        "precision": 1,
+        "sha256": "9ca1500fa28882b4725a7799f1aaa15c230f2191cf3e37ec58454ec7f6bd4974",
+        "textchars": 3079
+      },
+      "MANIFEST.sha256": {
+        "bytes": 56661,
+        "clock": 142,
+        "sha256": "1ad099171c6952b93508cabd5550ab81807eff92dc6f50e4df27e801156bb033",
+        "textchars": 56661
+      },
+      "Manuscript/BUILD.txt": {
+        "bytes": 710,
+        "clock": 5,
+        "sha256": "4fd378b68df1e25c655e484094b3b3daf8cc7119e9c3ef65fbd07ba77d34bbbc",
+        "textchars": 710
+      },
+      "Manuscript/calibration-exponent.pdf": {
+        "bytes": 16125,
+        "precision": 1,
+        "sha256": "9cd90a7bc11d24d577bbf5bcaca3f07f8fb780dec51645f75bb6f6cefbe647a7",
+        "textchars": 382
+      },
+      "Manuscript/make-figure.py": {
+        "bytes": 833,
+        "precision": 1,
+        "sha256": "fa5ef5068989cde3c6ad80431ae907a16ffaea4dcff3102caa074f1d4d6669d9",
+        "textchars": 833
+      },
+      "Manuscript/quantum-timing.pdf": {
+        "bytes": 321829,
+        "clock": 28,
+        "precision": 2,
+        "sha256": "b7c30d32775db1aeb2f2f74ea744ed59f1729004ee44f648b96be39058a352d8",
+        "textchars": 34883
+      },
+      "Manuscript/quantum-timing.tex": {
+        "bytes": 33660,
+        "clock": 21,
+        "precision": 1,
+        "sha256": "565f3a717105cebd67ca64d97084897de5bf29b41584d4627f8359a44cf91b25",
+        "textchars": 33660
+      },
+      "START-HERE.html": {
+        "bytes": 4387,
+        "clock": 10,
+        "control": 1,
+        "sha256": "a9fa12c7bb9e78ea0716d1617a0b324a5a09022f9eb05c6401d7fb40cb54219b",
+        "textchars": 4380
+      },
+      "START-HERE.md": {
+        "bytes": 2264,
+        "clock": 10,
+        "control": 1,
+        "sha256": "f38f99e8f041fdc8db862250499f57dff399b46f8832f61400fe0669deba82e5",
+        "textchars": 2263
+      }
+    },
+    "name": "Quantum-Research-Complete.zip",
+    "sha256": "31b192f84bab61c1c71c6e68430eac0117721797c88a4095395ad9405208b2be"
+  },
+  {
+    "files": {
+      "REPRODUCE.txt": {
+        "bytes": 601,
+        "programming": 2,
+        "sha256": "c37f7ad0d5fd07f6874d439d8608b01015f8ef16432f0b17a7506e55b9ea9ed5",
+        "textchars": 601
+      },
+      "SHA256SUMS": {
+        "bound": 20,
+        "bytes": 13888,
+        "clock": 2,
+        "programming": 9,
+        "sha256": "f8cf0641aad5e79ea89c200180bb118d682824d1bb2e6f51a4e5dda2a4e169e2",
+        "textchars": 13888
+      },
+      "START-HERE.html": {
+        "bytes": 2824,
+        "programming": 2,
+        "sha256": "7258698f110354b19d62df698566f2f2a9ac4065494fdf1fd5ca3bad1fe886b5",
+        "textchars": 2824
+      },
+      "new-results/activation/BUILD.txt": {
+        "bytes": 574,
+        "sha256": "b288c4e9c45bc6969e7ea1b7ba98bf8fa9f9a28aaaa0dae73c9720524fc7456b",
+        "textchars": 574
+      },
+      "new-results/activation/CHECKS.txt": {
+        "bytes": 404,
+        "sha256": "e563fa6a06ae3d1a94df60aed6514a203880f85a65c4c0f8b2be536fd191c217",
+        "textchars": 404
+      },
+      "new-results/activation/FINITE-COPY-BARRIER.html": {
+        "bound": 8,
+        "bytes": 26447,
+        "precision": 1,
+        "sha256": "1abe7412514ffbd68ec1a047353dfc5862f75746735fe3307b3e889d8b0ae97a",
+        "textchars": 26064
+      },
+      "new-results/activation/FINITE-COPY-BARRIER.md": {
+        "bound": 8,
+        "bytes": 17679,
+        "precision": 1,
+        "sha256": "cfb33a29fc375949e65c0f356369fdcd2623ea00f92b57e8638a9a1e31ee00bf",
+        "textchars": 17328
+      },
+      "new-results/activation/finite-copy-barrier.pdf": {
+        "bound": 8,
+        "bytes": 267227,
+        "precision": 1,
+        "sha256": "d8eb21d5c5535abb590516dd8ef6476f6f5dfabc0feddddc64a469801933ffed",
+        "textchars": 17684
+      },
+      "new-results/activation/finite-copy-barrier.tex": {
+        "bound": 8,
+        "bytes": 22973,
+        "precision": 1,
+        "sha256": "a786dc1f6e444f8f693244040ac0be7ce63028811001c355703d720615d78983",
+        "textchars": 22745
+      },
+      "new-results/activation/verify.py": {
+        "bytes": 2002,
+        "sha256": "327759ba954afec994683e711a6212a31e63cbf66d3a60e8c6ab2718768ed198",
+        "textchars": 1998
+      },
+      "new-results/control/CHECKS.txt": {
+        "bytes": 1168,
+        "sha256": "6143594473a9f3f92f0120fdd8d1cf5c41aa98417673bf5d1d2a60af307cbef1",
+        "textchars": 1168
+      },
+      "new-results/control/CRITICAL-CONTROL.html": {
+        "bound": 1,
+        "bytes": 101557,
+        "control": 12,
+        "precision": 2,
+        "sha256": "5145848cf3ffa8215ffb32bfad397a0b63cf9cd860ff21b245028c02f3eacf23",
+        "textchars": 101064
+      },
+      "new-results/control/CRITICAL-CONTROL.md": {
+        "bound": 1,
+        "bytes": 23247,
+        "control": 13,
+        "precision": 2,
+        "sha256": "a05c6b2e11202dd5d6dcffd9460921fca0b90173c28c5920afe4cbeb6ef9d5b2",
+        "textchars": 23237
+      },
+      "new-results/control/CRITICAL-CONTROL.pdf": {
+        "bound": 1,
+        "bytes": 287669,
+        "control": 13,
+        "precision": 2,
+        "sha256": "0355f1f3a2211b77585bcf69581bf38fab852ec07eae80a0e3e2f365094425b7",
+        "textchars": 24293
+      },
+      "new-results/control/CRITICAL-CONTROL.tex": {
+        "bound": 1,
+        "bytes": 25807,
+        "control": 13,
+        "precision": 2,
+        "sha256": "399a6659e7a6bf4e3710a67a302976d29734d14cc96436b8ab3df7767d14c7e2",
+        "textchars": 25807
+      },
+      "new-results/control/REVIEW.md": {
+        "bytes": 4100,
+        "control": 3,
+        "programming": 1,
+        "sha256": "3eb8d7e45dac1812994b14f6572d220f5159ef04da7c46654c1f6360dd45bced",
+        "textchars": 4100
+      },
+      "new-results/control/verify.py": {
+        "bytes": 3595,
+        "sha256": "ca18beb1f389cc019e88927253ea714d2eb7bb8afca448cd605181451b8aee50",
+        "textchars": 3595
+      },
+      "new-results/measurement/MANUSCRIPT.md": {
+        "bytes": 24921,
+        "sha256": "5c12ef97fdbe50e6ac7d7f9f8dcfabb538e0520a600a07f2ba8591b1975707ba",
+        "textchars": 24900
+      },
+      "new-results/measurement/RESULTS.txt": {
+        "bytes": 806,
+        "sha256": "67942698ba0deb3a54ff57ade4f76c4d4a119a8243d658a7cb994b4f04f3ac9e",
+        "textchars": 778
+      },
+      "new-results/measurement/REVIEW.md": {
+        "bytes": 4647,
+        "sha256": "62848666cd003efe6413b601dc978923e62c560fee6a734798ffdd5376d8b8b7",
+        "textchars": 4647
+      },
+      "new-results/measurement/SHA256SUMS": {
+        "bytes": 641,
+        "sha256": "8e7595a7eb1e012e4ceb8f26b71e032b848e809ecf477938402af485f5e2208f",
+        "textchars": 641
+      },
+      "new-results/measurement/build.sh": {
+        "bytes": 821,
+        "sha256": "360778357b9a0a9731740ab74441a44d84a71d37057f7c4753a29d189169e6c8",
+        "textchars": 821
+      },
+      "new-results/measurement/manuscript.tex": {
+        "bytes": 26041,
+        "sha256": "8ff9929166e7a17840cbe69b7993e1c18f9c1c564755f09e958a71cb428723a0",
+        "textchars": 26034
+      },
+      "new-results/measurement/measurement-phase-diagram.pdf": {
+        "bytes": 290951,
+        "sha256": "db5f62b3f3be64ea1be1eb0ed7158b5b9964bc0fc7cff8cdaa533b6e00d72c01",
+        "textchars": 25738
+      },
+      "new-results/measurement/template.tex": {
+        "bytes": 636,
+        "sha256": "c5c286c44c2f102a6e04b0b429bb5708c3392ec4efc27c8d5c39e2c84b6fb234",
+        "textchars": 636
+      },
+      "new-results/measurement/verify.py": {
+        "bytes": 4043,
+        "sha256": "feea439dad7f2ad6a0f196913f040c63a05f107884dfa904f15f0783405ba099",
+        "textchars": 4036
+      },
+      "new-results/programming/MANUSCRIPT.html": {
+        "bound": 1,
+        "bytes": 37396,
+        "programming": 5,
+        "sha256": "e01fd801be54533a76b20845236ac970bfe68ab016dda0ed581a0c6dddf4b520",
+        "textchars": 37375
+      },
+      "new-results/programming/MANUSCRIPT.md": {
+        "bound": 1,
+        "bytes": 22354,
+        "programming": 4,
+        "sha256": "62a022cac26ef2d58201397ab2664dccebffaf3fd9c7a22454016c71a5ec1604",
+        "textchars": 22347
+      },
+      "new-results/programming/MANUSCRIPT.pdf": {
+        "bound": 1,
+        "bytes": 254457,
+        "programming": 4,
+        "sha256": "9ab76bc9822d20233cc7125d3e201333ff595a38a0faebc442deaf9ee5bb6309",
+        "textchars": 22465
+      },
+      "new-results/programming/MANUSCRIPT.tex": {
+        "bound": 1,
+        "bytes": 23495,
+        "programming": 5,
+        "sha256": "d94d86387f0a5cac74d27c85d7618078fe292023b61630c608fa3eaef863405d",
+        "textchars": 23492
+      },
+      "new-results/programming/REPRODUCE.md": {
+        "bytes": 1215,
+        "sha256": "a596c56a412d2b963171d21cac21e9ff7010b5fb2172e193e76aa7fa2041b296",
+        "textchars": 1215
+      },
+      "new-results/programming/verification.txt": {
+        "bytes": 258,
+        "sha256": "dc00060cbc42250c9ca5e063da3ace2c72b09266c7960a5413d02e75bf4e8bbf",
+        "textchars": 258
+      },
+      "new-results/programming/verify.py": {
+        "bytes": 4321,
+        "sha256": "3766b586d7b6017f4f7b0c3beb231152249318bb04fef7d0358d7660655447e1",
+        "textchars": 4321
+      },
+      "original-omega/SHA256SUMS": {
+        "bound": 20,
+        "bytes": 9123,
+        "clock": 2,
+        "programming": 2,
+        "sha256": "7a753732384e1007516a7ea1236852380101419adca582288d7aeab813a17e35",
+        "textchars": 9123
+      },
+      "original-omega/START-HERE.html": {
+        "bound": 1,
+        "bytes": 1246,
+        "sha256": "9c177d2d89617d49cc5075756e39cc17151aba58f96eeff49dae5a91980e94ba",
+        "textchars": 1246
+      },
+      "original-omega/core/BREAKTHROUGH.html": {
+        "bound": 17,
+        "bytes": 9641,
+        "clock": 2,
+        "programming": 2,
+        "sha256": "d153abaca5c447e90ff1dfa13a0b55f84b34b5134938dd1c9424be8909b5dfff",
+        "textchars": 9626
+      },
+      "original-omega/core/BREAKTHROUGH.md": {
+        "bound": 18,
+        "bytes": 5737,
+        "clock": 2,
+        "programming": 2,
+        "sha256": "9768976f00696d98df1708b5cadf4d833af11107c92f5bba7870302161281ded",
+        "textchars": 5729
+      },
+      "original-omega/core/BRIEF.txt": {
+        "bound": 11,
+        "bytes": 20506,
+        "clock": 3,
+        "control": 3,
+        "precision": 2,
+        "programming": 1,
+        "sha256": "bd7974a4ffb3a5f6c27ec33f9d56905ee9b6db70c549a1c1d47b77caa3b5124c",
+        "textchars": 20492
+      },
+      "original-omega/core/MANIFEST.sha256": {
+        "bound": 13,
+        "bytes": 5790,
+        "clock": 2,
+        "programming": 2,
+        "sha256": "c12ce2eeaa3418de357269784acd545c1586ee979922af45f1f7e2ee588eafa3",
+        "textchars": 5790
+      },
+      "original-omega/core/REPRODUCE.txt": {
+        "bound": 4,
+        "bytes": 675,
+        "sha256": "555c05ff2fab1b577ef9c5f510ceed3ac4d802cad5ce3d0dde9973b423e361be",
+        "textchars": 675
+      },
+      "original-omega/core/VERIFICATION.txt": {
+        "bytes": 461,
+        "sha256": "2bcdbcf20a612fd5a35961d0a8fbbbe51cf7718fcc74c42f99d3a1bfaee370b1",
+        "textchars": 461
+      },
+      "original-omega/core/advantage/REVIEW.html": {
+        "bound": 1,
+        "bytes": 5833,
+        "clock": 1,
+        "sha256": "f50759fcb4138fc5dfbd2397c31d293c7ff2dba434baa517c4d3b43f77df638b",
+        "textchars": 5798
+      },
+      "original-omega/core/advantage/REVIEW.md": {
+        "bound": 1,
+        "bytes": 3821,
+        "clock": 1,
+        "sha256": "ee0c2eafd38dfeac54cb0a9c3aff3249fc5b1215e74395b590196ac05263dafa",
+        "textchars": 3793
+      },
+      "original-omega/core/advantage/bandwidth.pdf": {
+        "bound": 11,
+        "bytes": 259214,
+        "clock": 2,
+        "precision": 1,
+        "sha256": "baea88acb1997a68728deaa2c7a5787bcea8f36d592536a1e6a6c6664376ef88",
+        "textchars": 19123
+      },
+      "original-omega/core/advantage/bandwidth.tex": {
+        "bound": 11,
+        "bytes": 17698,
+        "clock": 2,
+        "precision": 1,
+        "sha256": "5d950503588e52e02239f4bc375084dab36cbc896d3df4f0cd5068c998cfc723",
+        "textchars": 17698
+      },
+      "original-omega/core/advantage/checks.txt": {
+        "bytes": 1123,
+        "sha256": "ee2f44da469f2f332b871632f88b5e1ac837e69011458929087fbe22cc6621ed",
+        "textchars": 1123
+      },
+      "original-omega/core/advantage/verify.py": {
+        "bound": 1,
+        "bytes": 4016,
+        "clock": 1,
+        "sha256": "52632ecd930693aa6eeca089d24405e79eae7049eb68ae716b206ebd841502f1",
+        "textchars": 4016
+      },
+      "original-omega/core/capacity/audit-results.txt": {
+        "bytes": 297,
+        "sha256": "4d44e66f648b606d17b078645842fc27b1220a1ca52c2e611a6f3036067a83db",
+        "textchars": 297
+      },
+      "original-omega/core/capacity/curvature.html": {
+        "bytes": 24863,
+        "sha256": "64d0a4ac7c206c148555d6424fdff91834b58c3125acd4dca2c53f50b6b4ff38",
+        "textchars": 24735
+      },
+      "original-omega/core/capacity/curvature.md": {
+        "bytes": 4208,
+        "sha256": "eba1cb853c68bc4ba22741db95bd81b07b732a9dac4b79134bd4504c61830845",
+        "textchars": 4208
+      },
+      "original-omega/core/capacity/private-communication.html": {
+        "bound": 19,
+        "bytes": 45390,
+        "sha256": "2ca9c6a822f09d4aa364e696ec3ef707ca87b52927219eeefa4e4679204bea86",
+        "textchars": 45094
+      },
+      "original-omega/core/capacity/private-communication.md": {
+        "bound": 17,
+        "bytes": 13167,
+        "sha256": "4500d06c3bb98b19e7426f5dea154b51730d4ff27b02b597d3a9ca52e4c6fdff",
+        "textchars": 13160
+      },
+      "original-omega/core/capacity/spin-alignment.html": {
+        "bound": 3,
+        "bytes": 28755,
+        "sha256": "05aa9d58025e5123ad646aa8f155cf8f454f8ffad0243fb5170b4e742737e1bc",
+        "textchars": 28627
+      },
+      "original-omega/core/capacity/spin-alignment.md": {
+        "bound": 3,
+        "bytes": 9102,
+        "sha256": "9d47c651fc948ccfe8b06fcbe68a6c3de41485366a31d3fdd402fb17a2223d63",
+        "textchars": 9094
+      },
+      "original-omega/core/capacity/universal-zero-key.html": {
+        "bound": 6,
+        "bytes": 34490,
+        "sha256": "8b36ef8ac7e94da9d59ed1b2f44a6bd70bd7a3113194ec33f7e2fe13894e1270",
+        "textchars": 34360
+      },
+      "original-omega/core/capacity/universal-zero-key.md": {
+        "bound": 6,
+        "bytes": 10406,
+        "sha256": "e701c0c68c12a55708e172e3b521b57475aa6ad80f76c2c710bd78fa52cb4b13",
+        "textchars": 10387
+      },
+      "original-omega/core/capacity/verify.py": {
+        "bytes": 3737,
+        "sha256": "fc45ad696181e98d98d91998516b0be0b407cb701b4adddf5e91e321db864a81",
+        "textchars": 3737
+      },
+      "original-omega/core/control/CHECKS.txt": {
+        "bytes": 1973,
+        "sha256": "5c4a33984a8ddd4dcbeed91345d347087fcad9e2fc2e44d770d904aeb50f3555",
+        "textchars": 1973
+      },
+      "original-omega/core/control/RESULT.html": {
+        "bound": 2,
+        "bytes": 104358,
+        "control": 13,
+        "precision": 1,
+        "programming": 1,
+        "sha256": "c90fc4e351d4b338f3bb11c2e6ef545550b23811827fcb7f2ae78b62b17066a5",
+        "textchars": 103779
+      },
+      "original-omega/core/control/RESULT.md": {
+        "bound": 2,
+        "bytes": 22256,
+        "control": 13,
+        "precision": 1,
+        "programming": 1,
+        "sha256": "15b27113c40de135a7f93bf781e16aca2e59a8c3a6559e54f9e13286d6f1f7b4",
+        "textchars": 22248
+      },
+      "original-omega/core/control/REVIEW.html": {
+        "bytes": 6111,
+        "control": 1,
+        "sha256": "99720d303aa1a41dbf2edabd8059e3a6cf0555945a8590df44218bb0e33286b5",
+        "textchars": 6109
+      },
+      "original-omega/core/control/REVIEW.md": {
+        "bytes": 3957,
+        "control": 1,
+        "sha256": "044db7ef6dcb95073460d0386560cf63fb1d226f8853faa2e23883d5dfaa15fd",
+        "textchars": 3955
+      },
+      "original-omega/core/control/quantum-control.pdf": {
+        "bound": 2,
+        "bytes": 254351,
+        "control": 13,
+        "precision": 1,
+        "programming": 1,
+        "sha256": "fb210c46e5c0f8c4e94557d1db4acaee9f7005c7d50c2825bb679f3497951e26",
+        "textchars": 23898
+      },
+      "original-omega/core/control/verify.py": {
+        "bytes": 7388,
+        "precision": 1,
+        "sha256": "343551b138494d6b3df2af2938c48ea5144438ab98e36699b8ccf8488453c820",
+        "textchars": 7388
+      },
+      "original-omega/core/entanglement/GENERAL-CRITERION.html": {
+        "bound": 2,
+        "bytes": 9218,
+        "sha256": "9b7a62d98dc511745593419b742c3d58ce7f7d6e607c071fd3804b30618f662a",
+        "textchars": 8948
+      },
+      "original-omega/core/entanglement/GENERAL-CRITERION.md": {
+        "bound": 2,
+        "bytes": 7072,
+        "sha256": "06fb04d13df867db00ffb3e4311595e68671fd0734dfffcd4a0257d26f784aae",
+        "textchars": 6820
+      },
+      "original-omega/core/entanglement/MANUSCRIPT.html": {
+        "bound": 26,
+        "bytes": 19145,
+        "precision": 1,
+        "sha256": "e156bb1db12a54f4601964345a635041dc06751d6c38b430a371799565413987",
+        "textchars": 18516
+      },
+      "original-omega/core/entanglement/MANUSCRIPT.md": {
+        "bound": 24,
+        "bytes": 15905,
+        "precision": 1,
+        "sha256": "8c22005c79bf141f6998ff93623842bdbb92ebf838b8c9e97a6de377c74d1bee",
+        "textchars": 15289
+      },
+      "original-omega/core/entanglement/RESEARCH-LOG.html": {
+        "bound": 4,
+        "bytes": 4607,
+        "sha256": "bd530246bcb7474324dff26fb2ab88635fc0a1195d6f12a7986e186968f245f8",
+        "textchars": 4597
+      },
+      "original-omega/core/entanglement/RESEARCH-LOG.md": {
+        "bound": 4,
+        "bytes": 2748,
+        "sha256": "94ff45122f017ab728eafe269d93511a272e72f34d8dcd98ae2ec17cd3bde395",
+        "textchars": 2742
+      },
+      "original-omega/core/entanglement/VERIFY.txt": {
+        "bytes": 695,
+        "sha256": "415391d1d3e38ffc81ad7b7c1b697bb9db99a34e4f84073d7db224b5b2a47699",
+        "textchars": 695
+      },
+      "original-omega/core/entanglement/cert-12.json": {
+        "bytes": 661,
+        "sha256": "97dfb930b22da6b5b19325486588c98440c99c73a10092b240c98da85b42f393",
+        "textchars": 661
+      },
+      "original-omega/core/entanglement/cert-24.json": {
+        "bytes": 633,
+        "sha256": "8edeed98caf2eeb9616da52cd729597ef576aca0623b24b1c8eb0a83a30eb642",
+        "textchars": 633
+      },
+      "original-omega/core/entanglement/cert-8.json": {
+        "bytes": 546,
+        "sha256": "3a68effbd033f7943b589ec378cad464d76157335daac29d2d75574153b073a1",
+        "textchars": 546
+      },
+      "original-omega/core/entanglement/verify.py": {
+        "bytes": 3102,
+        "sha256": "b003d1c98268777a1676ddb2df8e14f88d044fb17b86e5567900107b049885a8",
+        "textchars": 3102
+      },
+      "original-omega/core/measurement/MANUSCRIPT.html": {
+        "bytes": 114965,
+        "clock": 1,
+        "control": 4,
+        "sha256": "b24f7c0a3269e68f50f04a2c4e4f691bf2886b30a0006cac54581a2c7c8b3bbf",
+        "textchars": 114441
+      },
+      "original-omega/core/measurement/MANUSCRIPT.md": {
+        "bytes": 27798,
+        "clock": 1,
+        "control": 4,
+        "sha256": "070846c3bf2574f9702d93470f0e43a08026337475ae616e695eaf3b366b018a",
+        "textchars": 27760
+      },
+      "original-omega/core/measurement/RESULTS.txt": {
+        "bytes": 1043,
+        "sha256": "dd3485aa83f3053f2f73ab69f57be87e86d4d3d88561528a4f30f4014d599240",
+        "textchars": 1043
+      },
+      "original-omega/core/measurement/REVIEW.md": {
+        "bytes": 4577,
+        "sha256": "a0ea93983b820fb34a40708bb5b3c97cd2b4b102aaad0b953aeebbe820db5f59",
+        "textchars": 4560
+      },
+      "original-omega/core/measurement/manuscript.tex": {
+        "bytes": 28962,
+        "clock": 1,
+        "control": 4,
+        "sha256": "46680530cb6cefdbc05ae43e915411507f2cd5ad02dd2e5eabacb2a0265cf992",
+        "textchars": 28952
+      },
+      "original-omega/core/measurement/measurement.pdf": {
+        "bytes": 286444,
+        "clock": 1,
+        "control": 4,
+        "sha256": "db2cfd904085fb211e2fff5c392298516914abb21d7ca844a4fac254de02d890",
+        "textchars": 28099
+      },
+      "original-omega/core/measurement/verify.py": {
+        "bytes": 3973,
+        "sha256": "0b475d137dee3c6c648aed8f33cf6f15a0be584bc6199c5ec203aeb8b7066f72",
+        "textchars": 3973
+      },
+      "original-omega/core/paper/BUILD.txt": {
+        "bytes": 357,
+        "sha256": "b5cf79488f0bc26f709aee5e16dd6feff1d599abf8e5669f0de51f94853ff875",
+        "textchars": 357
+      },
+      "original-omega/core/paper/omega-private-key.pdf": {
+        "bound": 22,
+        "bytes": 269768,
+        "sha256": "b51164c069df7a949179afbdac394d87d8b3736476152302ca9e12eff8a6cfa8",
+        "textchars": 19333
+      },
+      "original-omega/core/paper/omega-private-key.tex": {
+        "bound": 23,
+        "bytes": 19054,
+        "sha256": "e33cde5e68cb6cdbe20b10aa3e354d04924d9545a3af669c46f764ecca63e5eb",
+        "textchars": 19054
+      },
+      "original-omega/core/synthesis/NPT-INDEPENDENT-AUDIT.html": {
+        "bound": 2,
+        "bytes": 21679,
+        "sha256": "1de02a532ba50ef325f7fa891f262203d98b2fc6b1142a7831cf124bf651b2da",
+        "textchars": 21590
+      },
+      "original-omega/core/synthesis/NPT-INDEPENDENT-AUDIT.md": {
+        "bound": 2,
+        "bytes": 5035,
+        "sha256": "75351483e734a2ccf2ca5cc42bb3a7f32edae1947166bfb9383875fdfc24cc9d",
+        "textchars": 5033
+      },
+      "original-omega/core/synthesis/REPLAY-D12.txt": {
+        "bytes": 236,
+        "sha256": "d412de72e4e3c47d538c3a948d688a7f264bfb6ac47ceaeeb906c29910269ead",
+        "textchars": 236
+      },
+      "original-omega/core/synthesis/REPLAY-D24.txt": {
+        "bytes": 232,
+        "sha256": "1044bad3337ae3c0c5d4ae363cc375f715a15c9ecdf56d82393e77a23fc558cf",
+        "textchars": 232
+      },
+      "original-omega/core/synthesis/REPLAY-D8.txt": {
+        "bytes": 230,
+        "sha256": "29b34e77e9c256a18d688845c816cd22055e7bae0450bf4756557b1527a3e4a2",
+        "textchars": 230
+      },
+      "original-omega/core/synthesis/REPLAY-TRACKS.txt": {
+        "bytes": 354,
+        "sha256": "4f7c2800b3b953245f02d6073c174882922844a846087922fb7e6ff2298b7184",
+        "textchars": 354
+      },
+      "original-omega/core/synthesis/RESEARCH-LOG.html": {
+        "bound": 5,
+        "bytes": 4526,
+        "clock": 2,
+        "programming": 1,
+        "sha256": "9b6805ca5484b5aaa07c62865d75c90542bf2f1cbc897398995fac8fb438b9ab",
+        "textchars": 4508
+      },
+      "original-omega/core/synthesis/RESEARCH-LOG.md": {
+        "bound": 5,
+        "bytes": 2537,
+        "clock": 2,
+        "programming": 1,
+        "sha256": "4b33a91f782ed3093e5ad8a8cdb7b9a39e3e05e77888064ba7541efc7d2481db",
+        "textchars": 2529
+      },
+      "original-omega/core/synthesis/replay_werner.py": {
+        "bytes": 3487,
+        "sha256": "029b322507184745debd2d8320de271a4d1b53a9b4b7de26b1a045d0e46a1a04",
+        "textchars": 3487
+      },
+      "original-omega/core/time/REVIEW.html": {
+        "bytes": 8097,
+        "clock": 7,
+        "control": 1,
+        "precision": 1,
+        "programming": 5,
+        "sha256": "77725f5e0917b73b18353638ea5eb1cc6627b358253969284459b259188b24ef",
+        "textchars": 8072
+      },
+      "original-omega/core/time/REVIEW.md": {
+        "bytes": 5864,
+        "clock": 7,
+        "control": 1,
+        "precision": 1,
+        "programming": 5,
+        "sha256": "cff95b056d3b55ffa656d987aeceefc78e2dfd47a9fdc8a1dea19c1172bbcee2",
+        "textchars": 5843
+      },
+      "original-omega/core/time/clock-programming.pdf": {
+        "bound": 2,
+        "bytes": 313771,
+        "clock": 33,
+        "control": 1,
+        "programming": 14,
+        "sha256": "9caad275a52115dbe648e17b7351c2eeba459402532ada5cfee13e7d860371be",
+        "textchars": 30598
+      },
+      "original-omega/core/time/clock-programming.tex": {
+        "bound": 2,
+        "bytes": 28906,
+        "clock": 33,
+        "control": 1,
+        "programming": 14,
+        "sha256": "037907b88dccfb0a3321cad7acd4a0513d49353e79871503e2e044c5d48f7e26",
+        "textchars": 28906
+      },
+      "original-omega/core/time/verification.txt": {
+        "bound": 1,
+        "bytes": 513,
+        "sha256": "8f1873d9170795cbe040853af219737305f8fbd647e6809229f4984ed1695118",
+        "textchars": 513
+      },
+      "original-omega/core/time/verify.py": {
+        "bound": 2,
+        "bytes": 3777,
+        "clock": 5,
+        "programming": 1,
+        "sha256": "41206e08c2c31f666cf3867424105a2cc91b09176cfe43330a98b96d005c5c0b",
+        "textchars": 3777
+      },
+      "original-omega/follow-up/MANIFEST.sha256": {
+        "bound": 7,
+        "bytes": 2502,
+        "sha256": "a247eede04239d44ddec21bda6693afde656bf4e9cb3a3b374fee0524a68a176",
+        "textchars": 2502
+      },
+      "original-omega/follow-up/REPRODUCE.txt": {
+        "bound": 2,
+        "bytes": 861,
+        "sha256": "23178beab08b08c4e80f1bd961aa8f28a7b202b3f5ba4fb4243d9bc6f28a3b11",
+        "textchars": 861
+      },
+      "original-omega/follow-up/START-HERE.html": {
+        "bound": 3,
+        "bytes": 5406,
+        "sha256": "44f1da7a3bc29f1ddbae7420a442c00f3e363c8d2af035469ff57cf16a5f7c77",
+        "textchars": 5394
+      },
+      "original-omega/follow-up/START-HERE.md": {
+        "bound": 4,
+        "bytes": 2807,
+        "sha256": "d776a869c8df7630180ee5409a39053c908eb89ed68d36c3a2f8b144f27d5817",
+        "textchars": 2802
+      },
+      "original-omega/follow-up/key-and-entanglement/key-examples.py": {
+        "bytes": 1928,
+        "sha256": "63541016f9dc5ca25c50388d43ff24fd677405dd81968590a178543b9e5fb22f",
+        "textchars": 1921
+      },
+      "original-omega/follow-up/key-and-entanglement/key-examples.txt": {
+        "bytes": 724,
+        "sha256": "b8a82ebf8b6a1fec575f59964c6d110115560a3ee0ea427eb159b905e9376226",
+        "textchars": 723
+      },
+      "original-omega/follow-up/key-and-entanglement/ppt-rank-witness.py": {
+        "bytes": 1168,
+        "sha256": "3a6f803337af791d50f9e22e72d6afa3dca59d288458432475ddc5dcf5efe708",
+        "textchars": 1167
+      },
+      "original-omega/follow-up/key-and-entanglement/ppt-rank-witness.txt": {
+        "bytes": 191,
+        "sha256": "f3d001330a96c79956a4e742d290fc7b95b51acee29ee42efa63d04845e45880",
+        "textchars": 190
+      },
+      "original-omega/follow-up/key-and-entanglement/private-communication.md": {
+        "bound": 17,
+        "bytes": 13167,
+        "sha256": "4500d06c3bb98b19e7426f5dea154b51730d4ff27b02b597d3a9ca52e4c6fdff",
+        "textchars": 13160
+      },
+      "original-omega/follow-up/key-and-entanglement/universal-zero-key.html": {
+        "bound": 15,
+        "bytes": 52504,
+        "sha256": "25d4ae1e37c8086ae68ca8d30bfd4fddaf3b872c99a5b1ef3b3421314f227fc8",
+        "textchars": 52287
+      },
+      "original-omega/follow-up/key-and-entanglement/universal-zero-key.md": {
+        "bound": 14,
+        "bytes": 16008,
+        "sha256": "c82fdac5afd91e9aee4478ca036c59eff0d23607733cc33b11de7cdab1fa74a9",
+        "textchars": 15983
+      },
+      "original-omega/follow-up/measurement/MANUSCRIPT.html": {
+        "bytes": 108175,
+        "sha256": "3a180ea944e5affff000bfdc54744163bd58cd5ddb887aab9ad8a3862075da20",
+        "textchars": 107692
+      },
+      "original-omega/follow-up/measurement/MANUSCRIPT.md": {
+        "bytes": 26010,
+        "sha256": "226bac3bad4bd240bf397f19f5110b15b384ac177384dfd19a2675c7abd08bd0",
+        "textchars": 25980
+      },
+      "original-omega/follow-up/measurement/RESULTS.txt": {
+        "bytes": 918,
+        "sha256": "8c62904e905678a2d12fb36a0ce5a1d69a8584d26fa32575f6388a42be4ea1bf",
+        "textchars": 907
+      },
+      "original-omega/follow-up/measurement/REVIEW.html": {
+        "bytes": 3792,
+        "sha256": "56a1b9bc71691b6bf492beeee87efdb135e66814056058d59097af6ec94e2230",
+        "textchars": 3792
+      },
+      "original-omega/follow-up/measurement/REVIEW.md": {
+        "bytes": 1940,
+        "sha256": "7b7a7f5596a5e269be5db7c03c58a3b396421f753ab3ea1e772df42d7321aa16",
+        "textchars": 1940
+      },
+      "original-omega/follow-up/measurement/all-ranks-measurement.pdf": {
+        "bytes": 267856,
+        "sha256": "173d1476de15eeb08e7a8ce660f35dd74a7efef00ab54352d254c3703e06667c",
+        "textchars": 27290
+      },
+      "original-omega/follow-up/measurement/independent-tail-check.py": {
+        "bytes": 640,
+        "sha256": "91475ec405da1542f899791a1996759275d1e5c12a5693386c5193cc1f058b9c",
+        "textchars": 640
+      },
+      "original-omega/follow-up/measurement/independent-tail-check.txt": {
+        "bytes": 84,
+        "sha256": "b5113b745ab2cb261c068a0575b01ee4cd3895fceb2dccbcfe32f4d33058bc1a",
+        "textchars": 84
+      },
+      "original-omega/follow-up/measurement/manuscript.tex": {
+        "bytes": 26804,
+        "sha256": "fe696b6d499e57c9755cbe4c6495e4999bae7042f7f39a1f3d35cfebb29a9568",
+        "textchars": 26798
+      },
+      "original-omega/follow-up/measurement/rank-one-background/MANUSCRIPT.html": {
+        "bytes": 114965,
+        "clock": 1,
+        "control": 4,
+        "sha256": "b24f7c0a3269e68f50f04a2c4e4f691bf2886b30a0006cac54581a2c7c8b3bbf",
+        "textchars": 114441
+      },
+      "original-omega/follow-up/measurement/rank-one-background/MANUSCRIPT.md": {
+        "bytes": 27798,
+        "clock": 1,
+        "control": 4,
+        "sha256": "070846c3bf2574f9702d93470f0e43a08026337475ae616e695eaf3b366b018a",
+        "textchars": 27760
+      },
+      "original-omega/follow-up/measurement/rank-one-background/RESULTS.txt": {
+        "bytes": 1043,
+        "sha256": "dd3485aa83f3053f2f73ab69f57be87e86d4d3d88561528a4f30f4014d599240",
+        "textchars": 1043
+      },
+      "original-omega/follow-up/measurement/rank-one-background/measurement.pdf": {
+        "bytes": 286444,
+        "clock": 1,
+        "control": 4,
+        "sha256": "db2cfd904085fb211e2fff5c392298516914abb21d7ca844a4fac254de02d890",
+        "textchars": 28099
+      },
+      "original-omega/follow-up/measurement/rank-one-background/verify.py": {
+        "bytes": 3973,
+        "sha256": "0b475d137dee3c6c648aed8f33cf6f15a0be584bc6199c5ec203aeb8b7066f72",
+        "textchars": 3973
+      },
+      "original-omega/follow-up/measurement/verify.py": {
+        "bytes": 2588,
+        "sha256": "87f0cf9969b1afd49e0938aa89051af114006f835010bc89832c6a52f0f04ef9",
+        "textchars": 2585
+      }
+    },
+    "name": "Project-Omega-Complete-Expanded.zip",
+    "sha256": "e253d28bef1614ff6b79df0d6c135c8c264c097a10a8217886429bc93dbeaaaf"
+  },
+  {
+    "files": {
+      "INITIAL-SHA256SUMS": {
+        "bytes": 3574,
+        "programming": 4,
+        "sha256": "ddceeeb536956bd308e78694470cb0c98cb8115975048069e833346374f506f1",
+        "textchars": 3574
+      },
+      "REPRODUCE.txt": {
+        "bound": 2,
+        "bytes": 1491,
+        "sha256": "16d9339957cf2dd03f33e0c3061e4e4c2a42903d362804fb44784c77767cf38a",
+        "textchars": 1491
+      },
+      "SHA256SUMS": {
+        "bytes": 7766,
+        "programming": 5,
+        "sha256": "d30da96b7d2c4ac7afbf516206b6b270fa5289381866c80afa4c3f67320efad8",
+        "textchars": 7766
+      },
+      "START-HERE.html": {
+        "bound": 4,
+        "bytes": 4184,
+        "programming": 5,
+        "sha256": "566611c83487e50d0d6c0c630380db1f640380db9b20e2c36ae334a065d46f05",
+        "textchars": 4182
+      },
+      "blind/activation/REPORT.md": {
+        "bound": 12,
+        "bytes": 26589,
+        "sha256": "2547228a0054a6cbee69e8145f3ae746aea415f03dfc0f171306753c8f976c79",
+        "textchars": 26054
+      },
+      "blind/activation/verification.txt": {
+        "bytes": 393,
+        "sha256": "a76206a276a9438b90e2c9886536d7a5a607e010aa77df4ce0ce0861213cb1cd",
+        "textchars": 392
+      },
+      "blind/activation/verify.py": {
+        "bytes": 4050,
+        "sha256": "45e19363184b211db8804967de6539ea0202b654e87b48b603e93134a6adf43d",
+        "textchars": 4049
+      },
+      "blind/channels/REPORT.md": {
+        "bound": 9,
+        "bytes": 15602,
+        "sha256": "fa89b16ab32281963a75b44e80de85d29418a1fb83ecedf20decaf9879b8548c",
+        "textchars": 15593
+      },
+      "blind/channels/checks.csv": {
+        "bytes": 1477,
+        "sha256": "3afe7e28cb9dbbf7205e08edeb7f81e1eeb8e62f817ad893342142deaf5ee5cc",
+        "textchars": 1477
+      },
+      "blind/channels/checks_qubit.csv": {
+        "bytes": 1202,
+        "sha256": "bdbf5ecf912b123f201998cd992ed00d54c675d423e106d346288c9aeaf9d683",
+        "textchars": 1202
+      },
+      "blind/channels/exact-channel-memory-source.zip": {
+        "bytes": 23484,
+        "nested": {
+          "files": {
+            "REPORT.md": {
+              "bound": 9,
+              "bytes": 15602,
+              "sha256": "fa89b16ab32281963a75b44e80de85d29418a1fb83ecedf20decaf9879b8548c",
+              "textchars": 15593
+            },
+            "checks.csv": {
+              "bytes": 1477,
+              "sha256": "3afe7e28cb9dbbf7205e08edeb7f81e1eeb8e62f817ad893342142deaf5ee5cc",
+              "textchars": 1477
+            },
+            "checks_qubit.csv": {
+              "bytes": 1202,
+              "sha256": "bdbf5ecf912b123f201998cd992ed00d54c675d423e106d346288c9aeaf9d683",
+              "textchars": 1202
+            },
+            "exact-channel-memory.html": {
+              "bound": 9,
+              "bytes": 67311,
+              "sha256": "e7f61c6e2f36abcb65906afbd92366ce347b377e872b64a854e8d75633b01a4a",
+              "textchars": 66933
+            },
+            "verify.py": {
+              "bytes": 3554,
+              "sha256": "b8da22752d94b041facd5d5bb8db502835763eb9ea99823b64eb47a777a51b83",
+              "textchars": 3554
+            },
+            "verify_qubit.py": {
+              "bytes": 2113,
+              "sha256": "a3020c7b33052c083b4e9b7a39e570e598990b120ce0cb95863cd30d73503afb",
+              "textchars": 2113
+            }
+          },
+          "name": "blind/channels/exact-channel-memory-source.zip",
+          "sha256": "328bd18a9378dc729afb72eab314f59afb46e9eba913db0291439bafc41bfd61"
+        },
+        "sha256": "328bd18a9378dc729afb72eab314f59afb46e9eba913db0291439bafc41bfd61"
+      },
+      "blind/channels/exact-channel-memory.html": {
+        "bound": 9,
+        "bytes": 67311,
+        "sha256": "e7f61c6e2f36abcb65906afbd92366ce347b377e872b64a854e8d75633b01a4a",
+        "textchars": 66933
+      },
+      "blind/channels/tmp/pdfs/body.html": {
+        "bound": 9,
+        "bytes": 66172,
+        "sha256": "d58ce651250ff338485de8abe54141c41e103ae1f1f9517196f13625c47d7ab7",
+        "textchars": 65795
+      },
+      "blind/channels/verify.py": {
+        "bytes": 3554,
+        "sha256": "b8da22752d94b041facd5d5bb8db502835763eb9ea99823b64eb47a777a51b83",
+        "textchars": 3554
+      },
+      "blind/channels/verify_qubit.py": {
+        "bytes": 2113,
+        "sha256": "a3020c7b33052c083b4e9b7a39e570e598990b120ce0cb95863cd30d73503afb",
+        "textchars": 2113
+      },
+      "blind/measurement/check.py": {
+        "bytes": 6466,
+        "precision": 1,
+        "sha256": "75167eab0bc12f1f69074b05dfda74a0463cfe7d072cee3732facd83b480954c",
+        "textchars": 6466
+      },
+      "blind/measurement/results.txt": {
+        "bytes": 2496,
+        "precision": 4,
+        "sha256": "7c2814e80bcf373a61565a1daf283d2d9f940f3ae14cd0b9b24cfb4e46bad91f",
+        "textchars": 2496
+      },
+      "blind/measurement/style.css": {
+        "bytes": 874,
+        "sha256": "c3421c3dd06364b4b01c3c6e5803bf6e41de11a9bc7a5e7efd1dd463b8bb3ea9",
+        "textchars": 874
+      },
+      "blind/measurement/theorem.html": {
+        "bound": 3,
+        "bytes": 86423,
+        "control": 1,
+        "sha256": "eb5f81658144ed43754f1a7893c597126d13ab8116a512ae51fc8c9c3180a60d",
+        "textchars": 85875
+      },
+      "blind/measurement/theorem.md": {
+        "bound": 3,
+        "bytes": 18115,
+        "control": 1,
+        "sha256": "32dccfdb99caa6af78365bad9c6dd1c3195f763d0ca93f13c502eed99b6063bb",
+        "textchars": 18108
+      },
+      "cross-review/activation-archives/CHECKS.txt": {
+        "bytes": 935,
+        "sha256": "684d34f4356ae8dbd3f4a7b251c65743feb79fa0c8582ae761fd715159310139",
+        "textchars": 935
+      },
+      "cross-review/activation-archives/CROSS-REVIEW.md": {
+        "bound": 9,
+        "bytes": 14854,
+        "sha256": "837fe14a94cf2d63c0befd14215cf4f990cc84269ea71bdcb3071b80f3bbadb8",
+        "textchars": 14844
+      },
+      "cross-review/activation-archives/verify_crossed.py": {
+        "bytes": 1934,
+        "sha256": "bf7be139eb8afb818fc0451eab75855604e2cb6f03ae45057ec7e89aee594298",
+        "textchars": 1934
+      },
+      "cross-review/activation-blind/AUDIT.md": {
+        "bound": 1,
+        "bytes": 15721,
+        "sha256": "875a7c9c8f8ad327fdd2f46d353cbcee4ef6114e83de418d513fae7028f840fc",
+        "textchars": 15500
+      },
+      "cross-review/activation-blind/verification.txt": {
+        "bytes": 887,
+        "sha256": "1a21b1864596d7e4d3d9227bbf53b5c125e40a80148da3e17678160548ab3075",
+        "textchars": 885
+      },
+      "cross-review/activation-blind/verify.py": {
+        "bytes": 5644,
+        "sha256": "4e734fcb85f38375e974e92fca8af31869ae0e514680c35721e1793e50619edd",
+        "textchars": 5641
+      },
+      "cross-review/channels-archives/CHECKS.txt": {
+        "bytes": 418,
+        "sha256": "0c7db55aafcc00ee0fa288956fc8ec19fe318776fa28d3064f9b1f2dcb43239a",
+        "textchars": 418
+      },
+      "cross-review/channels-archives/CROSS-AUDIT.md": {
+        "bound": 1,
+        "bytes": 4862,
+        "programming": 3,
+        "sha256": "395c2275ffd9078e2a7a64948cea50297791641a656cf53473c0ee5de348715d",
+        "textchars": 4861
+      },
+      "cross-review/channels-archives/MULTI-CHARGE-PROGRAMMING.md": {
+        "bytes": 4956,
+        "sha256": "51775dcf93e99235ef9f0f1b7bac593901df27d587a1abe2c1dd2da18c9d0c22",
+        "textchars": 4956
+      },
+      "cross-review/channels-archives/REPRODUCE.txt": {
+        "bytes": 347,
+        "sha256": "f71b475f2bae639b86181192408407793afe7217d67e5da78ca24429fe037ed3",
+        "textchars": 347
+      },
+      "cross-review/channels-archives/ROBUST-CLASSICAL-TRIT.md": {
+        "bound": 1,
+        "bytes": 12161,
+        "sha256": "49390651805d2d3c3c2e61c81ab606f46a139c49d6ebb5398e27b6d09a4e8b8a",
+        "textchars": 12157
+      },
+      "cross-review/channels-archives/verify_robust.py": {
+        "bytes": 4477,
+        "sha256": "8618f57eec32026914c86223bda5a7f4a83f9040978bf707e98ca5761966bcb3",
+        "textchars": 4477
+      },
+      "cross-review/channels-blind/PHASE-AUDIT.md": {
+        "bytes": 9555,
+        "programming": 2,
+        "sha256": "652c2975ea4e8b5a83fd9f2c0e4729df1ac8454ad2427e63b3e823f1af6e08f4",
+        "textchars": 9532
+      },
+      "cross-review/channels-blind/ROBUST-CHANNELS.md": {
+        "bytes": 11031,
+        "sha256": "d54ba77fda8fa7968b57020176732428b41f58490ae41e5ba8161e03b4d1ecfb",
+        "textchars": 11018
+      },
+      "cross-review/channels-blind/cross-review-channels.zip": {
+        "bytes": 15318,
+        "nested": {
+          "files": {
+            "PHASE-AUDIT.md": {
+              "bytes": 9555,
+              "programming": 2,
+              "sha256": "652c2975ea4e8b5a83fd9f2c0e4729df1ac8454ad2427e63b3e823f1af6e08f4",
+              "textchars": 9532
+            },
+            "ROBUST-CHANNELS.md": {
+              "bytes": 11031,
+              "sha256": "d54ba77fda8fa7968b57020176732428b41f58490ae41e5ba8161e03b4d1ecfb",
+              "textchars": 11018
+            },
+            "phase_stress.out": {
+              "bytes": 440,
+              "sha256": "f9579fc87d220b16cbdff960bf0bfc7690af8e15878bdb6515ed6af8c21a64a2",
+              "textchars": 440
+            },
+            "phase_stress.py": {
+              "bytes": 5224,
+              "sha256": "e7d84e7c2dfc3979ce74d858712fdce76c90fadc0f065feac888eb355916a8f3",
+              "textchars": 5222
+            },
+            "robust_stress.csv": {
+              "bytes": 1283,
+              "sha256": "08f434cc4158b2f54e41d0e96dfe1c0bfce01b96cffaefffe3430bac158b4cb2",
+              "textchars": 1283
+            },
+            "robust_stress.py": {
+              "bytes": 5603,
+              "sha256": "79a3e044fb08934d02c23f9a1045fb2f4362d5d1efccb2c93829ad3bc1d63411",
+              "textchars": 5601
+            }
+          },
+          "name": "cross-review/channels-blind/cross-review-channels.zip",
+          "sha256": "4cbd45d857121b4ac463016cc5699671c4c7cba6af0083aca64a489d1623cb57"
+        },
+        "sha256": "4cbd45d857121b4ac463016cc5699671c4c7cba6af0083aca64a489d1623cb57"
+      },
+      "cross-review/channels-blind/phase_stress.out": {
+        "bytes": 440,
+        "sha256": "f9579fc87d220b16cbdff960bf0bfc7690af8e15878bdb6515ed6af8c21a64a2",
+        "textchars": 440
+      },
+      "cross-review/channels-blind/phase_stress.py": {
+        "bytes": 5224,
+        "sha256": "e7d84e7c2dfc3979ce74d858712fdce76c90fadc0f065feac888eb355916a8f3",
+        "textchars": 5222
+      },
+      "cross-review/channels-blind/robust_stress.csv": {
+        "bytes": 1283,
+        "sha256": "08f434cc4158b2f54e41d0e96dfe1c0bfce01b96cffaefffe3430bac158b4cb2",
+        "textchars": 1283
+      },
+      "cross-review/channels-blind/robust_stress.py": {
+        "bytes": 5603,
+        "sha256": "79a3e044fb08934d02c23f9a1045fb2f4362d5d1efccb2c93829ad3bc1d63411",
+        "textchars": 5601
+      },
+      "cross-review/measurement-archives/CHECKS.txt": {
+        "bytes": 1061,
+        "sha256": "0a5876a2a1e796850a686ef872d2cafa050ce4b740dc6ae47aa23230885ccab3",
+        "textchars": 1061
+      },
+      "cross-review/measurement-archives/DIAMOND-CRITICAL-LIMIT.html": {
+        "bytes": 27750,
+        "sha256": "58dad7d040432c20f4c82a923b8940eb713c83ded09062275b79cfc735249b31",
+        "textchars": 27615
+      },
+      "cross-review/measurement-archives/DIAMOND-CRITICAL-LIMIT.md": {
+        "bytes": 5483,
+        "sha256": "2a624aa7b49f4702bf4daa681a789a7ec2dd75fdaef1cbf98a4c2b4402471571",
+        "textchars": 5477
+      },
+      "cross-review/measurement-archives/DIAMOND-CRITICAL-LIMIT.pdf": {
+        "bytes": 184882,
+        "sha256": "036a93eb36315d8fc404589f5478093b64677dbe55cdf4fbd8192383640c90ad",
+        "textchars": 5450
+      },
+      "cross-review/measurement-archives/DIAMOND-CRITICAL-LIMIT.tex": {
+        "bytes": 7409,
+        "sha256": "18d9a9a8c724c7219358312f93df347aa520375b6934814eda2fd177a45bfa65",
+        "textchars": 7409
+      },
+      "cross-review/measurement-archives/GEOMETRIC-CALIBRATION.html": {
+        "bound": 2,
+        "bytes": 76269,
+        "sha256": "fe65cd765b3b799841a9d3f964510b97338fd9565deb10e812c6057017c8e092",
+        "textchars": 75728
+      },
+      "cross-review/measurement-archives/GEOMETRIC-CALIBRATION.md": {
+        "bound": 2,
+        "bytes": 18781,
+        "sha256": "0de51013a067eef6e25f798ff363834cd30a49b09c39e14ef58b062d84235913",
+        "textchars": 18757
+      },
+      "cross-review/measurement-archives/GEOMETRIC-CALIBRATION.pdf": {
+        "bound": 2,
+        "bytes": 251938,
+        "sha256": "dd2af559cc209b223f8f39df374c5ef842e0afbd5ef4114da3542559837697ce",
+        "textchars": 21828
+      },
+      "cross-review/measurement-archives/GEOMETRIC-CALIBRATION.tex": {
+        "bound": 2,
+        "bytes": 20934,
+        "sha256": "73b496ffd99233738b8adafe11d88d5a316ddb2f84fc66e50d226830e084663d",
+        "textchars": 20932
+      },
+      "cross-review/measurement-archives/REVIEW.md": {
+        "bound": 1,
+        "bytes": 4003,
+        "sha256": "d97d6e6f207f7f211326c6cc5db7ba8cebfd794171c694aec8a61ebd49975b76",
+        "textchars": 3994
+      },
+      "cross-review/measurement-archives/verify.py": {
+        "bytes": 3162,
+        "sha256": "9aa5fa7f4d93ace8beefc90883b7f2b34711eeabd29c9df513c24c2f528bc65c",
+        "textchars": 3162
+      },
+      "cross-review/measurement-blind/AUDIT-AND-BRIDGE.html": {
+        "bound": 3,
+        "bytes": 45727,
+        "sha256": "d301fb246fe4fa09d3c5dd8c1fe27c23178e3a7157f327d2f9034c45eae8f56b",
+        "textchars": 45486
+      },
+      "cross-review/measurement-blind/AUDIT-AND-BRIDGE.md": {
+        "bound": 2,
+        "bytes": 12062,
+        "sha256": "b76395acb81e8ec1e756abfb6a81e3ccef4e9404a30d0f6a4556d46f441d96dc",
+        "textchars": 12054
+      },
+      "cross-review/measurement-blind/check_bridge.py": {
+        "bytes": 3462,
+        "sha256": "649eaf4f4f53ee6ad3c63187a67b8e51a97783657ebbf733ebf85b1845325287",
+        "textchars": 3461
+      },
+      "cross-review/measurement-blind/results.txt": {
+        "bytes": 664,
+        "sha256": "aa0b002ce60600b0be3d662ddad8bd32072d258dd1cbaa3de29e32ab2daf6a28",
+        "textchars": 663
+      },
+      "with-archives/activation/CHECKS.txt": {
+        "bytes": 294,
+        "sha256": "55bd3a78c75a9593eff2187a636aaa2b37beda522c0cb6d8c047c378564c4d06",
+        "textchars": 294
+      },
+      "with-archives/activation/MANUSCRIPT.md": {
+        "bound": 8,
+        "bytes": 15275,
+        "sha256": "fb512e3983a4725d74b8040e76f57403d4298315d317c67f9b19695b8f41cc19",
+        "textchars": 15254
+      },
+      "with-archives/activation/RESEARCH-LOG.md": {
+        "bound": 5,
+        "bytes": 2036,
+        "sha256": "9b224b46107fb07cdf664e809a4e427e1a433e6135ee0fd7534503a9c3c120af",
+        "textchars": 2035
+      },
+      "with-archives/activation/verify.py": {
+        "bound": 1,
+        "bytes": 3459,
+        "sha256": "2d5aa0482f6d5a5881376a0d04cb83ca507c96cce6b31db4a646c2c180bec36b",
+        "textchars": 3458
+      },
+      "with-archives/channels/CHECKS.txt": {
+        "bytes": 1025,
+        "programming": 7,
+        "sha256": "56364e7124d4c70e18a29629589acbd08856ed215b2dd9204da0adc8bc8d54e3",
+        "textchars": 1025
+      },
+      "with-archives/channels/PHASE-PROGRAMMING.md": {
+        "bound": 1,
+        "bytes": 12914,
+        "programming": 2,
+        "sha256": "fe0d26990f28cfbaa816850c5e3556ac75620b0503a8d86c10b0ebd2ac2bc7ce",
+        "textchars": 12905
+      },
+      "with-archives/channels/PHASE-PROGRAMMING.pdf": {
+        "bound": 1,
+        "bytes": 219434,
+        "programming": 2,
+        "sha256": "9a54c02225f61a764bfc103a0673ef1d9623cdc9fb481a3ac5cdddeccf359115",
+        "textchars": 14041
+      },
+      "with-archives/channels/PHASE-PROGRAMMING.tex": {
+        "bound": 1,
+        "bytes": 13733,
+        "programming": 3,
+        "sha256": "a2877642ed63dfb401a08ec429fe2f816c2c03ad1344a77f9ff874907475a6e9",
+        "textchars": 13730
+      },
+      "with-archives/channels/QUTRIT-OUTPUT.md": {
+        "bound": 1,
+        "bytes": 9357,
+        "sha256": "a04c030f4de1cb095f7f0caf91105cd64165a42b66749b77d9d1f0c18183cdd4",
+        "textchars": 9355
+      },
+      "with-archives/channels/REPRODUCE.txt": {
+        "bytes": 1097,
+        "programming": 2,
+        "sha256": "3e07a1bae75ca34f09174a223a1784afb1bfbe03d827cc77efeb1266681eb43a",
+        "textchars": 1097
+      },
+      "with-archives/channels/UNIVERSAL-PROGRAMMING.md": {
+        "bytes": 11228,
+        "programming": 1,
+        "sha256": "6068fedf12bf581ad12871b7de746d7335261e4e3a5c8a831e355daa1458c2c0",
+        "textchars": 11210
+      },
+      "with-archives/channels/verify.py": {
+        "bytes": 5297,
+        "programming": 1,
+        "sha256": "f81690761c9cea1c97fc054fa82975ecd4c3e87737745ec088f25343bc7a0b6d",
+        "textchars": 5297
+      },
+      "with-archives/measurement/CHARGE-GEOMETRY.html": {
+        "bound": 15,
+        "bytes": 87451,
+        "control": 2,
+        "sha256": "7794fdc058b4a35edc5801b3a41ecf40079cd78b0dd0984d48588be2ec124038",
+        "textchars": 86900
+      },
+      "with-archives/measurement/CHARGE-GEOMETRY.md": {
+        "bound": 13,
+        "bytes": 24736,
+        "control": 2,
+        "sha256": "e74948b0976ef5ebbb738b8caa8a5984d658c883fc5366c4ec32d6697636d7bc",
+        "textchars": 24716
+      },
+      "with-archives/measurement/CHARGE-GEOMETRY.pdf": {
+        "bound": 13,
+        "bytes": 264031,
+        "control": 2,
+        "sha256": "260a33c75080c22f5859e574b63d3bbae3d9bdf548d008217cc5ffc5e75356e1",
+        "textchars": 27406
+      },
+      "with-archives/measurement/CHARGE-GEOMETRY.tex": {
+        "bound": 15,
+        "bytes": 27157,
+        "control": 2,
+        "sha256": "a7cb22b32250ea8c35986eef37b1c91f6d4c1b4f902a986f4d3d4c6cba79fbc4",
+        "textchars": 27155
+      },
+      "with-archives/measurement/CHECKS.txt": {
+        "bytes": 1304,
+        "sha256": "1cc3747d17a2a55d35fb2298b7835cfa28567a323322dd3c3726ce070d74ce00",
+        "textchars": 1304
+      },
+      "with-archives/measurement/REVIEW.md": {
+        "bound": 6,
+        "bytes": 3787,
+        "sha256": "4cd912046bfdf2da3e6632f1e469d9a6e8956456a53d9abc26b5515f13d1098d",
+        "textchars": 3783
+      },
+      "with-archives/measurement/verify.py": {
+        "bytes": 4351,
+        "sha256": "c92495b674c91e5839f72c69a864a8ae5719eca139c0774c02115e5cac5cb5bd",
+        "textchars": 4351
+      }
+    },
+    "name": "Project-Omega-Archive-Comparison.zip",
+    "sha256": "e0793a8d330172f736156b5136813bf683759fc1497bbd16e45ea78f7398f505"
+  }
+]
