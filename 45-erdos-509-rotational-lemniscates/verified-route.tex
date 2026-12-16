@@ -1,15 +1,13 @@
 \documentclass[11pt,a4paper]{article}
-\usepackage[margin=26mm,headheight=14pt]{geometry}
+\usepackage[margin=26mm]{geometry}
 \usepackage{amsmath,amssymb,amsthm,mathtools}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
 \usepackage{microtype}
-\usepackage{xcolor,fancyhdr,needspace}
+\usepackage{needspace}
 \usepackage[hidelinks,bookmarksnumbered]{hyperref}
 \hypersetup{pdftitle={Erdős 509: Disk covers of polynomial lemniscates},
  pdfauthor={Leo Gao}}
-\definecolor{ink}{HTML}{153D50}
-\definecolor{rulecol}{HTML}{437585}
 \newcommand{\R}{\mathbb R}
 \newcommand{\C}{\mathbb C}
 \newcommand{\capc}{\mathfrak c}
@@ -23,7 +21,7 @@
 \newcommand{\lean}[1]{\texttt{\detokenize{#1}}}
 \newcommand{\leanfile}[1]{\href{https://github.com/Leo66Gao/solved-conjectures/blob/main/45-erdos-509-rotational-lemniscates/lean/#1}{\lean{#1}}}
 \newcommand{\links}[1]{\par\medskip\noindent
-{\small\raggedright\color{ink}\textbf{Lean correspondence.} #1\par}\medskip}
+{\small\raggedright\textbf{Lean correspondence.} #1\par}\medskip}
 \newtheorem{theorem}{Theorem}
 \newtheorem{proposition}[theorem]{Proposition}
 \setcounter{tocdepth}{1}
@@ -32,18 +30,16 @@
 \setlength{\emergencystretch}{1.2em}
 \setlength{\abovedisplayskip}{7pt}
 \setlength{\belowdisplayskip}{7pt}
-\pagestyle{fancy}\fancyhf{}
-\fancyhead[L]{\small\color{ink}\sffamily ERD\H OS 509 \quad / \quad POLYNOMIAL LEMNISCATES}
-\fancyhead[R]{\small\color{ink}\sffamily LEO GAO \quad / \quad \thepage}
-\renewcommand{\headrulewidth}{0.2pt}
 \raggedbottom
 \clubpenalty=10000
 \widowpenalty=10000
 \begin{document}
+\vspace*{0.5em}
 \begin{center}
-{\large\sffamily\color{rulecol} ERD\H OS PROBLEM 509}\par\bigskip
-{\LARGE\bfseries\color{ink} Disk covers of polynomial lemniscates}\par\bigskip
-{\large Leo Gao}\par\smallskip
+{\LARGE Disk covers of polynomial lemniscates\par}
+\vspace{0.8em}
+{\large Leo Gao\par}
+\vspace{0.35em}
 16 December 2026
 \end{center}
 \begin{abstract}
