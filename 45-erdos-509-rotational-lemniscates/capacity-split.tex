@@ -1,0 +1,608 @@
+\documentclass[11pt]{article}
+\usepackage[margin=28mm,a4paper]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A proposed proof of Erdos problem 509 by a capacity split},
+  pdfauthor={AI-assisted research draft prepared for Feng Gao}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.46em plus 0.1em minus 0.1em}
+\setlength{\emergencystretch}{1.5em}
+\title{A proposed proof of Erd\H{o}s problem 509\\by a capacity split}
+\author{AI-assisted research draft prepared for Feng Gao}
+\date{December 2026 \quad$\cdot$\quad Not peer reviewed or formally verified}
+\begin{document}
+\maketitle
+
+\textbf{Question and proposed answer.}
+Let $f$ be a nonconstant monic polynomial in $\mathbb C[z]$, of degree $n$.
+Can the set $\{z:|f(z)|\le 1\}$ be covered by closed disks with radii summing
+to at most $2$? This is \href{https://www.erdosproblems.com/509}{Erd\H{o}s problem 509};
+see also the \href{https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/509.lean}{Formal Conjectures statement}
+for the closed-disk convention. We propose an affirmative answer with
+at most $n$ disks of positive radii.
+
+\textbf{Main lemma.}
+Write $c$ for logarithmic capacity. Let $K$ be a finite union of pairwise
+disjoint closed Jordan domains with real-analytic regular boundaries.
+Then either $K$ lies in a closed disk of radius $2c(K)$ or there is a
+straight line disjoint from $K$ splitting it into nonempty parts $A,B$
+such that
+\[
+                 c(A)+c(B)\le c(K).                           \tag{1}
+\]
+In particular if $K$ has $N$ components it has a cover by at most $N$
+closed disks with sum of radii at most $2c(K)$: use induction on $N$,
+since no component can cross the splitting line.
+
+\textbf{Idea.}
+The projected-moment argument of Baernstein, Laugesen and Pritsker [BLP]
+locates a gap if the disk centered at the equilibrium centroid fails.
+The new step proposed here is to split at a \emph{maximum} of that
+moment discrepancy. The gap then comes with an integral inequality on
+every vertical line. We construct a trial function for the part to the
+left, using the Green functions of an interval and its left subinterval.
+In its Dirichlet energy a convex remainder can be controlled by the
+integral inequality. The resulting error cancels a boundary term exactly.
+Reflection gives the estimate on the right.
+
+\section{Normalization and the projected discrepancy}
+
+We recall the Green function conventions (see [BLP, Sections 1--2] or [R]).
+For $K$ as in the lemma, $g_K$ is the Green function of its exterior
+with pole at infinity, extended by zero on $K$. It is continuous,
+nonnegative and subharmonic on the plane, positive and harmonic in
+the exterior, and locally Lipschitz by boundary regularity. We use
+\[
+ g_K(z)=\int\log |z-w|\,d\mu_K(w)-\log c(K),
+ \qquad \Delta g_K=2\pi\mu_K ,
+\]
+where $\mu_K$ is the equilibrium probability on $\partial K$. Equivalently,
+$-\log c(K)$ is the constant term after $\log |z|$ at infinity.
+For such boundaries the measure formula also follows by Green's identity:
+the normal derivative into the exterior gives the Laplacian on the
+boundary, of total mass $2\pi$ by the flux at infinity, and subtracting
+its logarithmic potential with the factor $1/(2\pi)$ leaves a bounded
+entire harmonic function.
+
+Translate and scale to put the equilibrium centroid $\int w\,d\mu_K(w)$ at
+zero and make $c(K)=1$. Write $\mu=\mu_K$ and $g=g_K$. For
+$I=[-2,2]$, let $G$ be the corresponding Green function and $\sigma$ its
+equilibrium probability. Explicitly
+\[
+ G(z)=\operatorname{Re}\operatorname{arcosh}(z/2),\qquad
+ d\sigma(t)=\frac{dt}{\pi\sqrt{4-t^2}}\quad(-2<t<2).
+\]
+We use the nonnegative real part of the inverse hyperbolic cosine.
+Indeed $z=2\cosh(s+i\theta)$ gives $G(z)=s$ for $s\ge 0$; both normal
+derivatives along the slit are $1/\sqrt{4-t^2}$. In particular $c(I)=1$.
+Our centering gives
+\[
+            g(z),\,G(z)=\log |z|+O(|z|^{-2})\quad (|z|\to\infty)
+\]
+for each function, with the corresponding differentiated expansions.
+
+Suppose $K$ is not contained in the closed disk of radius $2$ about
+zero. Rotate so some point has real part greater than $2$. Then
+$\mu$ gives positive mass to that half-plane: otherwise $g$ would be
+harmonic and nonnegative there, vanish at an interior point and grow
+at infinity. Let $\nu$ be the real projection of $\mu$. For real $x$ set
+\[
+ W(x)=\int_{\mathbb R}\big(g(x+iv)-G(x+iv)\big)\,dv
+     =2\pi\int_{\mathbb R}(x-t)_+\,d(\nu-\sigma)(t),                \tag{2}
+\]
+where $r_+=\max(r,0)$. To see the equality, the first integral is
+continuous and tends to zero at either infinity by the expansions.
+Its distributional second derivative is $2\pi(\nu-\sigma)$: test the
+two Laplacians against $\varphi(x)\chi(v/T)$ with $\varphi,\chi$ smooth
+of compact support and $\chi=1$ near zero, then let $T\to\infty$.
+The term containing $T^{-2}\chi''(v/T)$ vanishes. The last member of
+(2) has that same second derivative and vanishes outside a bounded
+interval by equality of masses and first moments. Thus the two agree.
+For the same reason $(x-t)_+$ can be replaced by $(t-x)_+$.
+In particular $W(2)>0$. Put
+\[
+                    M=\max_x W(x)>0,\qquad W(p)=M .
+\]
+
+\section{A gap with a vertical integral inequality}
+
+We give the part of the star-function argument of [BLP, Section 5] that we
+need, including the small-translation detail for possibly disconnected
+sections. For real $x$, $y\ge0$, put $I_y=[-y,y]$, write
+$g_x(v)=g(x+iv)$ and $G_x(v)=G(x+iv)$ \emph{in this section only},
+and set
+\[
+ W^*(x,y)=W(x)+\int_{I_y} G_x(v)\,dv
+        -\inf_{|E|=2y}\int_E g_x(v)\,dv .                          \tag{3}
+\]
+Here $E$ ranges over bounded measurable subsets of the line and $|E|$
+is length. The infimum is attained by taking the lowest values of $g_x$:
+include its strict sublevel up to a threshold and as much of the
+threshold level as needed. This works by continuity, growth to infinity
+and the absence of atoms in length measure. For bounded $x,y$ the sets
+can be chosen in a common bounded interval by that growth. Uniform
+continuity there and trimming or enlarging sets by the change in their
+length give continuity of $W^*$ up to $y=0$.
+
+Write $H_x=g_x-G_x$. For a minimizing set $E$,
+\[
+       \int_{I_y^c}H_x\ \le\ W^*(x,y)\ \le\ \int_{E^c}H_x .
+\]
+Indeed $I_y$ is admissible in (3) and minimizes the integral of $G_x$,
+which is even and nondecreasing in $|v|$ by the confocal ellipses for
+$G$. As $|x|\to\infty$ the $L^1$ norm of $H_x$ is $O(1/|x|)$.
+For bounded $x$ and $y\to\infty$, $E$ eventually contains any fixed
+bounded interval up to null sets, uniformly in $x$, since the threshold
+tends uniformly to infinity. The $O(|v|^{-2})$ tails now show that
+$W^*$ tends to zero at infinity.
+
+\textbf{Small translations.}
+For fixed bounded $E$ of length $2y>0$, and every sufficiently small
+$\epsilon>0$,
+\[
+           |(E+\epsilon)\cup(E-\epsilon)|\ge 2y+2\epsilon .        \tag{4}
+\]
+This is immediate for an interval up to null sets. Otherwise choose
+$a_1<a_2<a_3$ which are density points of $E,E^c,E$, respectively;
+these exist by the density theorem applied between the essential
+endpoints of $E$. With $q=1_E$ and $h=2\epsilon$, telescoping gives
+\[
+ \int_{(a_1,a_2)\cup(a_3,\infty)}\!\!\!\!
+           (q(t)-q(t+h))\,dt
+  =\int_{a_1}^{a_1+h}q-\int_{a_2}^{a_2+h}q+\int_{a_3}^{a_3+h}q
+  =(2+o(1))h .
+\]
+The integral is bounded above by $|E\setminus(E-h)|$, the gain in (4).
+This proves (4) locally, which is all that the submean argument needs.
+
+\textbf{Submean property.}
+Fix $(x,y)$ with $y>0$ and a minimizing $E$. By (3),
+\[
+ W^*(x,y)=\int_{\mathbb R}(1_{E^c}g_x-1_{I_y^c}G_x)\,dv .
+\]
+Apply the circle submean inequality to $g$ and the mean equality to
+$G$ wherever $|v|>y$, taking radius $\rho<y$ small enough for (4) for
+all $0<\epsilon\le\rho$. Integrating is legitimate: on the common
+tails the difference at the same translated point is uniformly
+$O(|v|^{-2})$. Pair angles $\theta,-\theta$ for $0\le\theta\le\pi$,
+write $x'=x+\rho\cos\theta$, $\epsilon=\rho\sin\theta$, and translate
+the integration variable by $\pm\epsilon$. The two integrals together
+have integrand
+\[
+ (2-1_{E+\epsilon}-1_{E-\epsilon})g_{x'}
+ -(2-1_{I_{y+\epsilon}}-1_{I_{y-\epsilon}})G_{x'} .
+\]
+By (4), the two translated indicators of $E$ have sum $1_{E_1}+1_{E_2}$
+for some sets of lengths $2(y+\epsilon),2(y-\epsilon)$. Include their
+intersection in both sets and split the symmetric difference to size.
+Thus the paired integral is at most
+$W^*(x',y+\epsilon)+W^*(x',y-\epsilon)$ by (3). Averaging proves the
+local submean inequality, so $W^*$ is subharmonic in the upper half-plane.
+
+By the maximum principle $W^*\le M$ and the inequality is strict
+for $y>0$. At $(p,0)$,
+\[
+                \liminf_{h\downarrow0}\frac{M-W^*(p,h)}{h}>0.
+\]
+Indeed compare the positive superharmonic function $M-W^*$ in the
+annulus of radii $1/2,1$ about $(p,1)$ to a small positive multiple
+of minus the logarithm of distance from that center. If $p+iv_0\in K$,
+use $E=[v_0-h,v_0+h]$ in (3); continuity and $G\ge0$ give
+$M-W^*(p,h)\le o(h)$, a contradiction. Thus the vertical line at $p$
+misses $K$, as does a whole strip around it.
+
+Now $W'(p)=0$ says $\nu((-\infty,p))=\sigma((-\infty,p))$ by (2).
+If $p\le-2$ or $p\ge2$, one of the positive-part formulas gives $W(p)=0$.
+Consequently $-2<p<2$ and both
+\[
+       A=K\cap\{\operatorname{Re}z<p\},\qquad
+       B=K\cap\{\operatorname{Re}z>p\}
+\]
+are nonempty. Write $d(x)=M-W(x)\ge0$. Near $p$, $W$ is smooth by
+(2) and the gap, hence $d(x)=O((x-p)^2)$ and $d'(x)=O(|x-p|)$.
+
+Finally for all real $x$ and $s\ge0$,
+\[
+ \int_{\mathbb R}\left[(s-g_x(v))_+-(s-G_x(v))_+\right]\,dv
+                    \le d(x).                                     \tag{5}
+\]
+Indeed take $E=\{v:g_x(v)<s\}$, $2y=|E|$. The second positive-part
+integral is at least $\int_{I_y}(s-G_x)$, so (5) follows from (3)
+and $W^*\le M$.
+
+
+\section{Transplanting the Green function of a subinterval}
+
+In the rest of the proof subscripts on functions denote partial
+derivatives. Write $z=x+iy$, $L=[-2,p]$, and put
+\[
+     m=\frac{p-2}{2},\qquad r=\frac{p+2}{2},\qquad
+     a=c(L)=\frac r2,\qquad
+     U(z)=\operatorname{Re}\operatorname{arcosh}\frac{z-m}{r}.
+\]
+Thus $U$ is the Green function of $L$. Our aim is
+\[
+                              c(A)\le a.                            \tag{6}
+\]
+Let $b(x)=G(x)$ and $f_0(x)=U(x)$ on the real axis. In variables
+$x\in\mathbb R$, $s\ge b(x)$ set
+\[
+ Y(x,s)=2\sinh s\sqrt{1-\frac{x^2}{4\cosh^2s}},
+ \qquad F(x,s)=U(x+iY(x,s)).
+\]
+This will be called the upper region. Here $G(x+iY)=s$, and for
+all $z$ we have $F(x,G(z))=U(z)$ by symmetry. For $0\le s<b(x)$
+extend $F$ by
+\[
+   F(x,s)=
+   \begin{cases}
+   s f_0(x)/b(x),& x<-2,\\
+   f_0(x),& x>2.
+   \end{cases}                                                      \tag{7}
+\]
+These extensions ensure $F(x,0)=0$ if $x<p$ and $F_s(x,0)=0$ if
+$x>p$ away from the exceptional endpoint $2$. For $p<x<2$ the latter
+condition follows from evenness of $U$ in $y$ and regularity across
+the real axis there.
+
+Our trial function is $v(z)=F(x,g(z))$. It vanishes on $A$.
+Throughout a closed vertical strip about $p$ sufficiently narrow to
+miss $K$, $g$ is bounded below by a positive constant by continuity,
+positivity and growth. Thus the singularity of $F$ at $(p,0)$ is
+avoided for $v$. As verified in Section 5,
+\[
+                   v(z)=\log |z|-\log a+O(|z|^{-1})
+                   \quad (|z|\to\infty).
+\]
+
+Define the following primitives in the second variable:
+\[
+ \begin{aligned}
+ P(x,s)&=s-\int_s^\infty(F_s(x,u)^2-1)\,du,&
+ D(x)&=-P(x,0),\\
+ Q(x,s)&=-\int_s^\infty(2F_s F_x-P_x)(x,u)\,du,&
+ J(x,s)&=F_x(x,s)^2-Q_x(x,s).
+ \end{aligned}                                                       \tag{8}
+\]
+We work first away from $x=p,\pm2$, taking one-sided traces where
+$s=b(x)>0$. The estimates in Section 5 justify convergence,
+differentiation and all uses at exceptional points.
+
+For $h=g$ or $h=G$ we have the energy identity
+\[
+ \begin{aligned}
+ |\nabla[F(x,h)]|^2
+  &=\operatorname{div}\!\big(P(x,h)\nabla h+(Q(x,h),0)\big)\\
+  &\hspace{1em}{}-P(x,h)\Delta h+J(x,h).
+ \end{aligned}                                                       \tag{9}
+\]
+Here $\nabla,\Delta,\operatorname{div}$ are in the plane $(x,y)$.
+In a smooth region this is just expansion of the square using
+$P_s=F_s^2$, $Q_s=2F_sF_x-P_x$. The measure $-P(x,h)\Delta h$ equals
+$D(x)\Delta h$ since $h=0$ on its Laplacian support. This explains the
+choice of sign for $D$.
+
+\textbf{Convex remainder.}
+For each $x\ne p,\pm2$, $J(x,\cdot)$ is convex and tends to zero
+with its first derivative at infinity. In fact, for a positive measure
+$\kappa_x$ on $(0,\infty)$,
+\[
+ J(x,s)=\int_{(0,\infty)}(u-s)_+\,d\kappa_x(u),
+ \qquad \kappa_x((0,\infty))=D''(x).                                \tag{10}
+\]
+To prove this, direct differentiation in the smooth regions gives
+\[
+   J_s=P_{xx}-2F_s F_{xx},\qquad
+   J_{ss}=2(F_{xs}^2-F_{ss}F_{xx}).
+\]
+The second quantity is nonnegative below $b$ by (7).
+Above $b$, harmonicity of $U=F(x,G)$ and $G$ for $y>0$ implies at
+$y=Y(x,s)$
+\[
+ F_{xx}+2G_x F_{xs}+|\nabla G|^2 F_{ss}=0,\qquad
+ J_{ss}=2\big((F_{xs}+G_x F_{ss})^2+G_y^2 F_{ss}^2\big)\ge0 .
+\]
+
+At $s=b(x)>0$ denote upper minus lower traces by brackets.
+The functions $F,P,Q$ are continuous. Differentiating their traces
+along the curve gives
+\[
+ F_x+b'F_s=f_0',\qquad [P_x]=-b'[F_s^2],\qquad [Q_x]=-b'[Q_s].
+\]
+Thus $[Q_s]=2f_0'[F_s]-b'[F_s^2]$ and
+$[F_x^2]=-b'[Q_s]$, so $[J]=0$. Differentiating the trace of $P$
+twice gives
+\[
+ [P_{xx}]=-2b'[P_{xs}]-(b')^2[P_{ss}]-b''[P_s].
+\]
+Substituting $P_s=F_s^2$ and
+$F_{xx}+2b'F_{xs}+(b')^2F_{ss}=f_0''-b''F_s$ yields
+\[
+ \begin{aligned}
+ {}[J_s]
+ &=-2\big[F_s\big(F_{xx}+2b'F_{xs}+(b')^2F_{ss}\big)\big]-b''[F_s^2]\\
+ &=-2f_0''[F_s]+b''[F_s^2].
+ \end{aligned}
+\]
+On the upper side the harmonicity identity at $y=0$ has
+$G_x=b'$, $G_y=0$, hence $f_0''=b''F_s^+$. Therefore
+\[
+                     [J_s]=-b''[F_s]^2\ge0 ,
+\]
+since $b(x)=\operatorname{arcosh}(|x|/2)$ for $|x|>2$ has $b''<0$.
+
+Take $\kappa_x$ to have the smooth density $J_{ss}$ and, if $b>0$,
+the atom $[J_s]$ at $b$. At $s=0$ we have $F_s F_{xx}=0$ by the two
+boundary conditions on $F$. Hence $-J_s(x,0)=D''(x)$. Integrating down
+from infinity twice proves (10), including the mass formula.
+
+\section{Energy comparison and cancellation}
+
+At each $x$ in (10), integrate (5) against $\kappa_x$. This gives
+\[
+ \int_{\mathbb R}\big(J(x,g(x+iy))-J(x,G(x+iy))\big)\,dy
+                 \le d(x)D''(x).                                   \tag{11}
+\]
+The two nonnegative terms are separately integrable in the plane,
+as shown in Section 5, so Tonelli applies.
+
+Let $B_R$ denote the open disk of radius $R$ about zero and $dS$ planar
+area measure. Integrate (9) for $g$ and subtract (9) for $G$. The
+two outer fluxes agree up to $o(1)$, and the Laplacian terms reduce to
+the measure $W''$ from (2). Consequently
+\[
+ \begin{aligned}
+ &\lim_{R\to\infty}\int_{B_R}(|\nabla v|^2-|\nabla U|^2)\,dS\\
+ &\quad=\int_{\mathbb R} D\,dW''
+   +\int_{\mathbb C}\big(J(x,g(z))-J(x,G(z))\big)\,dS\\
+ &\quad\le\int_{\mathbb R} D\,dW''
+   +\int_{\mathbb R} d(x)D''(x)\,dx=0 .
+ \end{aligned}                                                     \tag{12}
+\]
+Here $dW''$ means integration against the distributional second
+derivative, a signed measure. By contrast, $D''$ under $dx$ is taken
+off $p$. To see the cancellation, use $W''=-d''$ and integrate by
+parts on either side of $p$; the boundary expression is
+$dD'-d'D$. This is valid for $d'$ of bounded variation, with $D'$
+locally absolutely continuous off $p$. At infinity $d$ is constant
+and $D'\to0$. At $p$ the expression vanishes since $d=O(|x-p|^2)$,
+$d'=O(|x-p|)$, $D=O(1+|\log|x-p||)$ and $D'=O(1/|x-p|)$. The
+measure $W''$ has bounded density near $p$ and no atom there.
+
+For the reverse bound let $h_A=g_A$ be the Green function of $A$.
+Integrate
+$|\nabla v|^2\ge2\nabla v\cdot\nabla h_A-|\nabla h_A|^2$.
+By integration by parts, $v=0$ on $A$ and the expansions at infinity,
+\[
+ \begin{aligned}
+ \int_{B_R}\nabla v\cdot\nabla h_A\,dS
+   &=2\pi(\log R-\log a)+o(1),\\
+ \int_{B_R}|\nabla h_A|^2\,dS
+   &=2\pi(\log R-\log c(A))+o(1),\\
+ \int_{B_R}|\nabla U|^2\,dS
+   &=2\pi(\log R-\log a)+o(1).
+ \end{aligned}
+\]
+Indeed only the outer boundary remains in each case and the outer
+normal derivatives of $h_A,U$ are $1/R+O(R^{-2})$. Thus the limit
+in (12) is at least $2\pi\log(c(A)/a)$, proving (6).
+
+Reflecting across the imaginary axis replaces $W(x)$ by $W(-x)$ by
+(2) and equality of first moments. The same argument at $-p$ gives
+$c(B)\le(2-p)/4$. Adding and undoing normalization proves (1), subject
+to the analytic details below.
+
+
+\section{Regularity, singularities and convergence}
+
+We supply details for (8)--(12). Constants in estimates may depend
+on $K$ and $p$.
+
+\textbf{Upper region at infinity.}
+Write $w=s+i\theta$ with $\cos\theta=x/(2\cosh s)$ and
+$0\le\theta\le\pi$. Then $x+iY=2\cosh w$ and $F$ is the real part of
+\[
+                  \mathcal H(w)
+             =\operatorname{arcosh}\frac{2\cosh w-m}{r}.
+\]
+For large $s$ the branch has expansion
+$\mathcal H(w)=w-\log a+\sum_{n\ge1}\gamma_n e^{-nw}$ with real
+coefficients, by the expansion at infinity of the inverse hyperbolic
+cosine. Taking real parts gives $\cos(n\theta)=T_n(x/(2\cosh s))$
+with $T_n$ the Chebyshev polynomial. For $j+k\le3$ we obtain, uniformly
+up to the edge of the upper region,
+\[
+      |\partial_x^j\partial_s^k(F-s+\log a)|
+                =O(e^{-(1+j)s}).
+\]
+Indeed each $x$ derivative supplies $O(e^{-s})$ and the derivatives
+of $T_n$ of fixed order grow at most polynomially in $n$ on $[-1,1]$
+by Markov's polynomial inequality. The differentiated series therefore
+converge uniformly for all sufficiently large $s$.
+It follows from (8) that there
+\[
+       P=s+O(e^{-s}),\quad Q=O(e^{-2s}),\quad
+       J,\ J_s=O(e^{-3s}).                                         \tag{13}
+\]
+For example $P_x=O(e^{-2s})$, $P_{xx}=O(e^{-3s})$ and
+$Q_x=O(e^{-3s})$. These bounds also justify taking the derivatives
+of the tails in (8) on bounded parameter sets.
+
+\textbf{Upper region at finite points.}
+Away from the endpoints of $L$ the formula for $F$ is smooth up to
+$s=0$ for $|x|<2$, using the analytic continuation of the branch
+from the upper half-plane at interior points of the slit. At ordinary
+points of $s=b(x)>0$ one uses that $U$ is real analytic and even in
+the imaginary coordinate there and that
+\[
+                  Y^2=(4\cosh^2s-x^2)\tanh^2s
+\]
+is analytic. At $(2,0)$ the same argument gives an analytic continuation
+$F^+(x,s)=B_0(x,s^2)$, with $B_0$ real analytic.
+
+At $(-2,0)$ put $\eta=w-i\pi$. Since $m-r=-2$, locally one has
+\[
+             \mathcal H(i\pi+\eta)=i\pi+
+                   \gamma\eta+\gamma_3\eta^3+\cdots
+\]
+with real coefficients and $\gamma>0$. This follows by inverting
+$\cosh(\mathcal H-i\pi)-1=(2/r)(\cosh\eta-1)$, first in the squared
+variables and then choosing the positive square root on real
+$\eta>0$. The real part is $s$ times a real analytic function of
+$s^2,(\theta-\pi)^2$. Since $(\theta-\pi)^2$ is analytic in
+$-x/(2\cosh s)$ near $1$, we get $F^+(x,s)=s A_0(x,s^2)$ with $A_0$
+real analytic. These continuations also give smooth upper continuations
+of $P,Q$ near the two endpoints by integrating from a small fixed
+positive height.
+
+\textbf{Across the lower extensions.}
+Near either endpoint approached from $|x|>2$, $b^2$ is analytic in
+$x$, vanishes simply, and $b'=O(1/b)$. The left ratio $f_0/b$ is
+$A_0(x,b^2)$ near $-2$. The lower formulas for $F$ are therefore locally
+Lipschitz there and at $2$. For $D$ compare the lower formula with
+what would result from integrating the upper continuation in (8)
+down to zero. On the left the difference is
+\[
+                  -\int_0^b(F_s^+(x,s)-f_0/b)^2\,ds=O(b^5),
+\]
+since $f_0/b$ is the mean of $F_s^+$ on $[0,b]$. On the right the
+difference is $-\int_0^b(F_s^+(x,s))^2\,ds=O(b^3)$.
+In both cases after extracting the stated power of $b$ the coefficient
+is analytic in $x,b^2$, by the substitution $s=bt$. Thus $D$ is
+continuously differentiable at $\pm2$, with locally integrable second
+derivative $O(1+1/b)$ on the outer side. In particular there are no
+point masses in $D''$ there.
+
+Below $b$, let $l=f_0/b$ on the left and $l=0$ on the right. Then
+\[
+ P=-D+s l^2,\qquad Q_s=D',\qquad
+ Q(x,s)=Q^+(x,b)-(b-s)D'.
+\]
+Thus $P$ is locally Lipschitz. To check $Q_x$, differentiation gives
+\[
+ Q_x(x,s)=Q_x^+(x,b)+b'[Q_s]-(b-s)D'' .
+\]
+From the traces in Section 3,
+$[Q_s]=2F_x^+[F_s]+b'[F_s]^2$. Near $-2$ we have $[F_s]=O(b^2)$
+by the odd expansion, and near $2$ it is $O(b)$ by the even expansion.
+Hence $[Q_s]=O(b)$ at both ends. This proves boundedness of $Q_x$,
+so $Q$ too is locally Lipschitz. In particular $J$ is locally bounded
+near these endpoints. Away from them and $(p,0)$, local Lipschitz
+regularity of $F,P,Q$ follows immediately from the smooth formulas on
+the two sides and continuity across the curve.
+
+\textbf{The point $(p,0)$.}
+For $\delta=|x-p|+s$ small we have
+\[
+        |\nabla_{x,s}^k F|\le C\delta^{1/2-k}\qquad(0\le k\le3)
+\]
+since $U$ has a square-root expansion at $p$, while $Y$ is smooth
+and $Y_s(p,0)>0$. Integrating products of these bounds in (8) gives
+\[
+ \begin{aligned}
+ |P|+|Q|&=O(1+|\log\delta|),\\
+ |P_x|+|Q_x|+|J|&=O(\delta^{-1}),\qquad |P_{xx}|=O(\delta^{-2}).
+ \end{aligned}
+\]
+For example $\partial_x^j(F_s^2)=O(\delta^{-1-j})$ for $0\le j\le2$;
+the integrand for $Q$ is $O(\delta^{-1})$ and its $x$ derivative is
+$O(\delta^{-2})$. At $s=0$ these yield the bounds for $D,D'$ in (12)
+and $D''=O(|x-p|^{-2})$ off $p$, so $dD''$ is locally integrable as a
+product. For $h=G$ one has $\delta$ comparable to $|z-p|$ near $p$,
+since $G$ is comparable to $|y|$ there. Thus $J(x,G)$ is locally
+integrable. For $h=g$ the projected gap keeps $\delta$ away from zero.
+
+\textbf{Evaluation at large $|z|$.}
+For $|x|$ large we have $b=\log|x|+O(|x|^{-2})$ and
+$f_0=\log|x|-\log a+O(|x|^{-1})$ with their differentiated expansions.
+The lower formula gives $D=b l^2-P(x,b)$, so $D'=O(1/|x|)$ and
+$D''=O(|x|^{-2})$ by (13) and the differentiated bounds preceding it.
+For $h=g,G$ and $|z|=R\to\infty$, $h-G=O(R^{-2})$. If $h<b$,
+then $b-h=O(R^{-2})$ since $G\ge b$, and $|x|$ is comparable to $R$.
+Here $l$ is bounded, so the formulas for $F,P,Q$ below $b$ give
+$F(x,h)=\log R-\log a+O(R^{-1})$,
+$P(x,h)=h+O(R^{-1})$ and $Q(x,h)=O(R^{-2})$. The same estimates hold
+above $b$ by (13) and the expansion of $F$. Moreover if $h<b$ then
+by (10)
+\[
+ 0\le J(x,h)\le J(x,b)+(b-h)D''(x)=O(R^{-3}).
+\]
+Above $b$ the bound follows directly from (13). This proves the
+asserted plane integrability of both remainders. Together with
+$\partial_R h=1/R+O(R^{-3})$, the estimates show the outer flux
+in (9) is $2\pi\log R+o(1)$ in both cases.
+
+\textbf{Distributional energy identity.}
+Away from the three points $-2,p,2$ in the $z$-plane, $g,G$ are
+locally Lipschitz, as are $F,P,Q$ on their relevant parameter ranges.
+The product rule for $P(x,h)\nabla h$ with $\Delta h$ a measure follows
+by testing $\Delta h$ against a smooth test function times $P(x,h)$,
+approximating that product by mollification uniformly and in
+$W^{1,2}$. The other terms of (9) use the ordinary almost-everywhere
+chain rule on the two smooth pieces. On $\{h=0\}$ the gradient of $h$
+vanishes almost everywhere there, and one uses just the tangential
+derivatives of the traces at zero. If $\{h=b(x)>0\}$ has positive area,
+then $\nabla h=(b',0)$ almost everywhere on it, since the gradient of a
+locally Lipschitz function vanishes almost everywhere on a level set.
+The composite derivatives there are the tangential ones from either
+side, and the same algebra gives (9) since $[J]=0$.
+This argument uses no derivative of $J$ across the curve.
+
+The three removed points contribute no additional terms. For $G$
+near $p$ the gradient is bounded off the slit and the flux across a
+circle of radius $\epsilon$ is $O(\epsilon(1+|\log\epsilon|))$.
+At $\pm2$ the primitives are bounded and
+$|\nabla G|=O(\epsilon^{-1/2})$ on such a circle off the slit, so the
+flux is $O(\sqrt\epsilon)$. For $g$ these fluxes are $O(\epsilon)$.
+These estimates also hold with radial cutoffs on annuli instead of
+circle integrals. The slit energies are locally integrable by the
+square-root expansions, and the measure terms are locally integrable
+by (2), or directly from the arcsine density and the gap at $p$.
+This justifies (9) and (12) on the full plane, and the same integration
+by parts for the three Dirichlet integrals in Section 4.
+
+\section{The polynomial and attainment of the bound}
+
+For $t>1$ avoiding the finitely many critical moduli of $f$, let
+$K_t=\{z:|f(z)|\le t\}$. The level $|f|=t$ is a compact regular
+real-analytic curve, hence a finite disjoint union of smooth Jordan
+curves. There is no bounded complementary component of $K_t$ by the
+maximum modulus principle. It follows that $K_t$ is a disjoint union
+of closed Jordan domains as in the lemma. Each contains a root of $f$
+by the minimum modulus principle, so there are at most $n$ domains.
+The Green function is $n^{-1}\log^+(|f|/t)$, with $\log^+$ set to zero
+at zero; by monicity $c(K_t)=t^{1/n}$.
+
+The lemma covers $K_t$ by at most $n$ closed disks with sum of radii
+at most $2t^{1/n}$. Take regular values $t\downarrow1$, discard disks
+not meeting $K_t$, and pad the lists to $n$ with disks of radius zero
+at the origin. The centers and radii stay bounded, so pass to a
+subsequence on which all converge. For each $z\in K_1$ the minimum
+of the $n$ numbers $|z-\text{center}|-\text{radius}$ remains nonpositive
+in the limit. Thus the limit disks cover $K_1$ and their radii sum
+to at most $2$. By the open mapping theorem $K_1$ has no isolated
+points. Removing the finitely many zero-radius disks therefore preserves
+coverage, since the union of the other disks is closed. This gives
+actual positive-radius disks, not merely an infimum of covering costs.
+\hfill$\square$
+
+\section*{References and context}
+
+[BLP] A. Baernstein II, R. S. Laugesen and I. E. Pritsker,
+\href{https://publish.illinois.edu/rlaugesen/files/2023/07/BaernsteinLaugesenPritsker4.pdf}{\emph{Moment inequalities for equilibrium measures in the plane}},
+Pure and Applied Mathematics Quarterly \textbf{7} (2011), 47--82.
+Our projected discrepancy and vertical rearrangement are from their
+method, particularly Section 5. We use the translate splitting there
+only at sufficiently small radii, proved in (4).
+
+[R] T. Ransford,
+\href{https://www.cambridge.org/core/books/potential-theory-in-the-complex-plane/FC129402A9C28985C0C554C4416DB4A5}{\emph{Potential Theory in the Complex Plane}},
+Cambridge University Press, 1995. Background on logarithmic capacity
+and Green functions.
+
+[D] C. Davis, \href{https://itsdavis.com/solved-conjectures/results/erdos-509-disk-covering/two-continua/}{\emph{A two-interval comparison for logarithmic capacity}},
+online research note, consulted December 2026. This partial result
+motivated the search for a comparison via equilibrium distributions.
+Its two-continuum inequality is not assumed here.
+
+\end{document}
