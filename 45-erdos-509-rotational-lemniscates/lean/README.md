@@ -1,4 +1,4 @@
-# Lean-verified proof of Erdős #509
+# Formal verification of Erdős #509
 
 [Theorem](Erdos509.lean#L56-L60) · [Finite cover](Erdos509.lean#L25-L27) · [Sharpness](Sharp.lean#L65) · [Build record](BUILD-AND-AXIOMS.txt#L345-L380) · [Mathematical proof](../verified-route.pdf) · [Review response](../REFEREE-RESPONSE.md)
 
@@ -33,7 +33,7 @@ The [toolchain](lean-toolchain) pins Lean 4.33.1. The [manifest](lake-manifest.j
 - `SKIP_CACHE=1 ./verify.sh` uses already-installed dependency objects. `MATHLIB_ROOT` can point to another Lake project with the same pins.
 - `REPLAY=1 ./verify.sh` additionally runs Lean’s bundled `leanchecker --fresh -v Sharp`. This replays `Sharp` and its transitive imports, including `Erdos509`, in a fresh kernel environment. It uses Lean’s kernel, not an independent proof assistant.
 
-The [clean source-only build](BUILD-AND-AXIOMS.txt) checked **115 modules** and **218 axiom reports**. Its opening lines record the Lean binary version, dependency commits and SHA-256 digest of the Lean sources. The [last section](BUILD-AND-AXIOMS.txt#L345-L380) prints the final theorem types, the two cover definitions and their axiom dependencies. `#print axioms` alone would not reveal an unproved hypothesis supplied as an argument, so inspect the types as well. The final theorems use only `propext`, `Classical.choice` and `Quot.sound`.
+The archived [clean source-only build](BUILD-AND-AXIOMS.txt) checked **115 modules** and **218 axiom reports**. Its opening lines record the Lean binary version, dependency commits and SHA-256 digest of the Lean sources. The [last section](BUILD-AND-AXIOMS.txt#L345-L380) prints the final theorem types, the two cover definitions and their axiom dependencies. `#print axioms` alone would not reveal an unproved hypothesis supplied as an argument, so inspect the types as well. The final theorems use only `propext`, `Classical.choice` and `Quot.sound`.
 
 ## Proof map
 
@@ -69,4 +69,4 @@ The [quadratic estimate](Quadratic.lean#L113) and [local Lipschitz bound](HLip.l
 
 ## Relation to the earlier proof
 
-[`Reduction.lean`](Reduction.lean) records a conditional implication from `PolynomialAnalysis` for the earlier manuscript. The verified proof takes the direct route above instead of assuming that package. In particular it replaces the auxiliary Green function of a cut piece and the singular one-dimensional cancellation argument. The [referee response](../REFEREE-RESPONSE.md) explains the changes point by point. The formal theorem concerns polynomial lemniscates; it does not assert a splitting theorem for arbitrary Jordan domains.
+[`Reduction.lean`](Reduction.lean) records a conditional implication from `PolynomialAnalysis` for the earlier manuscript. The verified proof takes the direct route above instead of assuming that package. In particular it replaces the auxiliary Green function of a cut piece and the singular one-dimensional cancellation argument. The [analytic review response](../REFEREE-RESPONSE.md) explains the changes point by point. The formal theorem concerns polynomial lemniscates; it does not assert a splitting theorem for arbitrary Jordan domains.

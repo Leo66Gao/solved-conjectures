@@ -1,8 +1,8 @@
-# Solved conjectures and mathematical results
+# Mathematical results and conjectures
 
-**Leo Gao** · AI-assisted research · Independent review and priority assessment pending
+**Leo Gao**
 
-Proofs, LaTeX manuscripts, and reproduction files. The scope column distinguishes complete answers to stated questions, partial results on broader problems, and standalone theorems.
+Research manuscripts, formal proofs and reproducible computations. The scope column distinguishes complete answers to stated questions, partial results on broader problems and standalone theorems. Each project records its verification status; a formal check does not imply external acceptance or priority.
 
 ## Highlights
 
@@ -14,7 +14,7 @@ Proofs, LaTeX manuscripts, and reproduction files. The scope column distinguishe
 
 ### Featured: Erdős Problem #509
 
-**Lean-verified proof and sharp constant.** For every monic complex polynomial of degree $n\ge 1$, the set where its modulus is at most $1$ can be covered by at most $n$ closed disks of positive radii with sum at most $2$. No smaller universal bound works. The clean build checked 115 modules and 218 axiom reports. The final theorems use only `propext`, `Classical.choice` and `Quot.sound`.
+**Disk covers of polynomial lemniscates, with a Lean-verified proof.** For every monic complex polynomial of degree $n\ge 1$, the set where its modulus is at most $1$ can be covered by at most $n$ closed disks of positive radii with sum at most $2$. No smaller universal bound works. The manuscript explains the analytic argument; the verification guide gives the pinned build and theorem statements.
 
 [Read the proof (PDF)](45-erdos-509-rotational-lemniscates/verified-route.pdf) · [Lean theorem](45-erdos-509-rotational-lemniscates/lean/Erdos509.lean#L56-L60) · [Finite cover](45-erdos-509-rotational-lemniscates/lean/Erdos509.lean#L25-L27) · [Sharpness](45-erdos-509-rotational-lemniscates/lean/Sharp.lean#L65) · [Verification](45-erdos-509-rotational-lemniscates/lean/README.md) · [Project overview](45-erdos-509-rotational-lemniscates/)
 
@@ -41,7 +41,7 @@ Proofs, LaTeX manuscripts, and reproduction files. The scope column distinguishe
 | **Bipartite self-permanent inequality** | Theorem | Proves strong self-permanent contraction for all complex correlation matrices with bipartite support, with equality characterized. No width restriction. | [Details](26-bipartite-self-permanents/) · [PDF](26-bipartite-self-permanents/paper.pdf) · [LaTeX](26-bipartite-self-permanents/paper.tex) |
 | **Random-to-below card shuffling** | Complete answer | Proves Grinberg–Lafrenière’s separation conjecture for every deck size and gives a Gumbel separation profile. | [Details](07-random-to-below-shuffle/) · [PDF](07-random-to-below-shuffle/paper.pdf) · [LaTeX](07-random-to-below-shuffle/paper.tex) |
 
-## Main Catalog
+## Main catalog
 
 | Result | Scope | Contribution | Files |
 | --- | --- | --- | --- |
@@ -76,7 +76,7 @@ Proofs, LaTeX manuscripts, and reproduction files. The scope column distinguishe
 | **Point-symmetry obstruction (Erdős #835)** | Partial | At the first open parameter, every hypothetical 17-coloring of the 16-subsets on 32 points has an intransitive point-symmetry group. Existence remains open. | [Proof](44-erdos-835-point-symmetry/) |
 | **Coprime adjacent divisors (Erdős #1100)** | Finite theorem | Exact maxima through seven prime factors, with smallest witnesses and all seven-prime maximizing orders. The asymptotic problem remains open. | [Proof and verifiers](41-erdos-1100-coprime-divisors/) |
 
-## Supporting Notes
+## Supporting notes
 
 | Result | Scope | Contribution | Files |
 | --- | --- | --- | --- |
@@ -95,3 +95,7 @@ Proofs, LaTeX manuscripts, and reproduction files. The scope column distinguishe
 - **Covering systems** — In the [certificate directory](06-covering-systems/), run `python proof_check.py`.
 - Individual project pages link to verification commands and source files where available.
 - **Integrity** — From the repository root, run `sha256sum -c SHA256SUMS.txt` or, on macOS, `shasum -a 256 -c SHA256SUMS.txt`.
+
+## AI assistance
+
+Leo Gao directed this research with AI assistance. Project-specific notes describe the tools and verification used where available. AI assistance, formal checking and independent mathematical review are distinct; the scope and review status of each result are stated on its project page.
