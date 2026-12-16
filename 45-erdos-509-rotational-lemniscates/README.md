@@ -10,7 +10,7 @@ For a monic polynomial $f$ of degree $n\ge 1$, the theorem gives a cover of the 
 
 The central lemma either encloses the set in its equilibrium-centroid disk of radius $2c(K)$ or separates it by a line into nonempty parts with $c(A)+c(B)\le c(K)$. Sections 1–5 give the potential-theoretic argument. Section 6 applies it directly to the closed unit level, including critical points on the boundary.
 
-**Lean scope.** The formalization proves the cover from explicit analytic hypotheses and checks individual calculations in the proof. Constructing those analytic data for all polynomial pieces remains outside the Lean proof. See the [theorem statements](lean/Comparison.lean) and [build log](lean/BUILD-AND-AXIOMS.txt).
+**Lean scope.** The [comparison constructor](lean/Construction.lean) uses explicit Green functions. The [formal reduction](lean/Reduction.lean) proves the cover assuming `PolynomialAnalysis` for whole polynomial lemniscates. The missing proofs concern the maximizing cut and star function, regularity of the remainder, and the planar energy formulas. See the [proof map](lean/README.md) and [Lean checks](lean/BUILD-AND-AXIOMS.txt).
 
 ## Earlier rotational-symmetry result
 

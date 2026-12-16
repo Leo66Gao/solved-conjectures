@@ -14,7 +14,7 @@ Proofs, LaTeX manuscripts, and reproduction files. The scope column distinguishe
 
 ### Featured: Erdős Problem #509
 
-**Disk covers by a capacity split.** Leo Gao’s AI-assisted manuscript gives a capacity argument for covering the unit lemniscate of any monic polynomial of degree $n\ge 1$ by at most $n$ closed disks with total radius at most $2$. Lean checks the deduction from explicit analytic hypotheses and several intermediate lemmas. The Green function construction and energy estimates are given in the paper.
+**Disk covers by a capacity split.** Leo Gao’s AI-assisted manuscript gives a capacity argument for covering the unit lemniscate of any monic polynomial of degree $n\ge 1$ by at most $n$ closed disks with total radius at most $2$. Lean proves the exact capacity of a polynomial lemniscate and constructs the polynomial and interval Green functions. The disk-cover theorem still depends on explicit analytic hypotheses.
 
 [Lean proof map](45-erdos-509-rotational-lemniscates/lean/) · [Review guide](45-erdos-509-rotational-lemniscates/REVIEW.md) · [Read the proof (PDF)](45-erdos-509-rotational-lemniscates/capacity-split.pdf) · [LaTeX source](45-erdos-509-rotational-lemniscates/capacity-split.tex) · [Project overview](45-erdos-509-rotational-lemniscates/)
 

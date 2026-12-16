@@ -1,6 +1,6 @@
 # Lean proof map for Erdős #509
 
-**Scope.** The four Lean files prove conditional reductions and individual lemmas. The main formal result is `Split509.erdos_509_of_comparisons`. Its hypothesis about the analytic data is open in this formalization. The manuscript supplies the argument for this hypothesis in Sections 1–5.
+The strongest result here is [`erdos_509_of_analysis`](Reduction.lean). **It requires a proof of `Split509.PolynomialAnalysis`, which is still open in this formalization.** The finite version gives at most the degree many disks. The proof below extends the formal work described in the manuscript.
 
 ## Reproduce the checks
 
@@ -12,32 +12,32 @@ With Elan, Git, Bash and an internet connection, run the following in this direc
 
 The project pins Lean 4.33.1 and Mathlib commit `0df444a360eaa60ab8c11dca51a86af692955474`. Lake fetches dependencies and the script requests cached objects for the imported modules. Use `SKIP_CACHE=1 ./verify.sh` if those objects are already installed. An existing Lake project with the same pins can be selected using `MATHLIB_ROOT`.
 
-The script compiles into a fresh temporary directory with warnings treated as errors. The [build log](BUILD-AND-AXIOMS.txt) records 23 axiom reports. All list only `propext`, `Classical.choice` and `Quot.sound`. An explicit theorem hypothesis does not appear in an axiom report. Inspect the types in [Comparison.lean](Comparison.lean) for the scope of the result.
+The script compiles 18 modules in a fresh directory with warnings treated as errors. The [collected module checks](BUILD-AND-AXIOMS.txt) include the types of the comparison constructor and final theorem and 70 axiom reports. Explicit hypotheses are visible in theorem types, independently of the axiom lists.
 
-## Main implication
+## From polynomial lemniscates to arbitrary pieces
 
-1. [Cover.lean](Cover.lean) defines `cap` by monic polynomial bounds. Using the polynomial itself gives `cap_level_le`. The open mapping theorem proves that each nonempty clopen piece maps onto the whole closed disk. This supplies both a root and two distinct points. The proof of `cover_piece` recurses on the number of distinct roots, uses a disjoint sum of index sets, and proves positivity of every radius.
-2. [Comparison.lean](Comparison.lean) gives a sufficient input for `Split`. The record `Comparison c a` corresponds to one side of the separating line. Its variables `d,e,f` stand for $d,d',d''$ and `D,E,H` for $D,D',D''$. The function `J` in the record is the **integral in the vertical variable of the difference** in (11). The field `slices` encodes (5), the mass and hinge representation from (10), and integrability. The field `energy` is the inequality obtained from the first equality of (12) and the reverse Dirichlet bound, before the cancellation.
-3. `Comparison.bound` applies Fubini, the one-dimensional cancellation and strict positivity of the logarithm above one. The two comparison radii in `Comparisons` include the original capacity scale, so the ratios in the logarithms are unchanged. `split_of_comparisons` adds the bounds. `finite_cover_of_comparisons` and `erdos_509_of_comparisons` give the finite cover and the summable-family version.
+1. [Lemniscate](Lemniscate.lean) defines the body by $|q|\le r^n$ and its Green function by the positive part of $n^{-1}\log|q|-\log r$ for monic $q$. Taking the maximum before the logarithm handles roots. Lean proves continuity, harmonicity off the body, the circle submean inequality and normalization at infinity.
+2. [ExactCapacity](ExactCapacity.lean) proves `cap_body` for the monic-polynomial definition of capacity in [Cover](Cover.lean). A test polynomial bounded on the body bounds the resultant with $q-w$ on $|w|=r^n$. Evaluating a reflected product at zero gives the reverse capacity inequality.
+3. [Enclosure](Enclosure.lean) projects the roots of enclosing polynomials to the closed convex hull of a compact piece. Each side of a separated partition of the enclosing body contains a root. Consequently both sides meet the original piece.
+4. [Transfer](Transfer.lean) proves that each clopen piece is determined by the roots it contains. Finitely many partitions and closedness of the disk alternative let the enclosing radius decrease to the actual capacity. Thus the analytic step is only needed for **whole polynomial lemniscates**.
+5. [Reduction](Reduction.lean) pulls back the polynomial under a similarity. It proves separation of the two closed convex hulls using the gap, derives nonemptiness using exact capacity and combines both bounds. [Cover](Cover.lean) then recurses on the number of distinct roots.
 
-The precise missing theorem has type
+## Constructing the comparison
 
-```lean
-∀ f : ℂ[X], f.Monic → f.natDegree ≠ 0 → Split509.Comparisons f
-```
+[Slit](Slit.lean) constructs the interval Green function and proves its mean identity. [Transplant](Transplant.lean) proves $F(x,G(x,y))=U(x,y)$ and vanishing of the trial function on the left piece.
 
-This requires the geometric split for each piece outside the disk alternative, construction of the two systems of comparison data, and proofs of all their fields. The files do not construct logarithmic equilibrium measures or Green functions, establish their connection to the Chebyshev definition, or prove the planar energy identity and limiting estimates for those functions.
+[Vertical](Vertical.lean) defines the actual integral $W$ and supremum $W^*$. Under `StarInput` it proves the gap and (5). [Stretch](Stretch.lean) and [Rearrangement](Rearrangement.lean) separately prove the paired estimate at each angle given a compact trial set containing a short interval. They cut at an interior point and translate the two halves in opposite directions. The signed difference remains inside the integral.
 
-## Individual checks
+[Remainder](Remainder.lean) defines $P,Q,D,J$ and constructs the measure in (10) as a density plus a Dirac mass. Under `RegularSlice` it proves the total mass and hinge representation, including the jump. [Energy](Energy.lean) integrates the square inequality and passes to the limit under `Planar`.
 
-| Manuscript | Lean result | Input that remains mathematical |
-| --- | --- | --- |
-| §§2.1–2.2 | [Analysis](Analysis.lean) `translate_gain`, [Star](Star.lean) `paired_submean` | Choose a minimizing set containing an interval. Supply integrability, the pointwise circle comparison and the rearrangement bound at each angle. |
-| §2.3 | [Star](Star.lean) `barrier_average`, `no_contact`, `rectangle`, `excludes_zero` | Supply continuity, local submean, boundary estimates and the trial interval from a hypothetical zero. Coordinates are translated horizontally. |
-| §§3.1–3.2 | [Analysis](Analysis.lean) `energy_square`, `upper_density`, `match_J`, `jump_Js` | Derive the harmonicity and one-sided derivative relations for the specified functions. |
-| §3.3 | `jump_integral`, `remainder_below`, `remainder_above` | Supply the derivative traces, integrability and tail limits. The jump integral also gives the mass by using the derivative of the remainder as primitive. |
-| §§4–5 | `vertical_bound`, `flux_zero`, `finite_ftc`, `cancellation`, `capacity_bound` | Supply the actual derivative bounds, finite exceptional set, continuity, decay and energy comparison. |
+[Construction](Construction.lean) builds the actual [Comparison](Comparison.lean) from these functions. The cancellation in [Analysis](Analysis.lean) then yields the one-sided bound. [Audit](Audit.lean) prints the dependency reports.
 
-The auxiliary theorems record independent checks. The final reduction calls `vertical_bound`, `cancellation` and `capacity_bound` directly. It accepts the remaining analytic properties as fields.
+## What remains to prove
+
+For every monic nonconstant polynomial and positive scale outside the disk alternative, `PolynomialAnalysis` asks for a common origin, orientation and cut with the following properties in both orientations.
+
+- [StarInput](Vertical.lean) requires a positive maximum, vertical integrability, local submean, continuity and boundary decay. The angle estimate, circle inequalities and [paired Fubini lemma](Star.lean) still have to be combined for an attaining set with a short interval and a justified integrable majorant.
+- [Regularity](Construction.lean) requires the one-sided calculus of the explicit remainder, its sign and decay conditions, the slope identity, the integrability estimates and continuous traces of the cancellation term.
+- [Planar](Energy.lean) requires the finite-disk balance with vanishing flux error, the slit energy asymptotic and an auxiliary field with the two required energy asymptotics for a positive-capacity side. The Green function of an individual cut piece has yet to be constructed.
 
 The disk-cover structure adapts the [Formal Conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/ea8e3e198ded6fc73efb7f5653b74b28ac4ae1a8/FormalConjectures/ErdosProblems/509.lean) to the complex plane. The local project uses its own namespace. See [the source license](LICENSE-FormalConjectures).

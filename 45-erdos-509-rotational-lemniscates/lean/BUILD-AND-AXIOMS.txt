@@ -27,3 +27,69 @@ Checking Comparison
 'Split509.split_of_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Split509.finite_cover_of_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Split509.erdos_509_of_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Lemniscate
+Checking ExactCapacity
+Checking Enclosure
+Checking Transfer
+Checking Slit
+Checking Transplant
+Checking Vertical
+Checking Stretch
+Checking Rearrangement
+Checking Remainder
+Checking Energy
+Checking Construction
+Checking Reduction
+Checking Audit
+Split509.fromGreen {q : Polynomial ℂ} {r p c : ℝ} (hn : q.natDegree ≠ 0) (hr : 0 < r) (hp : -2 < p) (hc : 0 < c)
+  (hs : StarInput (profile q r) p) (ht : Regularity (profile q r) p) (he : Planar (profile q r) p r c) :
+  Comparison c (r * ratio p)
+Split509.erdos_509_of_analysis (H : PolynomialAnalysis) (f : Polynomial ℂ) :
+  f.Monic → f.natDegree ≠ 0 → ∃ ι, Nonempty (BoundedDiscCover {z | ‖Polynomial.eval z f‖ ≤ 1} 2 ι)
+'Split509.body_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.green_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.green_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.green_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.green_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.green_submean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.green_infinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.norm_resultant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.resultant_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.cap_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.cap_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.project_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.side_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.cut_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.finite_pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.alternative_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.erdos_509_of_body_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.slit_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.slit_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.slit_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.slit_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.U_is_slit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.transplant_slit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.trial_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.star_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.star_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.hinge_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.hinge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.stretch_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.stretch_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.angle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.RegularSlice.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.RegularSlice.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.RegularSlice.representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.exhaust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.square_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Planar.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.slice_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.fromGreen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.side_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.strict_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.split_of_analysis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.finite_cover_of_analysis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.erdos_509_of_analysis' depends on axioms: [propext, Classical.choice, Quot.sound]

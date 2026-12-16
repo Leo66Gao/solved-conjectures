@@ -12,7 +12,7 @@ echo "Mathlib $pin"
 tmp=$(mktemp -d)
 trap 'rm -rf -- "$tmp"' EXIT
 export LEAN_PATH="$tmp:$(lake env printenv LEAN_PATH)"
-for mod in Analysis Star Cover Comparison; do
+for mod in Analysis Star Cover Comparison Lemniscate ExactCapacity Enclosure Transfer Slit Transplant Vertical Stretch Rearrangement Remainder Energy Construction Reduction Audit; do
   echo "Checking $mod"
   lean -DwarningAsError=true -R "$src" -o "$tmp/$mod.olean" "$src/$mod.lean" | tee "$tmp/$mod.txt"
   if grep -q 'sorryAx' "$tmp/$mod.txt"; then exit 1; fi
