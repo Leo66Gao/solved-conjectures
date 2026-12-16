@@ -1,21 +1,42 @@
-# Erdős #509 — Disk covers of polynomial lemniscates
+# Erdős #509: Disk covers of polynomial lemniscates
 
-**Leo Gao** · AI-assisted research
+**Leo Gao** · AI-assisted research · **Lean-verified proof**
 
-[Revised manuscript](capacity-split.pdf) · [LaTeX source](capacity-split.tex) · [Review guide](REVIEW.md) · [Lean proof map](lean/README.md) · [Problem statement](https://www.erdosproblems.com/509)
+[Read the proof (PDF)](verified-route.pdf) · [LaTeX source](verified-route.tex) · [Lean theorem](lean/Erdos509.lean#L56-L60) · [Reproduce the check](lean/README.md) · [Problem statement](https://www.erdosproblems.com/509)
 
-## Disk covers by a capacity split
+## The result
 
-For a monic polynomial $f$ of degree $n\ge 1$, the theorem gives a cover of the closed unit lemniscate $\{z:|f(z)|\le 1\}$ by at most $n$ closed disks of positive radii whose sum is at most $2$. The proof counts distinct roots, so repeated roots can reduce the number of disks.
+For every monic complex polynomial $f$ of degree $n\ge 1$, the closed lemniscate
 
-The central lemma either encloses the set in its equilibrium-centroid disk of radius $2c(K)$ or separates it by a line into nonempty parts with $c(A)+c(B)\le c(K)$. Sections 1–5 give the potential-theoretic argument. Section 6 applies it directly to the closed unit level, including critical points on the boundary.
+$$
+K_f=\{z\in\mathbb C:|f(z)|\le 1\}
+$$
 
-**Lean scope.** The [comparison constructor](lean/Construction.lean) uses explicit Green functions. The [formal reduction](lean/Reduction.lean) proves the cover assuming `PolynomialAnalysis` for whole polynomial lemniscates. The missing proofs concern the maximizing cut and star function, regularity of the remainder, and the planar energy formulas. See the [proof map](lean/README.md) and [Lean checks](lean/BUILD-AND-AXIOMS.txt).
+can be covered by **at most $n$ closed disks** with positive radii whose sum is **at most $2$**. The cover exists at that budget, not just at $2+\varepsilon$. There is no assumption on connectivity, root multiplicity or critical points on the boundary.
 
-## Earlier rotational-symmetry result
+The constant is sharp: for every $b<2$, some such polynomial admits no cover of total radius at most $b$, even if the family of disks is allowed to be infinite with summable radii.
 
-**Leo Gao** · AI-assisted research
+| Statement | Lean declaration |
+| --- | --- |
+| The finite cover, including the disk count | [`Split509.erdos_509_finite`](lean/Erdos509.lean#L25-L27) |
+| The [Formal Conjectures formulation](https://github.com/google-deepmind/formal-conjectures/blob/ea8e3e198ded6fc73efb7f5653b74b28ac4ae1a8/FormalConjectures/ErdosProblems/509.lean#L77-L80) | [`Erdos509.erdos_509`](lean/Erdos509.lean#L56-L60) |
+| Optimality of the universal constant | [`Erdos509.erdos_509_sharp`](lean/Sharp.lean#L65) |
 
-A sharp disk-content inequality for power-map inverse images proves [Erdős #509](https://www.erdosproblems.com/latex/509) when the polynomial lemniscate has rotational symmetry of order at least three. Its sharpness construction concerns the disk-content inequality.
+## How the proof works
 
-[Manuscript](power-pullbacks.pdf) · [Proof with context and sources](proof.md). Run `python3 check.py` and `python3 partition-check.py` to reproduce the finite diagnostics.
+Start with capacity $1$ as a budget. For every monic polynomial $q$ of degree $m\ge 1$ and every $r>0$, the whole set $\{z:|q(z)|\le r^m\}$ either fits inside a disk of radius $2r$ or splits into two nonempty compact sets. In the split case the sets have disjoint closed convex hulls and their capacities add to at most $r$. The key estimate compares the energy of a transplanted potential with the energy of an interval model. Testing against finitely many logarithmic fields turns that comparison into the capacity bound on each side.
+
+To transfer this alternative to a piece, enclose it in polynomial lemniscates with budgets approaching its capacity from above. Only finitely many partitions can occur, and the disk alternative is closed under this limit. Each split divides the distinct roots between its two children, so the process terminates with at most $n$ disks and never overspends the budget. For sharpness, a scaled Chebyshev family gives lemniscates containing real intervals of length arbitrarily close to $4$.
+
+## Verification
+
+A clean rebuild with Lean 4.33.1 checked **115 modules** and **218 axiom reports**. The cover and sharpness theorems use only `propext`, `Classical.choice` and `Quot.sound`. Their statements contain no additional analytic hypotheses.
+
+[Proof map and commands](lean/README.md) · [Build log, theorem types and axiom reports](lean/BUILD-AND-AXIOMS.txt) · [Response to the four analytic questions](REFEREE-RESPONSE.md) · [Submission summary](SUBMISSION.md)
+
+Lean verification applies to the formal statements above. It does not imply peer review, acceptance by a problem curator or a priority determination.
+
+## Earlier work
+
+- [Earlier capacity-split manuscript](capacity-split.pdf) ([source](capacity-split.tex), [historical review guide](REVIEW.md)). Its Lean appendix describes the earlier conditional reduction. The [verified proof](verified-route.pdf) takes a different route through the energy estimate; it does not assert every generalization in that manuscript.
+- [Rotationally symmetric case](power-pullbacks.pdf) ([proof and sources](proof.md)). This earlier result proves a sharp power-map inequality. Its finite diagnostics can be reproduced with `python3 check.py` and `python3 partition-check.py`; neither script is used by the Lean proof.

@@ -1,5 +1,14 @@
-Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
-Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+plausible b7eb3304aeae834b12dda98993a37f6a41f6f0bb
+LeanSearchClient 5f4d51b81cbd3f6b32b156bfad9056621a040404
+importGraph 16f02aa7642864af59f1ff0e384a015994db9118
+proofwidgets 4be2e3d5087eeb272cf5a8853b8f9dd025ef5957
+aesop 3448c0bcc5ce01b2d1546e483ec3620e32df3d0e
+Qq 92c15be17b7caf78c2ad767ec40f89052d908d81
+batteries 4488d40d070b9700d4d5a6aa342f0d40c31b2a2d
+Cli 6130a47896ce867c6a4a55373441e59e565bad0f
+Source SHA256 (sorted filename, NUL, contents, NUL): 6fc70416e778f3ebbb653942db46be0fa326398ff27ffaeaa000458c7c3a5ebe
 Checking Analysis
 'Split509.energy_square' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Split509.translate_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -13,24 +22,31 @@ Checking Analysis
 'Split509.vertical_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Split509.flux_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Split509.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Cover
+'Split509.finite_cover_of_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.erdos_509_of_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Lemniscate
+Checking ExactCapacity
+Checking Enclosure
+Checking Fekete
+'Split509.clipped_submean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.normalized_greedy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.cap_from_circleEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Radial
+'Split509.radial_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Annular
+'Split509.ann_pair_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Comparison
+'Split509.Comparison.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.split_of_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.finite_cover_of_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.erdos_509_of_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
 Checking Star
 'Split509.paired_submean' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Split509.excludes_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Split509.barrier_average' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Split509.no_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Split509.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
-Checking Cover
-'Split509.finite_cover_of_split' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Split509.erdos_509_of_split' depends on axioms: [propext, Classical.choice, Quot.sound]
-Checking Comparison
-'Split509.Comparison.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Split509.split_of_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Split509.finite_cover_of_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Split509.erdos_509_of_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
-Checking Lemniscate
-Checking ExactCapacity
-Checking Enclosure
-Checking Transfer
 Checking Slit
 Checking Transplant
 Checking Vertical
@@ -39,6 +55,7 @@ Checking Rearrangement
 Checking Remainder
 Checking Energy
 Checking Construction
+Checking Transfer
 Checking Reduction
 Checking Audit
 Split509.fromGreen {q : Polynomial ℂ} {r p c : ℝ} (hn : q.natDegree ≠ 0) (hr : 0 < r) (hp : -2 < p) (hc : 0 < c)
@@ -93,3 +110,271 @@ Split509.erdos_509_of_analysis (H : PolynomialAnalysis) (f : Polynomial ℂ) :
 'Split509.split_of_analysis' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Split509.finite_cover_of_analysis' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Split509.erdos_509_of_analysis' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Gram
+'Split509.finite_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Variational
+'Split509.cap_upper_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TrialInfinity
+'Split509.trial_lower_at_infinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Bridge
+'Split509.trial_side_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Joukowski
+'Split509.ref_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SlitFlux
+'Split509.slit_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Sections
+'Split509.sample_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.threshold_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking StarOptimal
+'Split509.star_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking StarEnvelope
+'Split509.star_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Centered
+'Split509.pulled_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Balanced.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking StarTail
+'Split509.Balanced.W_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Balanced.star_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking StarMean
+'Split509.drift_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Balanced.star_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Projected
+'Split509.Balanced.boundary_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Chord
+'Split509.Balanced.W_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Normalized
+'Split509.normalized_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ConvexLine
+'Split509.Balanced.convex_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WeakGreen
+'Split509.Weak.ed_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WeakHarmonic
+'Split509.Weak.weak_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WeakGraph
+'Split509.Weak.ed_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Weak.dxds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ConvexPlane
+'Split509.Balanced.convex_comp_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FluxVertical
+'Split509.Weak.remove_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Weak.diff_slice_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Weak.diff_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Weak.diff_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Weak.diff_fubini' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RegUpper
+'Split509.F_upper_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RegIntegral
+'Split509.Chart.integral_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WeakBalance
+'Split509.Weak.local_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WeakPrimitive
+'Split509.Weak.dx_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FluxPrimitive
+'Split509.Weak.prim_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Weak.prim_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Weak.prim_prim_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Weak.diff_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Quadratic
+'Split509.Balanced.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking HQuad
+'Split509.Balanced.H_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WeakMask
+'Split509.Weak.mask_twice_lim' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking HDuality
+'Split509.Balanced.H_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LocalTransfer
+'Split509.local_side_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LocalTrial
+'Split509.trial_local_from_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RegLower
+'Split509.F_lower_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.U_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LocalEnergy
+'Split509.Balanced.trial_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Balanced.green_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.slit_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WeakEnergy
+'Split509.Weak.Energy.pull_lim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Weak.green_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Weak.slit_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WeakTensor
+'Split509.Weak.TensorTest.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WeakCurl
+'Split509.Weak.TensorTest.curl_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WeakDuality
+'Split509.Weak.TensorTest.duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WeakParity
+'Split509.Weak.even_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WeakConvolution
+'Split509.Weak.smear_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Weak.smear_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WeakKernel
+'Split509.Weak.smear_lim' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WeakExhaust
+Checking Curtain
+'Split509.Weak.Curtain.strip_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Weak.Curtain.window_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CurtainJet
+'Split509.Weak.Curtain.box_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Weak.Curtain.jet_sub_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CurtainWall
+'Split509.Weak.Curtain.wall_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Weak.Curtain.wall_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CurtainExhaust
+'Split509.Weak.exists_exhaust' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RefEnergy
+'Split509.ref_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.ref_energy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.local_energy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking DiskAssembly
+'Split509.split_of_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Split509.finite_cover_of_energy (H : EnergyComparison) (q : ℂ[X]) (hm : q.Monic) (hn : q.natDegree ≠ 0) :
+  Cover (level q) 2 q.natDegree
+Split509.erdos_509_of_energy (H : EnergyComparison) (f : ℂ[X]) :
+  f.Monic → f.natDegree ≠ 0 → ∃ ι, Nonempty (BoundedDiscCover {z | ‖eval z f‖ ≤ 1} 2 ι)
+'Split509.erdos_509_of_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FluxBoxes
+'Split509.Weak.error_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking GreenGrad
+'Split509.Balanced.green_grad' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RegDensity
+'Split509.Chart.upper_PDE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.F_upper_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RegCrease
+'Split509.Chart.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Chart.singular_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Chart.low_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RegTail
+'Split509.Chart.high_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FluxSlit
+'Split509.Flux.ref_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Flux.pr_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FluxAxis
+'Split509.Flux.off_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Flux.axis_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FluxLower
+'Split509.Flux.lower_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FluxUpper
+'Split509.Flux.energy_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Balanced.energy_diff_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FluxLimit
+'Split509.Flux.re_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Flux.ref_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Weak.physical_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FluxExhaust
+'Split509.Weak.energy_of_exhaust' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FluxKernel
+'Split509.Flux.horizontal_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FluxLip
+'Split509.Balanced.H_tail_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FluxRadius
+'Split509.Balanced.H_tail_lip2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking GapStripe
+'Split509.G_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Balanced.gap_stripe' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WLip
+'Split509.Balanced.W_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking HLip
+'Split509.Balanced.H_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking HTail
+'Split509.Balanced.W_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Balanced.H_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking HBounds
+'Split509.Balanced.H_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Balanced.H_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RegCoeff
+Checking RegBound
+'Split509.Chart.coeff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WeakRaw
+'Split509.Weak.cutRaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WeakAdjoint
+'Split509.Weak.Raw.adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WeakWindow
+'Split509.Weak.Kernel.weight_ders' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FluxPhi
+'Split509.Weak.side_Phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Weak.top_Phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RegPole
+'Split509.Chart.slit_deriv_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Chart.coeff_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RegFlux
+'Split509.Chart.flux_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Chart.normal_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RegMoving
+'Split509.Chart.grid_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RegBottom
+'Split509.Chart.bottom_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Chart.bottom_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RegGrid
+'Split509.Chart.grid_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Chart.scaled_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RegPositive
+'Split509.Chart.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RegLeft
+'Split509.Chart.low_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Chart.lower_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RegLayers
+'Split509.Chart.side_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Chart.top_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FluxPull
+'Split509.Weak.trial_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Weak.ref_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking GraphContinuity
+'Split509.Weak.cut_cont_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Weak.Energy.smear_graph_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking GraphDominated
+'Split509.Weak.Energy.smear_graph_lim' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking GraphLimit
+'Split509.Weak.graph_limit_of_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking GraphPull
+'Split509.Weak.graph_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WeakMollifier
+'Split509.Weak.kernel_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WeakError
+'Split509.Weak.Exhaust.graph_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RegError
+'Split509.Weak.side_err' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Weak.top_err' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WeakTiny
+'Split509.Weak.tiny_Phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.Weak.tiny_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WeakTinyError
+'Split509.Weak.tiny_err' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WeakConclusion
+'Split509.Balanced.energy_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Erdos509
+Split509.energyComparison_verified : Split509.EnergyComparison
+Split509.bodySplit_verified : Split509.BodySplit
+Split509.erdos_509_finite (f : ℂ[X]) (hm : f.Monic) (hn : f.natDegree ≠ 0) :
+  Split509.Cover (Split509.level f) 2 f.natDegree
+Split509.erdos_509 (f : ℂ[X]) :
+  f.Monic → f.natDegree ≠ 0 → ∃ ι, Nonempty (Split509.BoundedDiscCover {z | ‖eval z f‖ ≤ 1} 2 ι)
+Erdos509.erdos_509 (f : ℂ[X]) :
+  f.Monic → f.natDegree ≠ 0 → ∃ ι, Nonempty (Erdos509.BoundedDiscCover {z | ‖eval z f‖ ≤ 1} 2 ι)
+def Split509.Cover : Set ℂ → ℝ → ℕ → Prop :=
+fun S r n => ∃ ι x C R, Fintype.card ι ≤ n ∧ (∀ (i : ι), 0 < R i) ∧ ∑ i, R i ≤ r ∧ ∀ z ∈ S, ∃ i, dist z (C i) ≤ R i
+structure Erdos509.BoundedDiscCover.{u, v} {M : Type u} [MetricSpace M] (S : Set M) (r : ℝ) (ι : Type v) :
+  Type (max u v)
+number of parameters: 5
+fields:
+  Erdos509.BoundedDiscCover.C : ι → M
+  Erdos509.BoundedDiscCover.R : ι → ℝ
+  Erdos509.BoundedDiscCover.h_cover : S ⊆ ⋃ i, Metric.closedBall (self.C i) (self.R i)
+  Erdos509.BoundedDiscCover.h_summable : Summable fun i => self.R i
+  Erdos509.BoundedDiscCover.h_bdd : ∑' (i : ι), self.R i ≤ r
+  Erdos509.BoundedDiscCover.h_pos : ∀ (i : ι), 0 < self.R i
+constructor:
+  Erdos509.BoundedDiscCover.mk.{u, v} {M : Type u} [MetricSpace M] {S : Set M} {r : ℝ} {ι : Type v} (C : ι → M)
+    (R : ι → ℝ) (h_cover : S ⊆ ⋃ i, Metric.closedBall (C i) (R i)) (h_summable : Summable fun i => R i)
+    (h_bdd : ∑' (i : ι), R i ≤ r) (h_pos : ∀ (i : ι), 0 < R i) : Erdos509.BoundedDiscCover S r ι
+'Split509.energyComparison_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.bodySplit_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.erdos_509_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.erdos_509' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.ofComplexCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.erdos_509' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Sharp
+Erdos509.erdos_509_sharp (b : ℝ) :
+  b < 2 → ∃ f, f.Monic ∧ f.natDegree ≠ 0 ∧ ¬∃ ι, Nonempty (BoundedDiscCover {z | ‖eval z f‖ ≤ 1} b ι)
+'Erdos509.erdos_509_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 115 modules, 218 axiom reports; final targets present.

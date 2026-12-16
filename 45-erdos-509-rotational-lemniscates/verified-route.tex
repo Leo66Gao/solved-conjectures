@@ -1,0 +1,516 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{xcolor,fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Erdős 509: Disk covers of polynomial lemniscates},
+ pdfauthor={Leo Gao (AI-assisted research)}}
+\definecolor{ink}{HTML}{153D50}
+\definecolor{rulecol}{HTML}{437585}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\capc}{\mathfrak c}
+\newcommand{\D}{\mathcal D}
+\newcommand{\act}{\mathcal A}
+\newcommand{\pull}{\mathcal P}
+\newcommand{\curl}{\mathcal C}
+\newcommand{\av}{\mathop{\rm av}}
+\newcommand{\arcosh}{\operatorname{arcosh}}
+\newcommand{\arsinh}{\operatorname{arsinh}}
+\newcommand{\lean}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\parthead}[2]{\par\noindent{\color{rulecol}\sffamily\small\bfseries #1}\par
+{\color{ink}\sffamily\Large\bfseries #2}\par\medskip}
+\newcommand{\links}[1]{\par\vfill{\color{rulecol}\hrule}\vspace{4pt}{\small\raggedright\color{ink}\sffamily
+\textbf{Lean correspondence.} #1\par}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.45em plus 0.1em minus 0.1em}
+\setlength{\emergencystretch}{1.2em}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}\sffamily ERD\H OS 509 \quad / \quad POLYNOMIAL LEMNISCATES}
+\fancyhead[R]{\small\color{ink}\sffamily LEAN-VERIFIED PROOF \quad \thepage}
+\renewcommand{\headrulewidth}{0.2pt}
+\raggedbottom
+\begin{document}
+\parthead{01 \quad THE CLAIM}{Disk covers of polynomial lemniscates}
+{\sffamily Leo Gao \quad / \quad AI-assisted research \quad / \quad Lean-verified proof}
+
+\textbf{Theorem.} If $f\in\C[z]$ is monic of degree $n\ge1$, the set
+$K_f=\{z:|f(z)|\le1\}$ has a cover by at most $n$ closed disks of positive
+radii whose sum is at most $2$. No smaller uniform bound works, even when
+arbitrary summable families of positive radii are allowed.
+
+This is a proof of \href{https://www.erdosproblems.com/509}{Erd\H{o}s problem 509}.
+The Lean theorems cited below concern polynomial lemniscates; the broader
+Jordan-domain discussion in the earlier manuscript is separate.
+Two choices distinguish this route: we prove a weak
+second-derivative inequality for the graph of a transplanted potential,
+and we bound capacity by testing against finitely many annular fields.
+Neither step requires smooth boundaries for pieces cut from $K_f$.
+
+\textbf{The quantity to split.} For compact $E\subset\C$ put
+\[
+  \capc(E)=\inf\{r\ge0:E\subset K(q,r),\ q\text{ monic},\ m=\deg q>0\},
+  \qquad K(q,r)=\{z:|q(z)|\le r^m\}.
+\]
+Thus $\capc$ is monotone and $\capc(K_f)\le1$. In fact $\capc(K(q,r))=r$
+for $r>0$. If a monic $P$ of degree $d>0$ has modulus at most $b^d$ on
+$K(q,r)$, multiply its values on the $m$ roots of $q(z)=w$, with multiplicity.
+Up to sign the product equals $\prod_{P(\alpha)=0}(w-q(\alpha))$, monic
+of degree $d$ in $w$, and is bounded by $b^{md}$ on $|w|=r^m$. The
+leading coefficient bound gives $r^{md}\le b^{md}$.
+
+We will show that $K(q,r)$ lies in a disk of radius $2r$, or splits into
+two nonempty compact sets with disjoint closed convex hulls and total
+$\capc$ at most $r$. The last page transfers this alternative to the pieces
+needed for induction.
+
+\textbf{Normalization.} Let $o$ be the average of the roots of $q$ and
+choose $|w|=r$. If the disk about $o$ fails, choose the argument of $w$ so
+a point of the body has real coordinate $>2$ in $z=(\zeta-o)/w$. Set
+\[
+ g(z)=\frac{1}{m}\log\max\{1,|q(o+wz)|/r^m\},\qquad
+ G(z)=\arcosh\frac{|z+2|+|z-2|}{4}.
+\]
+Both functions are nonnegative, harmonic where positive and subharmonic
+everywhere. Their zero sets are the normalized body and the slit $[-2,2]$.
+Both equal $\log|z|+O(|z|^{-2})$ at infinity: the coefficient of degree
+$m-1$ vanishes after centering, and the slit is symmetric. Write $z=x+iy$
+and use either real or complex arguments for these functions.
+
+\links{\lean{Cover.lean}, \lean{ExactCapacity.lean} (\lean{cap_body}),
+\lean{Lemniscate.lean}, \lean{Slit.lean} and \lean{Centered.lean}.
+The two inputs of the split are assembled in \lean{DiskAssembly.lean}.}
+\clearpage
+\parthead{02 \quad THE CUT}{A maximum controls all clipped heights}
+Define the convergent difference
+$W(x)=\int_{\R}(g(x,y)-G(x,y))\,dy$. It is continuous and tends to zero
+at both ends. On $x>2$ it is convex: integrate the circle submean of $g$
+and the circle mean of $G$ along a vertical line, translating $y$ under
+the integral. This gives
+$W(x)\le\pi^{-1}\int_0^\pi W(x+t\cos\theta)\,d\theta$ for small $t$.
+Comparison with chords follows by adding a small strictly convex quadratic
+before taking a maximum. Consequently $W\ge0$ on this ray. The inequality
+is strict for some circle at a boundary point of the body with $x>2$:
+$g=0$ there but is positive on part of the circle, and the strict excess
+persists for nearby heights. Hence $W$ has a positive maximum $m_0=W(p)$.
+
+In fact $-2<p<2$. A maximum on $[2,\infty)$ forces a linear drop to its
+right by the chord bound and decay. The resulting loss in the circle
+average is at least a positive multiple of $t$. At $p=2$ only $|y|\le t$
+can violate the mean identity for $G$ and continuity at the tip bounds
+the integrated defect by $o(t)$; at $p>2$ it vanishes. Reflection excludes
+the opposite ray.
+
+For $h\ge0$ put
+\[
+ W^*(x,h)=W(x)+\int_{-h}^h G(x,y)\,dy-\min_{|E|=2h}\int_E g(x,y)\,dy .
+\]
+An optimizer for $h>0$ is a compact sublevel of $|q(o+w(x+iy))|$:
+its level sets are finite, so sublevel lengths vary continuously from zero
+to infinity. It contains a nondegenerate interval. The minimum equals
+$\sup_{u\ge0}(2hu-\int (u-g)_+\,dy)$, with $u$ bounded on compact
+parameter sets by testing $[-h,h]$. This proves continuity, including $h=0$.
+
+\textbf{Local submean.} Following the star-function argument of Baernstein,
+Laugesen and Pritsker, cut the optimizer at an interior point $a$. For
+$e=t\sin\theta$, $0\le\theta\le\pi$, take $t<h$ small enough that
+$[a-t,a+t]\subset E$. On $y\le a$ use the indicator of $E$ at $y+e$,
+on $y>a$ use it at $y-e$. Reversing $e$ gives the companion set. Their
+lengths are $2(h\pm e)$, and their indicators add to the sum of those of
+$E$ translated by $\pm e$. The same construction on $[-h,h]$ gives the
+two centered intervals. Testing the two stars at $(x+t\cos\theta,h\pm e)$,
+translating the complementary integrals and averaging gives the submean:
+$g$ enters off $E$ with positive sign, $G$ off $[-h,h]$ with negative sign
+where its whole circle is harmonic. All tails are integrated as differences.
+
+\links{\lean{Projected.lean}, \lean{Chord.lean}, \lean{Normalized.lean};
+\lean{StarOptimal.lean}, \lean{StarEnvelope.lean}, \lean{Stretch.lean},
+\lean{Rearrangement.lean} and \lean{StarMean.lean} (\lean{Balanced.star_mean}).}
+\clearpage
+\parthead{03 \quad GRAPH DUALITY}{From the star bound to a plane integral}
+On the distant sides and top of large rectangles $W^*\le m_0/2$: it is
+bounded above by $\int(\max(g,u)-\max(G,u))\,dy$ at $u=G(x,h)$.
+The integrand is bounded in absolute value by $C/(1+x^2+y^2)$ and vanishes
+on fixed compact sets for large $h$. On the bottom $W^*=W\le m_0$.
+Adding $\epsilon(h+2h^2-(x-x_0)^2)$ with small $\epsilon>0$ on a rectangle
+centered over $x_0$ rules out an interior maximum by the strict submean.
+Thus $W^*\le m_0$ and $W^*(p,h)\le m_0-\epsilon h$ for small $h>0$.
+If $g(p,y_0)=0$, testing $[y_0-h,y_0+h]$ contradicts this last bound.
+Growth and compactness now give $g\ge c>0$ throughout a stripe $|x-p|\le c$.
+
+For $s\ge0$, choose $2h=|\{y:g(x,y)\le s\}|$ in the star bound. Since
+$\int(s-G)_+\,dy\ge\int_{-h}^h(s-G)\,dy$, we obtain
+\begin{equation}
+ H(x,s):=\int_{\R}\big(\max(g(x,y),s)-\max(G(x,y),s)\big)\,dy-m_0\le0 .
+ \tag{1}
+\end{equation}
+This continuous bounded function is paired with tensors $T=(A,L,M)$.
+Write $\D=\R\times[0,\infty)$ and define
+\[
+ \pull_T(h)=A(x,h)+L(x,h)h_x+M(x,h)|\nabla h|^2,\qquad
+ \curl T=A_{ss}-L_{xs}+M_{xx}.
+\]
+For smooth compactly supported tensors, $A,M$ even and $L$ odd in $s$,
+\begin{equation}
+ \int_{\C}\big(\pull_T(g)-\pull_T(G)\big)\,dx\,dy
+      =\int_{\D}H\,\curl T\,dx\,ds. \tag{2}
+\end{equation}
+Indeed, set $P=\int_0^s L(x,t)\,dt$, $B=\int_0^s(s-t)M(x,t)\,dt$ and
+$R=A-P_x+B_{xx}$. Then $R_s(x,0)=0$ and $R_{ss}=\curl T$. For
+$h=g,G$ and a vertical cutoff $\eta=\eta(y)$ one has
+\[
+\begin{aligned}
+ \eta\big(\pull_T(h)-R(x,h)\big)-\eta''B(x,h)
+ &=\nabla(\eta B_s(x,h))\cdot\nabla h+\partial_x(\eta P(x,h))\\
+ &\quad-\partial_x(\eta B_x(x,h))-\partial_y(\eta' B(x,h)).
+\end{aligned}
+\]
+First take $L,M$ zero near $s=0$. The right side integrates to zero by
+harmonicity where $h>0$. Subtract the identities before removing $\eta$:
+$B$ is uniformly Lipschitz in $s$ and $g-G$ integrable on bounded $x$-strips.
+Remove the masks at zero by dominated convergence, using local finite
+energy and $\nabla h=0$ a.e.\ on $\{h=0\}$. Twice integrating $R_{ss}$
+recovers the difference of $R$ values by the clipped difference in (1).
+Parity and compact support give $\int_\D\curl T=0$, so $m_0$ drops out.
+\links{\lean{StarTail.lean}, \lean{Vertical.lean}, \lean{GapStripe.lean},
+\lean{WeakBalance.lean}, \lean{WeakMask.lean}, \lean{HDuality.lean} and
+\lean{WeakDuality.lean} (\lean{TensorTest.duality}).}
+\clearpage
+\parthead{04 \quad THE TRANSPLANT}{The chart and its singularities}
+For the left side take $a=(p+2)/4$ and let $U$ be the Green function
+of $[-2,p]$. For $s\ge b(x):=G(x,0)$ define the ellipse height
+$Y(x,s)=\tanh s\sqrt{4\cosh^2s-x^2}$. Put
+\[
+ U(z)=\arcosh\frac{|z+2|+|z-p|}{p+2},\qquad
+ F(x,s)=\begin{cases}
+ U(x+iY(x,s)),&s\ge b(x),\\
+ s\,U(x)/b(x),&0\le s<b(x),\ x<-2,\\
+ U(x),&0\le s<b(x),\ x>2.
+ \end{cases}
+\]
+The two traces agree on $s=b(x)$. Since $Y(x,G(x,y))=|y|$,
+$F(x,G)=U$. The trial $v=F(x,g)$ vanishes on the normalized left side
+of the body. The stripe from page 3 keeps its graph away from $(p,0)$.
+
+\textbf{Regular charts.} Each branch has a smooth local extension up to its
+closed region, except at $(p,0)$; these extensions need not have matching
+derivatives. On the upper branch, write
+\[
+ D=2\cosh s+x/\cosh s=|x+iY+2|,\qquad
+ d=\sqrt{(x-p)^2+Y^2}.
+\]
+The argument of $\arcosh$ is $(D+d)/(p+2)$. At $s=0$, $-2\le x<p$,
+\[
+ D+d-(p+2)=(\cosh s-1)(2-x/\cosh s)+\frac{Y^2}{d+p-x}.
+\]
+This is $s^2$ times a smooth positive factor near each such point, including
+$x=-2$. The identity $\arcosh(1+t^2)=2\arsinh(t/\sqrt2)$ for $t\ge0$
+removes the square root on the upper side. For the lower left branch use
+$u=-(x+2)/4$, $k=1/a$, $N(u)=\int_0^1(1+ut^2)^{-1/2}\,dt$.
+Then $U(x)/b(x)=\sqrt{k}\,N(ku)/N(u)$ extends smoothly through $u=0$.
+The right tip is regular because $p<2$. Gluing the locally Lipschitz
+pieces along equal traces proves that $v$ is locally Lipschitz.
+
+Set $\alpha=F_x$, $\beta=F_s$ on the respective branches and take
+$T=(\alpha^2,2\alpha\beta,\beta^2)$. Near $(p,0)$ write
+$\rho=\max(|x-p|,s)$. The upper chart has $Y\asymp s$ and bounded first
+derivatives. Differentiating the inverse of
+$z=(p-2)/2+a(\zeta+\zeta^{-1})$ gives
+$|\nabla U|^2=1/(|z+2||z-p|)$ off the slit. Thus
+$|A|+|L|+|M|=O(\rho^{-1})$ near this point, with the one-sided limits
+used at the bottom. Elsewhere the coefficients are locally bounded.
+\links{\lean{Transplant.lean}, \lean{RegUpper.lean}, \lean{RegLower.lean},
+\lean{RegBound.lean}, \lean{RegPole.lean} (\lean{Chart.coeff_pole}) and
+\lean{LocalTrial.lean}.}
+\clearpage
+\parthead{05 \quad THE SIGN}{The two creases both contribute positively}
+For nonnegative compactly supported $C^2$ tests $\phi$ vanishing near
+$(p,0)$ and satisfying $\phi_s(x,0)=0$, we need
+\begin{equation}
+ I_T(\phi):=\int_\D \act_T(\phi)\,dx\,ds\ \ge0,\qquad
+ \act_T(\phi)=A\phi_{ss}-L\phi_{xs}+M\phi_{xx}. \tag{3}
+\end{equation}
+In every smooth region $\curl T=2(F_{xs}^2-F_{xx}F_{ss})$. On the
+lower branches $F_{ss}=0$. Above the crease, differentiating
+$F(x,G)=U$ twice and taking the Laplacian gives
+\[
+ F_{xx}+2G_x F_{xs}+|\nabla G|^2F_{ss}=0,\qquad
+ \tfrac12\curl T=(F_{xs}+G_xF_{ss})^2+G_y^2 F_{ss}^2\ge0
+\]
+with $G$ derivatives evaluated at $(x,Y)$. The bulk sign alone is not
+enough, since $T$ can jump across $x=\pm 2\cosh s$.
+
+Put $w(s)=2\cosh s$, $x=u w(s)$ and $c=x\tanh s$. The flux
+\[
+\begin{aligned}
+ X&=\beta^2\phi_x+c\alpha^2\phi_s+
+ (2\alpha F_{ss}+c_s\alpha^2+2c\alpha F_{xs})\phi,\\
+ Z&=\alpha^2\phi_s-(2\alpha\beta+c\alpha^2)\phi_x-
+ (2\alpha(F_{xs}+cF_{xx})+c_x\alpha^2)\phi
+\end{aligned}
+\]
+satisfies $\partial_x X+\partial_s Z=\act_T(\phi)-(\curl T)\phi$
+on each chart. Multiplication by $w$ converts this divergence into
+$\partial_u(X-cZ)+\partial_s(wZ)$ in the new coordinates. At $s=0$,
+$Z=0$ a.e.: $c=c_x=0$ and either $\alpha=0$ on $x<p$ or
+$\beta=\partial_x\beta=0$ on $x>p$.
+
+Along $u=\pm1$ write $Q=F_{ss}+2cF_{xs}+c^2F_{xx}$. Because
+$c_s+cc_x=x$, the normal expression is
+\[
+ N=cZ-X=-(\beta+c\alpha)^2\phi_x-(2\alpha Q+x\alpha^2)\phi .
+\]
+Differentiating the common trace once and twice shows that $\beta+c\alpha$
+and $Q+x\alpha$ agree across the seam. For $s>0$ the upper trace has
+$Q_+=0$: there $G_y=0$ and $cG_x=1$, so use the upper equation by
+continuity. Hence
+$N_+-N_-=-x(\alpha_+-\alpha_-)^2\phi$.
+The left seam contributes $N_+-N_-$ and the right seam its negative.
+Both signs are nonnegative. Integration on the three fixed strips in $u$
+proves (3); the endpoint extensions on page 4 avoid a singular
+change of variables or any missing corner terms.
+\links{\lean{RegDensity.lean}, \lean{RegFlux.lean}, \lean{RegCrease.lean},
+\lean{RegMoving.lean}, \lean{RegGrid.lean}, \lean{RegBottom.lean} and
+\lean{RegPositive.lean} (\lean{Chart.positive}).}
+\clearpage
+\parthead{06 \quad ESTIMATES}{Uniform control at the pole and at infinity}
+The sign in (3) will be applied to a cutoff times a smoothing of $-H$.
+Here are the estimates needed to remove both operations. Constants may
+depend on the polynomial normalization and on $p$, but not on the
+smoothing radius.
+
+\textbf{The pole.} On $|x-p|\le t$ with $t$ small, $W(x)-m_0=O(t^2)$
+and the Lipschitz constant of $W$ is $O(t)$. To see this, integrate the
+circle comparison as on page 2. At central abscissae only $|y|\le r'$
+can contribute a negative defect for circles of radius $r'$; here the
+one-sided slit chart is smooth and $G=O(r')$. Thus the projected
+submean defect is $O((r')^2)$ and $W+C(x-p)^2$ is convex near $p$
+for sufficiently large $C$. Its supporting slope at $p$ must be zero
+by maximality of $W$. Chords to $p\pm2t$ give the claimed Lipschitz
+bound. In the box $\rho\le t$ the stripe gives
+\[
+  H(x,s)=W(x)-m_0-\int_\R(s-G(x,y))_+\,dy .
+\]
+The integrand is supported on $|y|\le2\sinh t$ and is uniformly
+Lipschitz in $x,s$ there. Consequently $H=O(t^2)$ and its Lipschitz
+constant on this box is $O(t)$.
+
+\textbf{The sides.} Outside the horizontal projections of a sufficiently
+large disk containing both zero sets, the integrated circle comparison
+is an equality. Hence $W$ is affine on both tails and vanishes by decay.
+Since $g,G=\log|z|+O(|z|^{-2})$, $H=-m_0$ when $|x|\ge B+e^{s+1}$
+for a large constant $B$.
+
+\textbf{The top.} The Lipschitz constants of $H$ on unit boxes are uniformly
+bounded at large $s$. For horizontal differences only large radii matter:
+on bounded sets both profiles are clipped to the same constant. Far out,
+each horizontal derivative is $x/(x^2+y^2)+O(1/(x^2+y^2))$.
+Integration in $y$ away from a fixed disk gives a uniform bound, also
+after clipping. For vertical changes from $s$ to $t\ge s$, the clipped
+difference changes only if the interval of heights meets the interval
+between $g$ and $G$. Then
+\[
+ e^{2s}-D_0\le x^2+y^2\le e^{2t}+D_0
+\]
+for a fixed $D_0$, since $e^{2g},e^{2G}=|z|^2+O(1)$ at infinity.
+Partition $[s,t]$ into intervals on each of which $e^{2s}$ changes by
+at most one. For each piece the relevant $y$-set has uniformly bounded
+length, including at a tangency. The pointwise change is at most twice
+the length of the piece, so summation proves the assertion.
+\links{\lean{Quadratic.lean}, \lean{HQuad.lean}, \lean{HLip.lean},
+\lean{HTail.lean}, \lean{FluxKernel.lean}, \lean{FluxRadius.lean}
+(\lean{Balanced.H_tail_lip2}), \lean{FluxPhi.lean} and \lean{WeakTiny.lean}.}
+\clearpage
+\parthead{07 \quad EXHAUSTION}{Applying the sign to a nonsmooth tensor}
+First record the coefficient bounds. For large $s$ on the upper branch,
+$F=s+\Psi(xe^{-2s},e^{-2s})$ with $\Psi$ smooth near $(0,0)$ and
+$\Psi(0,0)=-\log a$. Indeed, multiplying $D,d$ of page 4 by $e^{-s}$
+gives $1+e^{-2s}+2xe^{-2s}/(1+e^{-2s})$ and the positive square root
+of its square minus $\big[2(p+2)x+4-p^2\big]e^{-2s}$. Both tend to one.
+Thus $F_x=O(e^{-2s})$, $F_s=1+O(e^{-s})$. On the lower left branch
+at large $|x|$, $F_s=1+O(1/b)$ and $F_x=O(1/(|x|b))$: differentiate
+$sF_+(x,b)/b$ using $b'=O(1/|x|)$ and the upper bounds. On the lower
+right $F_s=0$, $F_x=O(1/|x|)$.
+
+Fix large $S$ and $R=Ke^S$ with fixed sufficiently large $K$. Use a smooth
+cutoff $0\le\chi\le1$, even in $s$, equal to one for $|x|\le R$, $s\le S$,
+$\rho\ge2/S$ in $\D$. Cut it to zero across the three layers below using
+one-variable smooth cutoffs in the two coordinates. Extend $\chi T$ by
+even, odd, even reflection, respectively. Convolve with a nonnegative
+smooth kernel of mass one even in both coordinates, supported in a box of
+radius $\delta<1/S$. Formula (2) applies to that smoothed tensor. Moving
+the convolution to the even extension of $H$ gives
+$\int_\D\chi\,\act_T(\Phi)$, where $\Phi\le0$ is the smoothed extension.
+Apply (3) to $-\chi\Phi$: the last integral is at most the integral of
+the absolute value of
+\[
+ A(\chi_{ss}\Phi+2\chi_s\Phi_s)
+ -L(\chi_{xs}\Phi+\chi_x\Phi_s+\chi_s\Phi_x)
+ +M(\chi_{xx}\Phi+2\chi_x\Phi_x).
+\]
+\textbf{Inner layer, $1/S\le\rho\le2/S$.} Coefficients are $O(S)$, cutoff
+derivatives of order $j$ are $O(S^j)$, and page 6 gives $\Phi=O(S^{-2})$,
+$\nabla\Phi=O(S^{-1})$. The error is $O(S)$ on area $O(S^{-2})$.
+
+\textbf{Side layers, $R\le |x|\le2R$, $0\le s\le S+1$.}
+Here $\nabla\Phi=0$, and $A,L,M$ are respectively $O(R^{-2}),O(R^{-1}),O(1)$.
+Each horizontal cutoff derivative costs $R^{-1}$ and vertical derivatives
+are bounded, giving $O(R^{-2})$ on area $O(RS)$.
+
+\textbf{Top layer, $|x|\le R$, $S\le s\le S+1$.} Only vertical cutoff
+derivatives occur. Both $A,L$ are $O(e^{-S}/S)$, since on either lower
+branch $|x|\ge e^S$ and $b\ge S$. Now $\Phi,\nabla\Phi=O(1)$ on area
+$O(R)$. Altogether the upper bound is $O(1/S)$ uniformly in $\delta$.
+\links{\lean{RegTail.lean}, \lean{RegLeft.lean}, \lean{RegLayers.lean},
+\lean{WeakAdjoint.lean}, \lean{CurtainExhaust.lean}, \lean{RegError.lean},
+\lean{WeakTinyError.lean} and \lean{FluxBoxes.lean}.}
+\clearpage
+\parthead{08 \quad PLANE ENERGY}{Taking the limits in order}
+\textbf{First remove the smoothing.} For fixed $S$, the coefficients after
+cutoff are bounded and compactly supported. On the two graphs the mollified
+coefficients converge a.e. The seam at positive height meets the graph
+of $G$ only on the real axis; for $g$ each fixed $x$ gives only finitely
+many solutions to $|q(o+w(x+iy))|=r^m e^{mb(x)}$. At height zero the
+odd coefficient $2\alpha\beta$ has zero trace off the exceptional vertical
+lines $x=-2,p,2$, so reflection does not create a jump there.
+
+The graph preimages of the enlarged support are bounded by growth of $g,G$.
+Local integrability of $1+|\nabla h|^2$ for $h=g,G$ gives domination;
+for the slit the inverse-square-root singularities have locally integrable
+squares. The chain rule gives $\pull_T(g)=|\nabla v|^2$ and
+$\pull_T(G)=|\nabla U|^2$ a.e., also where $g=0$ since $\nabla g=0$
+a.e.\ there. We conclude that
+\begin{equation}
+ \int_\C \chi(x,g)|\nabla v|^2-\int_\C\chi(x,G)|\nabla U|^2
+       \le C/S . \tag{4}
+\end{equation}
+
+\textbf{Then remove the cutoff.} At infinity both $\nabla U$ and
+$\nabla v$ equal $\nabla\log|z|+O(|z|^{-2})$ a.e. For $U$ this follows
+from the slit formula; for the upper branch of $v$ use page 7 and
+$\nabla g=\nabla\log|z|+O(|z|^{-2})$. On the lower branches
+$g<b(x)\le\log|x|$ gives bounded $|y|$ and $b-g=O(|z|^{-2})$.
+Thus the axial derivatives of $b$ and $U(x)$ agree with the radial
+gradient to $O(|z|^{-2})$ as vectors in the plane. On the left this
+estimate survives the product $gU(x)/b(x)$ by cancellation of the
+two leading terms in $\nabla(g/b)$.
+
+The difference $D_v=|\nabla v|^2-|\nabla U|^2$ is therefore $O(|z|^{-3})$
+at infinity and integrable on the plane. Rewrite the left side of (4) as
+\[
+ \int_\C\chi(x,g)D_v+\int_\C(\chi(x,g)-\chi(x,G))|\nabla U|^2 .
+\]
+The cutoff difference is $O((1+|z|^2)^{-1})$ uniformly in $S$, since
+the vertical cutoff derivatives are uniformly bounded at large heights.
+Dominated convergence gives $\int_\C D_v\le0$, without subtracting two
+infinite integrals. The change of variables $z=(p-2)/2+a(\zeta+\zeta^{-1})$,
+$|\zeta|>1$, changes $U$ to $\log|\zeta|$ and preserves Dirichlet energy.
+Squeezing the inverse disk between annuli of outer radii $(T\pm4)/a$ yields
+\[
+ \int_{|z|\le T}|\nabla v|^2
+       \le 2\pi(\log T-\log a)+o(1),\qquad
+ v(z)=\log|z|-\log a+o(1).
+\]
+\links{\lean{GraphContinuity.lean}, \lean{GraphLimit.lean}, \lean{FluxPull.lean},
+\lean{FluxUpper.lean}, \lean{FluxLimit.lean}, \lean{WeakConclusion.lean}
+(\lean{Balanced.energy_nonpos}), \lean{TrialInfinity.lean} and \lean{RefEnergy.lean}.}
+\clearpage
+\parthead{09 \quad THE VARIATIONAL STEP}{A capacity bound from annular fields}
+Let $E\subset\C$ be compact and nonempty. Suppose a locally Lipschitz
+$v$ vanishes at every $u=(\zeta-o)/w$ with $\zeta\in E$, where $w\ne0$.
+Under the energy bound and growth on page 8 we claim
+$\capc(E)\le |w|a$. This is where much of the usual potential theory of
+a cut piece can be avoided.
+
+Choose $B$ with $|u|\le B$ for all such points. Given $d>0$, choose $T$
+large enough that the energy bound holds with error $2\pi d$, and on
+$T-2B\le|z|\le T$ one has $v(z)\ge\log T-\log a-2d$.
+Put $R=T-B$. By compactness, choose $\epsilon>0$ with
+$\epsilon+2B\le R$ so that every circle of radius $\epsilon$ about an
+allowed center has $v\le2d$. If needed, first extend $v$ from the
+closed disk of radius $T$ by a Lipschitz extension.
+
+For any $N\ge1$ allowed centers $u_i$, put
+\[
+ \ell_i(z)=\log\max(\epsilon,|z-u_i|),\qquad
+ Z_i=\nabla\min(\ell_i,\log R),\qquad Z=N^{-1}\sum_{i=1}^N Z_i.
+\]
+Write $\av_{i,t}$ for the circle mean at radius $t$ about $u_i$. Polar
+integration and the fundamental theorem along almost every ray give
+\[
+ \int \nabla v\cdot Z_i
+ =2\pi(\av_{i,R}v-\av_{i,\epsilon}v)\ge2\pi(\log T-\log a-4d).
+\]
+Testing instead with the truncated logarithm for $i$ against $Z_j$ gives
+$\int Z_i\cdot Z_j\le2\pi(\log R-\av_{j,\epsilon}\ell_i)$: the truncation
+does not affect the inner circle, since $\epsilon+2B\le R$. All fields
+are supported in the disk of radius $T$. Expand the nonnegative integral
+of $|\nabla v-Z|^2$ there to get
+\[
+  \frac1{N^2}\sum_{i,j=1}^N\av_{j,\epsilon}\ell_i
+    \le\log R+\log T-\log a+d-2(\log T-\log a-4d)\le\log a+9d.
+\]
+The same $\epsilon$ works for every $N$. If $|w|a<t<\capc(E)$, start
+with any $\zeta_1\in E$ and successively choose $\zeta_{k+1}\in E$ with
+$\prod_{i\le k}|\zeta_{k+1}-\zeta_i|>t^k$, possible by the definition
+of $\capc$. For the corresponding centers, subharmonicity gives
+$\av_{j,\epsilon}\ell_i\ge\ell_i(u_j)$. Pairing off-diagonal terms and
+including the finite diagonal bounds the double average from below by
+$(1-1/N)\log(t/|w|)+(\log\epsilon)/N$. Send $N$ to infinity first and
+then $d$ to zero to obtain a contradiction.
+\links{\lean{Radial.lean}, \lean{Annular.lean}, \lean{Gram.lean},
+\lean{Fekete.lean} (\lean{cap_from_circleEnergy}) and
+\lean{LocalTransfer.lean} (\lean{cap_upper_local}).}
+\clearpage
+\parthead{10 \quad THE COVER}{Transfer, induction and sharpness}
+The trial on the left and its reflection on the right give bounds $ra$
+and $r(1-a)$ in the original coordinates. Both parts are nonempty since
+$\capc(K(q,r))=r$ and $0<a<1$. Their closed convex hulls are disjoint by
+the gap at $p$. This proves the whole-body alternative on page 1.
+
+\textbf{Transfer.} Let $E$ be nonempty and relatively open and closed in
+$K_f$. For any $r>\capc(E)$ enclose it in $K(q,r)$ with all roots of
+$q$ in the closed convex hull of $E$: project each root of an enclosing
+polynomial onto that hull, decreasing its distance to every point of $E$.
+If the body splits, each side contains a root of $q$. Indeed every nonempty
+clopen subset of the body maps onto $\{|\zeta|\le r^m\}$: its image is
+compact and relatively open by the open mapping theorem, applied to the
+complement of the other part. Therefore both sides intersect $E$, since
+otherwise the hull of $E$ would lie in one hull and contain a root in the
+other. Intersecting with $E$ gives a genuine compact partition with total
+$\capc$ at most $r$. In the disk case $E$ lies in a disk of radius $2r$.
+
+A nonempty clopen subset of $K_f$ contains a root of $f$ by the same
+mapping argument. Thus clopen subsets are distinguished by their subsets
+of roots: a nonempty difference would contain a root. Only finitely many
+partitions of $E$ into two compact pieces can occur. Let $r\downarrow
+\capc(E)$. Either a fixed partition recurs and passes to the limit, or
+disk centers have a converging subsequence since $E$ is nonempty. The
+limiting disk has positive radius because $f(E)$ is the entire unit disk.
+Induction on the number of distinct roots now gives at most that many
+disks and cost at most $2\capc(E)$. Take $E=K_f$.
+
+\textbf{Sharpness.} For $b<2$, choose $0<a<1$ with $2a>b$ and set
+$P_0=X$, $P_{k+1}=P_k^2-2a^{2^{k+1}}$. On $[-2a,2a]$ induction gives
+$|P_k|\le2a^{2^k}$. Eventually this is at most one. Projecting any
+summable disk cover onto the real axis gives total radii at least $2a$,
+since the family of positive radii is countable and the interval has
+length $4a$.
+
+\textbf{Sources.} The projected comparison adapts \S5 of A. Baernstein II,
+R. S. Laugesen and I. E. Pritsker,
+\href{https://publish.illinois.edu/rlaugesen/files/2023/07/BaernsteinLaugesenPritsker4.pdf}{\emph{Moment inequalities for equilibrium measures in the plane}},
+Pure Appl. Math. Q. \textbf{7} (2011), 47--82.
+C. Davis's \href{https://itsdavis.com/solved-conjectures/results/erdos-509-disk-covering/two-continua/}{\emph{A two-interval comparison for logarithmic capacity}}
+motivated the comparison; its two-continuum result is not assumed.
+
+\links{\lean{Enclosure.lean}, \lean{Transfer.lean}, \lean{Cover.lean}.
+In \lean{Erdos509.lean}: \lean{Split509.energyComparison_verified},
+\lean{Split509.bodySplit_verified}, \lean{Split509.erdos_509_finite}
+and \lean{Erdos509.erdos_509}. In \lean{Sharp.lean}: \lean{Erdos509.erdos_509_sharp}.}
+\end{document}

@@ -1,6 +1,6 @@
 # A sharp disk-content pullback inequality and rotational cases of Erdős #509
 
-**Status.** The general conjecture remains open. The following is an unconditional theorem for arbitrary compact planar sets, with an optimal constant. It implies a strict improvement over the target constant 2 for all polynomial lemniscates with rotational symmetry of order at least three. No independent peer review or exhaustive priority claim is implied.
+**Historical scope.** This note concerns the rotationally symmetric case. For the general result, see the [Lean-verified proof](lean/Erdos509.lean#L56-L60). The following is an unconditional theorem for arbitrary compact planar sets, with an optimal constant. It implies a strict improvement over the target constant 2 for all polynomial lemniscates with rotational symmetry of order at least three. No independent peer review or exhaustive priority claim is implied.
 
 For compact $E\subset\mathbb C$, let $h(E)$ denote the infimum of the sums of radii over finite covers by closed disks. For a compact set this equals the analogous infimum using countably many closed disks: enlarge a countable cover by summably small positive radii and extract a finite subcover of the resulting open cover. The cost of an actual finite cover is asserted explicitly when needed.
 

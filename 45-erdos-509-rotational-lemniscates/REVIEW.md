@@ -1,6 +1,8 @@
-# Guide to the revision of Erdős #509
+# Historical guide to the earlier revision of Erdős #509
 
-The [public review](https://erdosproblemaday.com/submission/mswnvc) concerns [commit 9b22115](https://github.com/Leo66Gao/solved-conjectures/commit/9b2211574bde9838a218c26099c78cbfcc7dbfa3). The [revised paper](capacity-split.pdf) preserves equation numbers (1)–(13). The [Lean proof map](lean/README.md) distinguishes checked implications from their analytic inputs.
+> This guide follows the page and equation numbers of the earlier capacity-split manuscript. For the Lean-verified proof, see the [new manuscript](verified-route.pdf), [formal proof map](lean/README.md) and [response to the four analytic questions](REFEREE-RESPONSE.md).
+
+The [public review](https://erdosproblemaday.com/submission/mswnvc) concerns [commit 9b22115](https://github.com/Leo66Gao/solved-conjectures/commit/9b2211574bde9838a218c26099c78cbfcc7dbfa3). The [revised paper](capacity-split.pdf) preserves equation numbers (1)–(13).
 
 ## 1. The star function, pages 3–5
 
