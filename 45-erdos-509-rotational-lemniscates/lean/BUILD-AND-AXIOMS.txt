@@ -1,0 +1,29 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Checking Analysis
+'Split509.energy_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.translate_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.capacity_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.upper_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.match_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.jump_Js' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.jump_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.remainder_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.remainder_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.vertical_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.flux_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Star
+'Split509.paired_submean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.excludes_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.barrier_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.no_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Cover
+'Split509.finite_cover_of_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.erdos_509_of_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Comparison
+'Split509.Comparison.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.split_of_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.finite_cover_of_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.erdos_509_of_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
