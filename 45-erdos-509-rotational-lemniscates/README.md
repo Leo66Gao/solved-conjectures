@@ -2,9 +2,11 @@
 
 ## Proposed solution by a capacity split
 
-The AI-assisted manuscript prepared for Feng Gao proposes a positive answer to the unrestricted problem. For every nonconstant monic polynomial (f) of degree (n), the set ({z:|f(z)|le 1}) can be covered by at most (n) closed disks of positive radii whose sum is at most (2). Independent mathematical review is pending.
+**Leo Gao** · AI-assisted research · Independent mathematical review pending
 
-The proposed proof uses an inequality for logarithmic capacity. A finite union (K) of disjoint closed Jordan domains with regular analytic boundaries either fits in a disk of radius (2c(K)) or can be split by a line into nonempty parts (A,B) with (c(A)+c(B)le c(K)). The energy comparison in Section 4 is the main new step. Applying the lemma inductively at regular levels (|f|=t) and taking (tdownarrow1) gives the proposed cover at the stated bound.
+The manuscript proposes a positive answer to the unrestricted problem. For every nonconstant monic polynomial $f$ of degree $n$, the set $\{z:|f(z)|\le 1\}$ can be covered by at most $n$ closed disks of positive radii whose sum is at most $2$.
+
+The main lemma concerns a finite union $K$ of disjoint closed Jordan domains with regular analytic boundaries. Either $K$ fits inside a disk of radius $2c(K)$, or a line disjoint from $K$ splits it into nonempty parts $A,B$ with $c(A)+c(B)\le c(K)$, where $c$ is logarithmic capacity. The proof uses the energy comparison in Section 4, then applies the lemma at regular levels $|f|=t$ and takes $t\downarrow1$.
 
 [Proposed proof (PDF)](capacity-split.pdf) · [LaTeX source](capacity-split.tex) · [Problem statement](https://www.erdosproblems.com/509)
 

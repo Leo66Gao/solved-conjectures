@@ -12,6 +12,12 @@ Proofs, LaTeX manuscripts, and reproduction files. The scope column distinguishe
 
 [Project overview](erdos-338/) · [Uniform-bound theorem in Lean](erdos-338/lean/Full338.lean#L79) · [Part (iii) paper and Lean theorem](erdos-338/part-iii/) · [Sharp growth manuscript](erdos-338/sharp-boundedness.pdf)
 
+### Featured: Erdős Problem #509
+
+**Proposed full solution.** Leo Gao’s AI-assisted manuscript proposes that every degree-$n$ monic polynomial lemniscate admits a cover by at most $n$ closed disks with total radius at most $2$. The proof uses a logarithmic-capacity splitting lemma. Independent review is pending.
+
+[Read the proof (PDF)](45-erdos-509-rotational-lemniscates/capacity-split.pdf) · [LaTeX source](45-erdos-509-rotational-lemniscates/capacity-split.tex) · [Project overview](45-erdos-509-rotational-lemniscates/)
+
 | Result | Scope | Contribution | Files |
 | --- | --- | --- | --- |
 | **Refined BMV lower bound** | Three-occurrence case | A computer-assisted draft covers arbitrary matrix dimension when at most three copies of one matrix appear; the general conjecture remains open. | [PDF](56-prometheus-v/Three.pdf) · [Verification archive](56-prometheus-v/Three.zip) |
@@ -50,7 +56,6 @@ Proofs, LaTeX manuscripts, and reproduction files. The scope column distinguishe
 | **Reconstruction from substring compositions** | Partial | Exact maximum ambiguity class sizes at lengths $pq-1$, $p^2q-1$, and $4p-1$ for the specified primes, with a full classification at length $pq-1$. | [Details](08-substring-reconstruction/) · [PDF](08-substring-reconstruction/equicomposable.pdf) · [LaTeX](08-substring-reconstruction/equicomposable.tex) |
 | **Numerical-semigroup tangent-cone Betti numbers** | Complete answer | Gives a finite simplicial homology formula for the graded and total Betti numbers, answering Moscariello–Sammartano’s Problem 1. | [Details](21-numerical-semigroup-betti/) · [PDF](21-numerical-semigroup-betti/paper.pdf) · [LaTeX](21-numerical-semigroup-betti/paper.tex) |
 | **Cubic transport under controlled edge averaging** | Theorem | A sharp cubic cost law for serial pairwise averaging on arbitrary graphs, including transport to a specified distant vertex. | [Details](27-controlled-edge-averaging/) · [Proof](27-controlled-edge-averaging/TRANSPORT.md) |
-| **Disk covers of polynomial lemniscates (Erdős #509)** | Proposed full solution | A logarithmic-capacity splitting argument proposes a cover by at most $\deg f$ disks with total radius at most $2$. Independent review is pending. The project includes the earlier rotational-symmetry result. | [Project](45-erdos-509-rotational-lemniscates/) · [Proposed proof (PDF)](45-erdos-509-rotational-lemniscates/capacity-split.pdf) · [LaTeX](45-erdos-509-rotational-lemniscates/capacity-split.tex) |
 | **Property B at ranks 7–12 (Erdős #901)** | Finite lower bounds | Exact certificates give 132, 269, 547, 1,118, 2,287 and 4,678. | [Proof and checks](51-erdos-901-property-b/) |
 | **Exact rank-eight transversal value (Erdős #644)** | Exact finite case | The computer-assisted construction attains the 1999 upper bound: $f(8,7,2)=7$ on the minimum 15 vertices. The asymptotic questions stay open. | [Proof and checker](46-erdos-644-rank-eight/) |
 | **Six-bit binary quantization** | Partial | All crossover rates at nine inputs, or at ten and eleven with balance; arbitrary ten-input maps through 31.0013%. | [Details](28-six-bit-quantization/) · [Supporting proofs and code](28-six-bit-quantization/follow-up/) |
